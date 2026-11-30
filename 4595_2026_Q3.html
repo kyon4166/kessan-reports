@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>株式会社ミズホメディー 2026年12月期 第3四半期 決算要約</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600;700&family=Noto+Sans+JP:wght@300;400;500&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary: #1A4A5E;
+    --primary-light: #276B84;
+    --primary-dark: #113340;
+    --accent: #3AA0C0;
+    --accent-light: #6BBDD5;
+    --accent-pale: #E2F2F7;
+    --dark: #1A1A1A;
+    --charcoal: #2D2D2D;
+    --mid: #5A5A5A;
+    --light: #F7F6F2;
+    --white: #FFFFFF;
+    --red: #C0392B;
+    --green: #1E7E4A;
+    --border: rgba(26,74,94,0.15);
+    --border-light: rgba(0,0,0,0.08);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Noto Sans JP', sans-serif; background: var(--light); color: var(--dark); line-height: 1.7; }
+
+  header { background: var(--primary-dark); padding: 56px 48px 40px; position: relative; overflow: hidden; }
+  header::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, var(--accent), var(--accent-light), var(--accent)); }
+  header::after { content: 'Diagnostic'; position: absolute; right: -10px; top: 50%; transform: translateY(-50%); font-family: 'DM Serif Display', serif; font-size: 100px; font-weight: 700; color: rgba(255,255,255,0.05); pointer-events: none; white-space: nowrap; letter-spacing: -0.02em; }
+  .header-tag { display: inline-block; font-size: 11px; letter-spacing: 0.15em; color: var(--accent-light); border: 1px solid var(--accent); padding: 4px 12px; margin-bottom: 16px; }
+  header h1 { font-family: 'Noto Serif JP', serif; font-size: 26px; font-weight: 700; color: var(--white); margin-bottom: 8px; letter-spacing: 0.05em; }
+  header .subtitle { font-size: 13px; color: rgba(255,255,255,0.45); letter-spacing: 0.1em; }
+  .header-meta { margin-top: 24px; display: flex; gap: 24px; flex-wrap: wrap; }
+  .meta-item { font-size: 12px; color: rgba(255,255,255,0.4); }
+  .meta-item span { color: var(--accent-light); font-weight: 500; }
+
+  main { max-width: 900px; margin: 0 auto; padding: 48px 24px 80px; }
+
+  .kpi-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); margin-bottom: 48px; animation: fadeUp 0.6s ease both; }
+  .kpi-item { background: var(--white); padding: 24px 18px; text-align: center; transition: background 0.2s; }
+  .kpi-item:hover { background: var(--accent-pale); }
+  .kpi-label { font-size: 10px; letter-spacing: 0.12em; color: var(--mid); margin-bottom: 8px; }
+  .kpi-value { font-family: 'DM Serif Display', serif; font-size: 26px; color: var(--dark); line-height: 1.1; }
+  .kpi-unit { font-size: 11px; color: var(--mid); }
+  .kpi-change { font-size: 11px; margin-top: 6px; font-weight: 500; }
+  .up { color: var(--green); }
+  .down { color: var(--red); }
+
+  section { margin-bottom: 44px; animation: fadeUp 0.6s ease both; }
+  section:nth-child(2) { animation-delay: 0.1s; }
+  section:nth-child(3) { animation-delay: 0.15s; }
+  section:nth-child(4) { animation-delay: 0.2s; }
+  section:nth-child(5) { animation-delay: 0.25s; }
+  section:nth-child(6) { animation-delay: 0.3s; }
+  .section-header { display: flex; align-items: center; gap: 14px; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
+  .section-number { font-family: 'DM Serif Display', serif; font-size: 13px; color: var(--accent); letter-spacing: 0.05em; }
+  .section-title { font-family: 'Noto Serif JP', serif; font-size: 17px; font-weight: 600; color: var(--dark); letter-spacing: 0.05em; }
+
+  .card { background: var(--white); border: 1px solid var(--border-light); padding: 28px 32px; margin-bottom: 16px; }
+  .card-title { font-size: 12px; letter-spacing: 0.1em; color: var(--accent); margin-bottom: 14px; font-weight: 500; }
+  .data-row { display: flex; justify-content: space-between; align-items: baseline; padding: 10px 0; border-bottom: 1px solid rgba(0,0,0,0.06); font-size: 14px; }
+  .data-row:last-child { border-bottom: none; }
+  .data-key { color: var(--mid); }
+  .data-val { font-family: 'DM Serif Display', serif; font-size: 17px; color: var(--dark); }
+  .data-sub { font-size: 11px; color: var(--mid); margin-left: 6px; font-family: 'Noto Sans JP', sans-serif; }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+  .seg-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 4px; }
+  .seg-item { background: var(--white); border: 1px solid var(--border-light); border-top: 3px solid var(--primary); padding: 14px 16px; font-size: 13px; }
+  .seg-item.decline { border-top-color: var(--red); }
+  .seg-item.star { border-top-color: var(--accent); }
+  .seg-name { font-weight: 500; color: var(--primary); margin-bottom: 6px; font-size: 12px; }
+  .seg-row { display: flex; justify-content: space-between; font-size: 12px; color: var(--mid); padding: 2px 0; }
+  .seg-row span:last-child { font-family: 'DM Serif Display', serif; font-size: 13px; color: var(--dark); }
+
+  .risk-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .risk-item { background: var(--white); border: 1px solid var(--border-light); border-left: 3px solid var(--accent); padding: 14px 16px; font-size: 13px; color: var(--charcoal); line-height: 1.5; }
+  .risk-item.high { border-left-color: var(--red); }
+  .risk-item.mid-level { border-left-color: #E67E22; }
+  .risk-item small { color: var(--mid); font-size: 11px; }
+
+  .highlight { background: var(--accent-pale); border-left: 4px solid var(--accent); padding: 18px 24px; margin-top: 16px; font-size: 14px; color: var(--charcoal); line-height: 1.7; }
+  .highlight strong { color: var(--dark); }
+  .highlight.neutral { background: #f0f1f4; border-left-color: var(--primary); }
+
+  .div-row { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 1px; background: var(--border); border: 1px solid var(--border); }
+  .div-cell { background: var(--white); padding: 18px 16px; text-align: center; }
+  .div-cell-label { font-size: 11px; color: var(--mid); margin-bottom: 6px; letter-spacing: 0.05em; }
+  .div-cell-val { font-family: 'DM Serif Display', serif; font-size: 22px; color: var(--dark); }
+  .div-cell-sub { font-size: 11px; color: var(--mid); }
+
+  footer { background: var(--primary-dark); padding: 24px 48px; text-align: center; font-size: 11px; color: rgba(255,255,255,0.3); letter-spacing: 0.08em; border-top: 1px solid var(--accent); }
+
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+  @media (max-width: 640px) {
+    header { padding: 40px 24px 32px; }
+    .kpi-strip { grid-template-columns: repeat(2, 1fr); }
+    .two-col { grid-template-columns: 1fr; }
+    .risk-grid, .seg-grid { grid-template-columns: 1fr; }
+    .div-row { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-tag">Earnings Summary · J-GAAP · Non-Consolidated · Q3</div>
+  <h1>株式会社ミズホメディー</h1>
+  <p class="subtitle">2026年12月期　第3四半期決算短信（非連結）要約　／　証券コード 4595</p>
+  <div class="header-meta">
+    <div class="meta-item">決算発表日 <span>2026年11月13日</span></div>
+    <div class="meta-item">対象期間 <span>2026年1月1日〜2026年9月30日</span></div>
+    <div class="meta-item">上場 <span>東証</span></div>
+  </div>
+</header>
+
+<main>
+
+  <div class="kpi-strip">
+    <div class="kpi-item">
+      <div class="kpi-label">売上高</div>
+      <div class="kpi-value">62.32<span class="kpi-unit">億円</span></div>
+      <div class="kpi-change up">▲ 0.1%</div>
+    </div>
+    <div class="kpi-item">
+      <div class="kpi-label">営業利益</div>
+      <div class="kpi-value">20.64<span class="kpi-unit">億円</span></div>
+      <div class="kpi-change down">▼ 5.9%</div>
+    </div>
+    <div class="kpi-item">
+      <div class="kpi-label">経常利益</div>
+      <div class="kpi-value">21.62<span class="kpi-unit">億円</span></div>
+      <div class="kpi-change down">▼ 1.0%</div>
+    </div>
+    <div class="kpi-item">
+      <div class="kpi-label">四半期純利益</div>
+      <div class="kpi-value">15.75<span class="kpi-unit">億円</span></div>
+      <div class="kpi-change down">▼ 0.8%</div>
+    </div>
+  </div>
+
+  <!-- 01 事業概要 -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">01</span>
+      <span class="section-title">事業概要</span>
+    </div>
+    <div class="card">
+      <div class="card-title">事業構成</div>
+      <div class="data-row">
+        <span class="data-key">代表者</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">代表取締役社長　楢原 謙次（TEL: 0942-85-0303）</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">主要事業</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">体外診断用医薬品（POCT＝臨床現場即時検査向け検査試薬）の開発・製造・販売</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">主力製品シリーズ</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">イムノクロマト抗原検査「クイックチェイサー」／遺伝子POCT「スマートジーン」</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">決算の種類</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">非連結（単体決算）。子会社を持たず「連結」の開示は無し</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">セグメント</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">体外診断用医薬品事業の単一セグメント（セグメント情報の記載は省略）</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">開示事項</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">決算補足説明資料：無／決算説明会：無／配当支払開始予定日：―</span>
+      </div>
+    </div>
+    <div class="highlight neutral">
+      <strong>※ 本短信は「非連結」（単体決算）です。</strong>当社は子会社を有さず連結財務諸表を作成していないため、本資料では「連結」の語を用いず、「経営成績」「財政状態」として記載しています。これに伴い<strong>包括利益の開示はありません</strong>（四半期包括利益計算書は作成されていない）。また当第3四半期累計期間に係る四半期キャッシュ・フロー計算書も作成されておらず、減価償却費2.09億円（前年同期1.98億円）のみが注記されています。あわせて<strong>体外診断用医薬品事業の単一セグメント</strong>のためセグメント情報の記載も省略されており、本資料のセグメント分析は短信本文に開示された<strong>市場分野別・製品別の売上高実額</strong>に基づいています。
+    </div>
+    <div class="highlight">POCT（臨床現場即時検査）向け体外診断用医薬品の開発・製造・販売を手がける専業メーカー。イムノクロマト法による抗原検査キット「クイックチェイサー」シリーズと、遺伝子POCT検査機器試薬システム「スマートジーン」シリーズを二本柱とし、感染症検査が事業の中核。当第3四半期累計の売上高62.32億円のうち<strong>新型コロナウイルス検査薬が35.92億円（構成比約58%）</strong>を占め、インフルエンザ単独検査薬4.83億円、その他の検査薬及び機器19.19億円、OTC・その他2.37億円。病院・開業医分野が59.95億円（構成比約96%）で、OTC・その他分野は2.37億円。2026年5月にカルバペネマーゼ検出キット「クイックチェイサー CARBA RESIST-6 RUO」を研究用試薬として発売、2026年7月に「スマートジーン NHPH」、8月に「スマートジーン 百日咳」、9月に「スマートジーン H.pylori S」を発売し、2026年11月には「クイックチェイサー Auto RSV/hMPV」の発売を予定と、検査項目の拡充を継続している。</div>
+  </section>
+
+  <!-- 02 業績 -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">02</span>
+      <span class="section-title">業績ハイライトと「底打ち」の検証</span>
+    </div>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">損益サマリー（第3四半期累計）</div>
+        <div class="data-row">
+          <span class="data-key">売上高</span>
+          <span class="data-val">62.32<span class="data-sub">億円 +0.1%</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">営業利益</span>
+          <span class="data-val">20.64<span class="data-sub">億円 △5.9%</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">経常利益</span>
+          <span class="data-val">21.62<span class="data-sub">億円 △1.0%</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">四半期純利益</span>
+          <span class="data-val">15.75<span class="data-sub">億円 △0.8%</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">営業利益率</span>
+          <span class="data-val">33.1<span class="data-sub">% （前年同期 35.2% / △2.1pt）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">1株当たり四半期純利益</span>
+          <span class="data-val">82.72<span class="data-sub">円（前年同期 83.42円・潜在株式調整後―）</span></span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title">前年同期との減少率の対比</div>
+        <div class="data-row">
+          <span class="data-key">売上高</span>
+          <span class="data-val">+0.1<span class="data-sub">% ← 前年同期 △22.1%</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">営業利益</span>
+          <span class="data-val">△5.9<span class="data-sub">% ← 前年同期 △37.0%</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">経常利益</span>
+          <span class="data-val">△1.0<span class="data-sub">% ← 前年同期 △38.6%</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">四半期純利益</span>
+          <span class="data-val">△0.8<span class="data-sub">% ← 前年同期 △37.7%</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">売上総利益</span>
+          <span class="data-val">42.60<span class="data-sub">億円（前年同期 42.87億円／△0.6%）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">販売費及び一般管理費</span>
+          <span class="data-val">21.95<span class="data-sub">億円（前年同期 20.93億円／+4.9%）</span></span>
+        </div>
+      </div>
+    </div>
+    <div class="highlight">
+      <strong>★ 急激な落ち込みからの「底打ち」局面。</strong>単に「減益」と片づけるべきではない。前年同期（2025年12月期第3四半期累計）は売上<strong>△22.1%</strong>・営業<strong>△37.0%</strong>・経常<strong>△38.6%</strong>・純利益<strong>△37.7%</strong>という激しい落ち込みだったのに対し、当第3四半期累計は売上<strong>+0.1%でほぼ横ばい</strong>、利益も営業<strong>△5.9%</strong>・経常<strong>△1.0%</strong>・純利益<strong>△0.8%</strong>と小幅減にとどまった。<strong>減少ペースは劇的に鈍化し、売上は増減ゼロ圏、経常・純利益も前年比1%以内の着地</strong>で、事業規模の縮小が止まった＝<strong>底打ちの可能性</strong>を示す四半期と評価できる。<br><br>
+      背景は短信本文のとおり、<strong>新型コロナウイルス関連検査需要の反動減が一巡</strong>したことにある。同感染症は「数年にわたり夏と冬に一定の流行が継続していたものの、年々その規模は逓減する傾向」にあり、2023年5月の5類移行後は「遺伝子検査から抗原検査へのシフト」が進行。実際、新型コロナウイルス<strong>抗原</strong>検査キットは出荷数約479万テスト（前年同期454万テスト）と増加した一方、<strong>遺伝子</strong>検査「スマートジーン SARS-CoV-2」は約4万テスト（前年同期12万テスト）へ大幅減少した。合算では新型コロナウイルス検査薬全体の売上高35.92億円（△6.0%）となったが、この減少を<strong>インフルエンザ単独検査薬4.83億円（+115.4%）</strong>の倍増が埋め、全体でほぼ横ばいに着地した。5事業年度の推移では売上高は2022年12月期131.37億円→175.81億円→109.89億円→114.29億円→2025年12月期112.60億円と、2023年12月期の急落後は110億円台で下げ止まっており、当期の横ばい着地はこの安定化の継続といえる。
+    </div>
+    <div class="highlight">
+      <strong>📐 利益段階ごとの差：下の段階ほど減益率が小さい。</strong>営業△5.9%に対し経常△1.0%・純利益△0.8%と、利益計算を下るにつれ減益率が縮小している。営業段階の減益は、短信が説明するとおり「主に新型コロナウイルス遺伝子検査キットの減収に伴う<strong>売上構成比の変化</strong>及び<strong>研究開発費の増加</strong>」によるもので、売上原価が19.38億円→19.72億円へ増加し売上総利益は42.87億円→42.60億円へ微減、さらに販管費が20.93億円→21.95億円（+4.9%）へ増加したことで営業利益率は35.2%→33.1%（△2.1pt）へ低下した。<br><br>
+      一方で<strong>経常利益21.62億円は営業利益20.64億円を0.98億円上回っており、営業外収益が純額でプラス</strong>に寄与している。営業外収益合計0.97億円（前年同期0.81億円）の内訳は受取利息及び配当金0.84億円（前年同期0.76億円）、為替差益0.07億円、受取補償金0.02億円等。前年同期は営業外費用0.93億円（為替差損0.88億円、投資有価証券評価損0.04億円）が発生していたのに対し、<strong>当期の営業外費用はゼロ</strong>で、為替が差損から差益へ転じたことが経常段階の減益率を△1.0%まで圧縮した最大の要因である（短信は外国為替相場の急激な変動に伴い保有外貨建資産を期末日レートで換算したことによる差益と説明）。税引前四半期純利益21.62億円（特別損益の計上は無し）に対し法人税等合計5.86億円（前年同期5.94億円）で、純利益は15.75億円（△0.8%）。
+    </div>
+    <div class="card" style="margin-top:0;">
+      <div class="card-title">通期業績予想（2026年12月期・修正無）と進捗率</div>
+      <div class="two-col">
+        <div>
+          <div class="data-row">
+            <span class="data-key">売上高</span>
+            <span class="data-val">114.28<span class="data-sub">億円 +1.5%（進捗 54.5%）</span></span>
+          </div>
+          <div class="data-row">
+            <span class="data-key">営業利益</span>
+            <span class="data-val">44.14<span class="data-sub">億円 △5.0%（進捗 46.8%）</span></span>
+          </div>
+        </div>
+        <div>
+          <div class="data-row">
+            <span class="data-key">経常利益</span>
+            <span class="data-val">44.37<span class="data-sub">億円 △6.3%（進捗 48.7%）</span></span>
+          </div>
+          <div class="data-row">
+            <span class="data-key">当期純利益</span>
+            <span class="data-val">32.20<span class="data-sub">億円 △6.0%（進捗 48.9%・EPS169.09円）</span></span>
+          </div>
+        </div>
+      </div>
+      <div class="highlight neutral" style="margin-top:12px;">
+        <strong>※ 注記：</strong>2026年2月13日公表の通期予想から<strong>変更なし</strong>（業績予想の修正：無）。短信は「当第3四半期累計期間における業績は概ね計画どおりに推移」と説明している。
+      </div>
+    </div>
+    <div class="highlight">
+      <strong>★★ 通期予想との整合：第4四半期に極端に偏重した収益計画。</strong>第3四半期累計の進捗率は売上<strong>54.5%</strong>・営業<strong>46.8%</strong>・経常<strong>48.7%</strong>・純利益<strong>48.9%</strong>。<strong>売上は5割台に達しているが、利益はいずれも5割に届いていない</strong>。しかも通期計画は売上+1.5%の増収に対し営業△5.0%・経常△6.3%・純利益△6.0%の減益であり、逆算すると第4四半期単独では<strong>売上51.96億円・営業利益23.50億円・経常利益22.75億円・当期純利益16.45億円</strong>が必要になる。これは第3四半期累計の四半期平均（売上20.77億円・営業6.88億円）に対し<strong>売上で約2.5倍、営業利益で約3.4倍</strong>という水準で、営業利益は<strong>1四半期で第3四半期累計9か月分の20.64億円を上回る</strong>計算になる。第4四半期の営業利益率は約45%と、第3四半期累計の33.1%を大きく上回る前提である。<br><br>
+      これは感染症検査事業が<strong>冬季（インフルエンザ・新型コロナ等）に需要が集中する強い季節性</strong>を持つことによる構造的な面が大きい。実際、当期の四半期別売上高は第1四半期22.08億円・第2四半期13.24億円・第3四半期26.99億円と大きく振れており、冬季を含む第4四半期の偏重は過去からの傾向である。追い風として、短信は<strong>2026/2027シーズンのインフルエンザ流行が前シーズンより1か月以上早い2026年8月中旬に流行入り</strong>（流行が続いた2023年を除くと感染症法施行の1999年以降2番目の早さ）し、9月以降も感染拡大傾向が続いていると記載しており、第4四半期にとって有利な立ち上がりである。<strong>ただし達成はシーズンの流行規模そのものに依存し、流行が想定を下回れば利益計画の未達リスクは大きい。</strong>予想は「修正無」で据え置かれている。
+    </div>
+    <div class="card" style="margin-bottom:0;">
+      <div class="card-title">製品分野別売上高（第3四半期累計・単一セグメントのため市場分野別開示に基づく）</div>
+      <div class="seg-grid">
+        <div class="seg-item decline">
+          <div class="seg-name">新型コロナウイルス検査薬</div>
+          <div class="seg-row"><span>売上高</span><span>35.92億円</span></div>
+          <div class="seg-row"><span>前年同期比</span><span>△6.0%</span></div>
+          <div class="seg-row"><span>内 CoV/Flu同時検査薬</span><span>30.11億円</span></div>
+          <div class="seg-row"><span>売上構成比</span><span>約57.6%</span></div>
+        </div>
+        <div class="seg-item">
+          <div class="seg-name">その他の検査薬及び機器</div>
+          <div class="seg-row"><span>売上高</span><span>19.19億円</span></div>
+          <div class="seg-row"><span>前年同期比</span><span>+1.7%</span></div>
+          <div class="seg-row"><span>主な品目</span><span>StrepA・ピロリ等</span></div>
+          <div class="seg-row"><span>売上構成比</span><span>約30.8%</span></div>
+        </div>
+        <div class="seg-item star">
+          <div class="seg-name">インフルエンザ単独検査薬</div>
+          <div class="seg-row"><span>売上高</span><span>4.83億円</span></div>
+          <div class="seg-row"><span>前年同期比</span><span>+115.4%</span></div>
+          <div class="seg-row"><span>評価</span><span>倍増・最大の伸び</span></div>
+          <div class="seg-row"><span>売上構成比</span><span>約7.8%</span></div>
+        </div>
+      </div>
+      <div class="highlight" style="margin-top:14px;">
+        <strong>分野別の要点（短信本文の実額）：</strong>最大品目の<strong>新型コロナウイルス検査薬</strong>は35.92億円（△6.0%）。抗原検査キットは新型コロナ・インフルエンザ同時検出キットの需要増で出荷数約479万テスト（前年同期454万テスト）と増加したが、遺伝子検査「スマートジーン SARS-CoV-2」が約4万テスト（前年同期12万テスト）へ大幅減少し全体では減収。うち<strong>CoV/Flu同時検査薬が30.11億円</strong>と、コロナ関連売上の約84%を占める主力に育っている。<strong>その他の検査薬及び機器</strong>は19.19億円（+1.7%）で、マイコプラズマ・ニューモニエは前年ほどの大流行とならなかったがStrepA（A群溶血性レンサ球菌咽頭炎）やヘリコバクターピロリ核酸キットが増収。<strong>インフルエンザ単独検査薬</strong>は4.83億円（+115.4%）と倍増し、2025年11月中旬の異例の速さでの急拡大と2026年2月のB型による再拡大（2度目の警報発令）、さらに2026/2027シーズンの8月中旬流行入りが重なった。<br><br>
+        <strong>上記3品目を含む病院・開業医分野の合計は59.95億円（+1.0%）</strong>で売上全体の約96%。残る<strong>OTC・その他分野は2.37億円（△18.7%）</strong>と大幅減収で、妊娠検査薬・排卵日検査薬が市場環境の変化のなかで価格競争の激化により共に伸び悩んだ。なお当社は<strong>体外診断用医薬品事業の単一セグメント</strong>のため短信ではセグメント情報の記載が省略されており、本表は短信本文に開示された市場分野別・製品別の売上高実額を用いている（定性整理ではなく開示実額）。
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 財政状態 -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">03</span>
+      <span class="section-title">財政状態</span>
+    </div>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">バランスシート</div>
+        <div class="data-row">
+          <span class="data-key">総資産</span>
+          <span class="data-val">210.69<span class="data-sub">億円（前期末 223.75億円／△13.06億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">純資産</span>
+          <span class="data-val">183.55<span class="data-sub">億円（前期末 186.84億円／△3.29億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">自己資本</span>
+          <span class="data-val">183.55<span class="data-sub">億円（前期末 186.84億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">自己資本比率</span>
+          <span class="data-val">87.1<span class="data-sub">% （前期末 83.5% / +3.6pt）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">負債合計</span>
+          <span class="data-val">27.13<span class="data-sub">億円（前期末 36.90億円／△9.76億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">有利子負債</span>
+          <span class="data-val">0.00<span class="data-sub">億円（借入金の計上なし・実質無借金）</span></span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title">主な増減要因・株式数</div>
+        <div class="data-row">
+          <span class="data-key">現金及び預金</span>
+          <span class="data-val" style="color:var(--green);">114.00<span class="data-sub">億円（+5.75億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">売掛金</span>
+          <span class="data-val" style="color:var(--red);">29.77<span class="data-sub">億円（△25.60億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">棚卸資産（商品・製品・仕掛品・原材料）</span>
+          <span class="data-val" style="color:var(--green);">37.62<span class="data-sub">億円（+13.58億円・第4四半期の繁忙期に備えた増産）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">利益剰余金</span>
+          <span class="data-val" style="color:var(--red);">176.18<span class="data-sub">億円（△3.29億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">期末発行済株式数</span>
+          <span class="data-val">19,051,200<span class="data-sub">株（前期末と同数・自己株式2,550株）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">期中平均株式数</span>
+          <span class="data-val">19,048,650<span class="data-sub">株（前年同期 19,048,680株）</span></span>
+        </div>
+      </div>
+    </div>
+    <div class="highlight">
+      <strong>📊 財政状態：自己資本比率87.1%（+3.6pt）の極めて高い健全性。</strong>借入金の計上はなく実質無借金で、総資産210.69億円のうち現金及び預金114.00億円（約54%）を保有する。ただし<strong>総資産△13.06億円・純資産△3.29億円と両方が減少</strong>しており、比率の上昇は総資産の減少幅が純資産の減少幅を大きく上回ったことによる「分母縮小型」の改善である点に留意が必要。総資産の減少は売掛金△25.60億円・電子記録債権△5.54億円の減少（回収進捗）を、棚卸資産+13.58億円・現金及び預金+5.75億円の増加が一部相殺した結果である。棚卸資産の積み上げは商品及び製品10.32億→18.70億円、仕掛品5.74億→7.37億円、原材料7.98億→11.55億円と全項目で増加しており、<strong>冬季の繁忙期（第4四半期）に向けた増産・安定供給体制の構築</strong>と整合する動きで、第4四半期偏重の収益計画を裏付ける供給側の準備ともいえる。負債は未払法人税等△7.49億円、未払消費税等△3.16億円、未払金△1.22億円の減少が買掛金+1.48億円・賞与引当金+1.43億円の増加を上回り△9.76億円の27.13億円。<br><br>
+      注目すべきは、<strong>四半期純利益15.75億円を計上しながら純資産が△3.29億円減少</strong>した点である。純資産の減少は利益剰余金の減少△3.29億円（179.47億→176.18億円）によるもので、<strong>配当の支払い（年間100円×約1,904万株≒19.0億円）が当期の利益を上回った</strong>ことを示す。資本金4.64億円・資本剰余金2.74億円・自己株式△0.02億円は不変で、その他有価証券評価差額金もほぼゼロ。非連結のため包括利益の開示はなく、四半期キャッシュ・フロー計算書も作成されていない（減価償却費2.09億円を注記）。
+    </div>
+  </section>
+
+  <!-- 04 配当 -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">04</span>
+      <span class="section-title">配当</span>
+    </div>
+    <div class="div-row">
+      <div class="div-cell">
+        <div class="div-cell-label">前期実績（2025年12月期）</div>
+        <div class="div-cell-val">100.00<span style="font-size:14px;color:var(--mid);">円</span></div>
+        <div class="div-cell-sub">中間50 + 期末50</div>
+      </div>
+      <div class="div-cell" style="background:var(--accent-pale);">
+        <div class="div-cell-label">当期予想（2026年12月期）</div>
+        <div class="div-cell-val" style="color:var(--accent);">100.00<span style="font-size:14px;color:var(--mid);">円</span></div>
+        <div class="div-cell-sub">中間50（実績）+ 期末50（予想）</div>
+      </div>
+      <div class="div-cell">
+        <div class="div-cell-label">前期比増減</div>
+        <div class="div-cell-val">±0.00<span style="font-size:14px;color:var(--mid);">円</span></div>
+        <div class="div-cell-sub">維持（前期同額・修正無）</div>
+      </div>
+      <div class="div-cell">
+        <div class="div-cell-label">配当性向（予想）</div>
+        <div class="div-cell-val" style="color:var(--accent);">約59.1<span style="font-size:14px;color:var(--mid);">%</span></div>
+        <div class="div-cell-sub">EPS予想169.09円ベース</div>
+      </div>
+    </div>
+    <div class="highlight">
+      <strong>💰 年間100円を維持（前期同額）。</strong>当期は中間配当50.00円を実績として支払済みで、期末も50.00円を予想し<strong>年間100.00円の据置</strong>。配当予想の修正は<strong>無</strong>。配当支払開始予定日は本短信では「―」。<br><br>
+      <strong>配当性向は通期予想EPS169.09円に対し100円＝約59.1%</strong>。ただしこれは第4四半期に営業利益23.50億円を稼ぐ前提の通期計画に基づく数値であり、<strong>第3四半期累計EPS82.72円を単純年換算した約110円ベースでは配当性向は約91%</strong>に相当する。すなわち<strong>第4四半期の収益が計画に届くか否かで還元余力の評価は大きく変わる</strong>。実際、当第3四半期累計では純利益15.75億円に対し配当支払約19.0億円が利益を上回り、利益剰余金は△3.29億円減少した。<br><br>
+      なお本短信には<strong>累進配当方針・DOE目標・配当性向目標などの明示的な配当方針の記載は無し</strong>。自己資本183.55億円・自己資本比率87.1%・現金及び預金114.00億円という実質無借金の潤沢な財務基盤が、利益を上回る水準の配当維持を支えている構図である。
+    </div>
+  </section>
+
+  <!-- 05 リスク・トピックス -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">05</span>
+      <span class="section-title">主要リスク・トピックス</span>
+    </div>
+    <div class="risk-grid">
+      <div class="risk-item high">第4四半期に極端に偏重した収益計画<br><small>通期達成には第4四半期単独で売上51.96億円・営業利益23.50億円が必要。四半期平均比で売上約2.5倍・営業利益約3.4倍、1四半期で9か月分の営業利益を上回る前提</small></div>
+      <div class="risk-item high">感染症の流行規模に左右される需要変動<br><small>短信も「感染拡大の動向や医療・検査体制の変化によって需要や売上高は大きく左右される可能性」と明記。コロナ35.92億円＋インフル4.83億円で売上の約65%が流行依存</small></div>
+      <div class="risk-item mid-level">新型コロナ関連需要の反動減の継続<br><small>流行規模は年々逓減。遺伝子検査「スマートジーン SARS-CoV-2」は約4万テスト（前年同期12万テスト）へ急減し抗原検査へのシフトが進行</small></div>
+      <div class="risk-item mid-level">競合製品・価格競争<br><small>OTC・その他分野は2.37億円（△18.7%）。妊娠検査薬・排卵日検査薬が市場環境の変化と価格競争激化で共に伸び悩み</small></div>
+      <div class="risk-item mid-level">特定製品への依存度の変動<br><small>CoV/Flu同時検査薬30.11億円がコロナ関連売上の約84%。同時検査キットと各単独キットの需要変動により依存度が変化する可能性を短信も指摘</small></div>
+      <div class="risk-item">研究開発の成否と費用負担<br><small>販管費21.95億円（+4.9%）で研究開発費の増加が営業減益△5.9%の主因。次世代遺伝子POCT装置・マルチ検査システムを開発中</small></div>
+      <div class="risk-item">新製品の投入状況（トピックス）<br><small>2026年5月CARBA RESIST-6 RUO、7月スマートジーン NHPH、8月同百日咳、9月同H.pylori S を発売。11月にクイックチェイサー Auto RSV/hMPV 発売予定</small></div>
+      <div class="risk-item">高い配当性向の持続性<br><small>年間100円・予想配当性向約59.1%だがQ3累計EPS年換算では約91%相当。当期は配当約19.0億円が純利益15.75億円を上回り利益剰余金が減少</small></div>
+      <div class="risk-item">非連結ゆえの事業の単一性<br><small>体外診断用医薬品事業の単一セグメントの単体決算で、事業分散が効かない。包括利益・キャッシュ・フロー計算書の開示も無し</small></div>
+    </div>
+    <div style="margin-top:10px;font-size:11px;color:var(--mid);text-align:right;">
+      <span style="display:inline-block;width:10px;height:10px;background:var(--red);vertical-align:middle;margin-right:4px;"></span>高リスク
+      <span style="display:inline-block;width:10px;height:10px;background:#E67E22;vertical-align:middle;margin-left:12px;margin-right:4px;"></span>中リスク
+      <span style="display:inline-block;width:10px;height:10px;background:var(--accent);vertical-align:middle;margin-left:12px;margin-right:4px;"></span>その他
+    </div>
+  </section>
+
+  <!-- 06 総評 -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">06</span>
+      <span class="section-title">総評</span>
+    </div>
+    <div class="highlight">
+      <strong>「減益」ではなく「底打ち」として読むべき四半期。</strong>当第3四半期累計（非連結）は売上高62.32億円（+0.1%）・営業利益20.64億円（△5.9%）・経常利益21.62億円（△1.0%）・四半期純利益15.75億円（△0.8%）。数字だけを見れば減益だが、評価の鍵は<strong>前年同期との減少率の対比</strong>にある。前年同期は売上△22.1%・営業△37.0%・経常△38.6%・純利益△37.7%という激しい落ち込みだったのに対し、当期は売上がほぼ横ばい、経常・純利益も前年比1%以内の着地まで減少ペースが劇的に鈍化した。<strong>新型コロナウイルス関連検査需要の反動減が一巡し、事業規模の縮小が止まった局面</strong>と評価できる。品目別では新型コロナウイルス検査薬35.92億円（△6.0%）の減収を、インフルエンザ単独検査薬4.83億円（+115.4%）の倍増とその他の検査薬及び機器19.19億円（+1.7%）が埋めた構図で、CoV/Flu同時検査薬30.11億円がコロナ関連売上の約84%を占める主力に育っている。一方、OTC・その他分野は2.37億円（△18.7%）と価格競争の影響で苦戦した。<br><br>
+      利益面は、新型コロナ遺伝子検査キットの減収に伴う売上構成比の変化と研究開発費の増加により営業利益率が35.2%→33.1%（△2.1pt）へ低下したが、<strong>経常利益21.62億円が営業利益20.64億円を上回る</strong>＝営業外収益が純額でプラスに寄与する構図で、受取利息及び配当金0.84億円と為替差益0.07億円が効き、前年同期に発生した為替差損0.88億円・投資有価証券評価損0.04億円が当期はゼロとなったことで減益率は経常△1.0%・純利益△0.8%まで圧縮された。それでも営業利益率33.1%は体外診断用医薬品専業メーカーとして高い収益性である。<br><br>
+      財務は自己資本比率87.1%（+3.6pt）・借入金なし・現金及び預金114.00億円と極めて健全。ただし<strong>総資産△13.06億円・純資産△3.29億円と両方が減少</strong>しており、比率改善は分母縮小型である。棚卸資産が+13.58億円積み上がっているのは冬季繁忙期に向けた増産の表れで、供給側は第4四半期に備えている。<strong>純利益15.75億円を計上しながら純資産が減ったのは配当（年100円×約1,904万株≒19.0億円）が利益を上回ったため</strong>である。配当は<strong>年間100円を維持</strong>（前期同額・修正無）で、通期予想EPS169.09円に対し配当性向約59.1%だが、第3四半期累計EPS82.72円の年換算（約110円）ベースでは約91%相当となり、第4四半期の収益次第で還元余力の評価は変わる。短信に<strong>累進配当方針・DOE目標・配当性向目標などの明示的な配当方針の記載は無く</strong>、実質無借金の潤沢な財務基盤が配当維持を支えている。<br><br>
+      最大の論点は<strong>第4四半期への極端な偏重</strong>である。進捗は売上54.5%に対し営業46.8%・経常48.7%・純利益48.9%で、利益はいずれも5割に届いていない。通期達成には第4四半期単独で売上51.96億円・営業利益23.50億円（9か月累計の20.64億円を1四半期で上回る）が必要で、感染症検査の強い季節性を踏まえても高いハードルである。追い風として2026/2027シーズンのインフルエンザが前シーズンより1か月以上早い2026年8月中旬に流行入りし、9月以降も拡大傾向が続いていることは第4四半期にとって有利な立ち上がりであり、短信も「概ね計画どおりに推移」として予想を据え置いた。ただし達成はシーズンの流行規模そのものに依存し、流行が想定を下回れば利益計画の未達リスクは大きい。<strong>底打ちの確認と第4四半期の流行規模、そしてスマートジーン／クイックチェイサー両シリーズの新規検査項目（百日咳、H.pylori S、NHPH、RSV/hMPV、カルバペネマーゼ検出キット等）によるコロナ依存の低減が、次の成長局面を左右する焦点となる。</strong>なお本短信は非連結（単体）決算であり、包括利益およびキャッシュ・フロー計算書の開示はない点に留意が必要である。
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  本資料は株式会社ミズホメディー（4595）2026年12月期第3四半期決算短信（非連結）に基づく要約です。投資判断は自己責任にてお願いいたします。
+</footer>
+
+</body>
+</html>

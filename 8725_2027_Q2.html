@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ＭＳ＆ＡＤインシュアランスグループホールディングス株式会社 2027年3月期 第2四半期（中間期） 決算要約</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600;700&family=Noto+Sans+JP:wght@300;400;500&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary: #1A3A6E;
+    --primary-light: #2C5490;
+    --primary-dark: #11284D;
+    --accent: #C19A4D;
+    --accent-light: #D5B373;
+    --accent-pale: #F6EEDC;
+    --dark: #1A1A1A;
+    --charcoal: #2D2D2D;
+    --mid: #5A5A5A;
+    --light: #F7F6F2;
+    --white: #FFFFFF;
+    --red: #C0392B;
+    --green: #1E7E4A;
+    --border: rgba(26,58,110,0.15);
+    --border-light: rgba(0,0,0,0.08);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Noto Sans JP', sans-serif; background: var(--light); color: var(--dark); line-height: 1.7; }
+
+  header { background: var(--primary-dark); padding: 56px 48px 40px; position: relative; overflow: hidden; }
+  header::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, var(--accent), var(--accent-light), var(--accent)); }
+  header::after { content: 'Insurance'; position: absolute; right: -10px; top: 50%; transform: translateY(-50%); font-family: 'DM Serif Display', serif; font-size: 100px; font-weight: 700; color: rgba(255,255,255,0.05); pointer-events: none; white-space: nowrap; letter-spacing: -0.02em; }
+  .header-tag { display: inline-block; font-size: 11px; letter-spacing: 0.15em; color: var(--accent-light); border: 1px solid var(--accent); padding: 4px 12px; margin-bottom: 16px; }
+  header h1 { font-family: 'Noto Serif JP', serif; font-size: 26px; font-weight: 700; color: var(--white); margin-bottom: 8px; letter-spacing: 0.05em; }
+  header .subtitle { font-size: 13px; color: rgba(255,255,255,0.45); letter-spacing: 0.1em; }
+  .header-meta { margin-top: 24px; display: flex; gap: 24px; flex-wrap: wrap; }
+  .meta-item { font-size: 12px; color: rgba(255,255,255,0.4); }
+  .meta-item span { color: var(--accent-light); font-weight: 500; }
+
+  main { max-width: 900px; margin: 0 auto; padding: 48px 24px 80px; }
+
+  .kpi-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); margin-bottom: 48px; animation: fadeUp 0.6s ease both; }
+  .kpi-item { background: var(--white); padding: 24px 18px; text-align: center; transition: background 0.2s; }
+  .kpi-item:hover { background: var(--accent-pale); }
+  .kpi-label { font-size: 10px; letter-spacing: 0.12em; color: var(--mid); margin-bottom: 8px; }
+  .kpi-value { font-family: 'DM Serif Display', serif; font-size: 26px; color: var(--dark); line-height: 1.1; }
+  .kpi-unit { font-size: 11px; color: var(--mid); }
+  .kpi-change { font-size: 11px; margin-top: 6px; font-weight: 500; }
+  .up { color: var(--green); }
+  .down { color: var(--red); }
+
+  section { margin-bottom: 44px; animation: fadeUp 0.6s ease both; }
+  section:nth-child(2) { animation-delay: 0.1s; }
+  section:nth-child(3) { animation-delay: 0.15s; }
+  section:nth-child(4) { animation-delay: 0.2s; }
+  section:nth-child(5) { animation-delay: 0.25s; }
+  section:nth-child(6) { animation-delay: 0.3s; }
+  .section-header { display: flex; align-items: center; gap: 14px; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
+  .section-number { font-family: 'DM Serif Display', serif; font-size: 13px; color: var(--accent); letter-spacing: 0.05em; }
+  .section-title { font-family: 'Noto Serif JP', serif; font-size: 17px; font-weight: 600; color: var(--dark); letter-spacing: 0.05em; }
+
+  .card { background: var(--white); border: 1px solid var(--border-light); padding: 28px 32px; margin-bottom: 16px; }
+  .card-title { font-size: 12px; letter-spacing: 0.1em; color: var(--accent); margin-bottom: 14px; font-weight: 500; }
+  .data-row { display: flex; justify-content: space-between; align-items: baseline; padding: 10px 0; border-bottom: 1px solid rgba(0,0,0,0.06); font-size: 14px; }
+  .data-row:last-child { border-bottom: none; }
+  .data-key { color: var(--mid); }
+  .data-val { font-family: 'DM Serif Display', serif; font-size: 17px; color: var(--dark); }
+  .data-sub { font-size: 11px; color: var(--mid); margin-left: 6px; font-family: 'Noto Sans JP', sans-serif; }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+  .seg-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 4px; }
+  .seg-item { background: var(--white); border: 1px solid var(--border-light); border-top: 3px solid var(--primary); padding: 14px 16px; font-size: 13px; }
+  .seg-item.decline { border-top-color: var(--red); }
+  .seg-item.star { border-top-color: var(--accent); }
+  .seg-name { font-weight: 500; color: var(--primary); margin-bottom: 6px; font-size: 12px; }
+  .seg-row { display: flex; justify-content: space-between; font-size: 12px; color: var(--mid); padding: 2px 0; }
+  .seg-row span:last-child { font-family: 'DM Serif Display', serif; font-size: 13px; color: var(--dark); }
+
+  .risk-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .risk-item { background: var(--white); border: 1px solid var(--border-light); border-left: 3px solid var(--accent); padding: 14px 16px; font-size: 13px; color: var(--charcoal); line-height: 1.5; }
+  .risk-item.high { border-left-color: var(--red); }
+  .risk-item.mid-level { border-left-color: #E67E22; }
+  .risk-item small { color: var(--mid); font-size: 11px; }
+
+  .highlight { background: var(--accent-pale); border-left: 4px solid var(--accent); padding: 18px 24px; margin-top: 16px; font-size: 14px; color: var(--charcoal); line-height: 1.7; }
+  .highlight strong { color: var(--dark); }
+  .highlight.neutral { background: #f0f1f4; border-left-color: var(--primary); }
+
+  .div-row { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 1px; background: var(--border); border: 1px solid var(--border); }
+  .div-cell { background: var(--white); padding: 18px 16px; text-align: center; }
+  .div-cell-label { font-size: 11px; color: var(--mid); margin-bottom: 6px; letter-spacing: 0.05em; }
+  .div-cell-val { font-family: 'DM Serif Display', serif; font-size: 22px; color: var(--dark); }
+  .div-cell-sub { font-size: 11px; color: var(--mid); }
+
+  footer { background: var(--primary-dark); padding: 24px 48px; text-align: center; font-size: 11px; color: rgba(255,255,255,0.3); letter-spacing: 0.08em; border-top: 1px solid var(--accent); }
+
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+  @media (max-width: 640px) {
+    header { padding: 40px 24px 32px; }
+    .kpi-strip { grid-template-columns: repeat(2, 1fr); }
+    .two-col { grid-template-columns: 1fr; }
+    .risk-grid, .seg-grid { grid-template-columns: 1fr; }
+    .div-row { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-tag">Earnings Summary · IFRS · Consolidated · H1 (Q2)</div>
+  <h1>ＭＳ＆ＡＤインシュアランスグループホールディングス株式会社</h1>
+  <p class="subtitle">2027年3月期　第2四半期（中間期）決算短信〔IFRS〕（連結）要約　／　証券コード 8725</p>
+  <div class="header-meta">
+    <div class="meta-item">決算発表日 <span>2026年11月19日</span></div>
+    <div class="meta-item">対象期間 <span>2026年4月1日〜2026年9月30日</span></div>
+    <div class="meta-item">上場 <span>東証・名証</span></div>
+    <div class="meta-item">代表者 <span>取締役社長 CEO 舩曵 真一郎</span></div>
+  </div>
+</header>
+
+<main>
+
+  <div class="kpi-strip">
+    <div class="kpi-item">
+      <div class="kpi-label">保険収益</div>
+      <div class="kpi-value">34,125.77<span class="kpi-unit">億円</span></div>
+      <div class="kpi-change up">▲ 10.3%</div>
+    </div>
+    <div class="kpi-item">
+      <div class="kpi-label">税引前中間利益</div>
+      <div class="kpi-value">4,751.28<span class="kpi-unit">億円</span></div>
+      <div class="kpi-change down">▼ 18.3%</div>
+    </div>
+    <div class="kpi-item">
+      <div class="kpi-label">親会社所有者帰属中間利益</div>
+      <div class="kpi-value">3,637.33<span class="kpi-unit">億円</span></div>
+      <div class="kpi-change down">▼ 17.3%</div>
+    </div>
+    <div class="kpi-item">
+      <div class="kpi-label">中間包括利益</div>
+      <div class="kpi-value">3,484.86<span class="kpi-unit">億円</span></div>
+      <div class="kpi-change down">▼ 57.9%</div>
+    </div>
+  </div>
+
+  <!-- 01 事業概要 -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">01</span>
+      <span class="section-title">事業概要</span>
+    </div>
+    <div class="card">
+      <div class="card-title">会社概要・開示体制</div>
+      <div class="data-row">
+        <span class="data-key">会社名 / コード</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">ＭＳ＆ＡＤインシュアランスグループホールディングス株式会社（8725）</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">代表者</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">取締役社長 CEO　舩曵 真一郎</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">問合せ先</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">コーポレートコミュニケーション部 報道グループ長　土田 亮</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">上場取引所 / 会計基準</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">東証・名証　／　IFRS（連結）</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">半期報告書提出予定日</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">2026年11月19日（配当支払開始予定日 2026年12月3日）</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">補足資料 / 説明会</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">決算補足説明資料:有／決算説明会:有（アナリスト・機関投資家向け）</span>
+      </div>
+    </div>
+    <div class="highlight">国内最大級の保険グループ持株会社。IFRS基準による当中間期は保険収益3兆4,125億円（<span class="up">▲ 10.3%</span>）と二桁の増収を確保した一方、税引前中間利益4,751億円（<span class="down">▼ 18.3%</span>）・親会社の所有者に帰属する中間利益3,637億円（<span class="down">▼ 17.3%</span>）と<strong>利益は全段階で約2割の減益</strong>となった「増収減益」決算。さらに<strong>中間包括利益は3,484億円（<span class="down">▼ 57.9%</span>）</strong>と、損益の減益率を大きく超える急減となっており、損益計算書だけでは企業価値の変化を捉えきれない点が最大の注目点。資産合計29兆4,449億円、親会社の所有者に帰属する持分6兆5,025億円、親会社所有者帰属持分比率22.1%。</div>
+    <div class="highlight neutral"><strong>※ セグメント情報について：</strong>当中間期決算短信（添付資料は要約中間連結財政状態計算書・損益計算書・包括利益計算書・持分変動計算書のみ）には<strong>会社別・事業別の報告セグメント情報が記載されていない</strong>（三井住友海上／あいおいニッセイ同和損害保険／三井住友海上あいおい生命／海外事業等の個別開示は本短信には無く、別添の決算説明資料に委ねられている）。このため本資料のセクション02の構成要素別内訳は、短信の<strong>要約中間連結損益計算書の実数に基づく損益ドライバー別の整理</strong>であり、会社別セグメントの定性整理である旨に留意。</div>
+  </section>
+
+  <!-- 02 業績ハイライト -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">02</span>
+      <span class="section-title">業績ハイライト（増収減益と包括利益の急減）</span>
+    </div>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">損益サマリー（中間期・IFRS）</div>
+        <div class="data-row">
+          <span class="data-key">保険収益</span>
+          <span class="data-val">34,125.77<span class="data-sub">億円 <span class="up">▲ 10.3%</span>（前年同期 30,934.85億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">税引前中間利益</span>
+          <span class="data-val">4,751.28<span class="data-sub">億円 <span class="down">▼ 18.3%</span>（前年同期 5,816.22億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">中間利益</span>
+          <span class="data-val">3,664.69<span class="data-sub">億円 <span class="down">▼ 17.2%</span>（前年同期 4,427.84億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">親会社の所有者に帰属する中間利益</span>
+          <span class="data-val">3,637.33<span class="data-sub">億円 <span class="down">▼ 17.3%</span>（前年同期 4,395.84億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">中間包括利益</span>
+          <span class="data-val" style="color:var(--red);">3,484.86<span class="data-sub">億円 <span class="down">▼ 57.9%</span>（前年同期 8,282.29億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">基本的1株当たり中間利益</span>
+          <span class="data-val">252.65<span class="data-sub">円（前年同期 292.29円／<span class="down">▼ 13.6%</span>）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">希薄化後1株当たり中間利益</span>
+          <span class="data-val">252.62<span class="data-sub">円（前年同期 292.26円）</span></span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title">減益の主因（要約中間連結損益計算書より）</div>
+        <div class="data-row" style="display:block;padding:10px 0;">
+          <span style="font-size:13px;color:var(--charcoal);display:block;">📉 <strong>投資損益が5,008億円→1,558億円へ急減（△3,450億円）</strong>。うち「その他の投資損益」が+3,559億円→<span class="down">△17億円</span>へ転落</span>
+        </div>
+        <div class="data-row" style="display:block;padding:10px 0;">
+          <span style="font-size:13px;color:var(--charcoal);display:block;">🛡 保険サービス損益は3,198億円→3,146億円とほぼ横ばい（保険収益+3,191億円に対し保険サービス費用も+2,651億円増加）</span>
+        </div>
+        <div class="data-row" style="display:block;padding:10px 0;">
+          <span style="font-size:13px;color:var(--charcoal);display:block;">🔁 再保険損益は△2,178億円→<span class="down">△2,769億円</span>へ591億円悪化（再保険コストの上昇）</span>
+        </div>
+        <div class="data-row" style="display:block;padding:10px 0;">
+          <span style="font-size:13px;color:var(--charcoal);display:block;">💹 保険金融損益は△2,449億円→<span class="up">+324億円</span>へ改善、金利収益も1,448億円→1,575億円へ増加（金融損益計 2,558億円→1,882億円）</span>
+        </div>
+        <div class="data-row" style="display:block;padding:10px 0;">
+          <span style="font-size:13px;color:var(--charcoal);display:block;">🤝 持分法による投資損益は145億円→<span class="up">409億円</span>へ拡大し減益を一部緩和。一方その他の費用は516億円→857億円へ増加</span>
+        </div>
+        <div class="data-row" style="display:block;padding:10px 0;">
+          <span style="font-size:13px;color:var(--charcoal);display:block;">🧾 法人所得税費用は1,388億円→1,086億円へ減少（税引前減益に連動）</span>
+        </div>
+      </div>
+    </div>
+    <div class="seg-grid">
+      <div class="seg-item">
+        <div class="seg-name">保険サービス損益（保険引受）</div>
+        <div class="seg-row"><span>当中間期</span><span>3,146.15億円</span></div>
+        <div class="seg-row"><span>前年同期</span><span>3,198.48億円</span></div>
+        <div class="seg-row"><span>増減</span><span class="down">▼ 1.6%</span></div>
+        <div class="seg-row"><span>内訳</span><span>収益34,125／費用28,209</span></div>
+      </div>
+      <div class="seg-item decline">
+        <div class="seg-name">投資損益（資産運用）</div>
+        <div class="seg-row"><span>当中間期</span><span>1,558.06億円</span></div>
+        <div class="seg-row"><span>前年同期</span><span>5,008.17億円</span></div>
+        <div class="seg-row"><span>増減</span><span class="down">▼ 68.9%</span></div>
+        <div class="seg-row"><span>内訳</span><span>金利1,575／その他△17</span></div>
+      </div>
+      <div class="seg-item star">
+        <div class="seg-name">保険金融損益＋持分法</div>
+        <div class="seg-row"><span>保険金融損益</span><span class="up">+324.90億円</span></div>
+        <div class="seg-row"><span>前年同期</span><span class="down">△2,449.25億円</span></div>
+        <div class="seg-row"><span>持分法投資損益</span><span class="up">409.75億円</span></div>
+        <div class="seg-row"><span>前年同期</span><span>145.97億円</span></div>
+      </div>
+    </div>
+    <div class="highlight">
+      <strong>① 増収減益の構図：</strong>保険収益は3兆0,934億円→3兆4,125億円へ<span class="up">▲ 10.3%</span>の二桁増収だが、保険サービス費用も2兆5,558億円→2兆8,209億円へ2,651億円増加し、保険サービス損益は3,198億円→3,146億円とほぼ横ばい（<span class="down">▼ 1.6%</span>）。減益の決定的な要因は<strong>投資損益の5,008億円→1,558億円（<span class="down">▼ 68.9%</span>）への急減</strong>で、とくに「その他の投資損益」が前年同期+3,559億円から当中間期<span class="down">△17億円</span>へ転落した。前年同期の高水準な資産運用成果からの反落であり、保険引受の収支悪化（再保険損益の591億円悪化を含む）と資産運用環境の変化が重なった結果、税引前<span class="down">▼ 18.3%</span>・中間利益<span class="down">▼ 17.2%</span>・親会社帰属<span class="down">▼ 17.3%</span>と全段階で約2割の減益となった。
+    </div>
+    <div class="highlight">
+      <strong>② ★★最大の注目点：中間包括利益3,484億円（<span class="down">▼ 57.9%</span>）</strong>　親会社の所有者に帰属する中間利益は3,637億円（<span class="down">▼ 17.3%</span>）だが、中間包括利益は前年同期8,282億円から<strong>3,484億円へ<span class="down">▼ 57.9%</span>の急減</strong>。減益率（約<span class="down">▼ 17%</span>）を大きく超える落ち込みで、要因は税引後その他の包括利益が前年同期<span class="up">+3,854億円</span>から当中間期<span class="down">△179億円</span>へマイナス転落したこと。内訳では<strong>負債性金融商品に対する投資が△1,048億円→<span class="down">△2,471億円</span></strong>、<strong>在外営業活動体の為替換算差額が+361億円→<span class="down">△648億円</span></strong>、キャッシュ・フロー・ヘッジが+20億円→<span class="down">△101億円</span>、再保険契約に係る割引率変動差額が+12億円→<span class="down">△250億円</span>と総じて悪化。資本性金融商品に対する投資（+2,871億円→+1,071億円）や保険契約に係る割引率変動差額（+1,656億円→+2,433億円）のプラスでは補い切れなかった。<strong>損益計算書の減益幅だけでは企業価値（資本）の変化を捉えきれない</strong>典型例であり、保有有価証券の評価差額・為替換算調整を含む包括利益ベースでの確認が不可欠。
+    </div>
+    <div class="highlight">
+      <strong>③ ★通期予想は当期利益とEPSのみの開示（修正:有）：</strong>親会社の所有者に帰属する当期利益<strong>4,900億円（<span class="down">▼ 4.0%</span>）</strong>、基本的1株当たり当期利益<strong>343.56円</strong>。<strong>保険収益・税引前利益の通期予想は開示されていない</strong>（当期利益とEPSのみ）点に必ず留意が必要で、トップラインや税引前段階の着地を予想から読み取ることはできない。中間進捗は3,637億円／4,900億円＝<strong>74.2%</strong>と、中間時点で既に通期予想の約4分の3に到達。下期に必要な利益は約<strong>1,263億円</strong>（中間3,637億円の約<strong>34.7%</strong>）にとどまり、<strong>下期は大幅な減速を織り込んだ計画</strong>か、あるいは自然災害等の不確実性を厚めに見込んだ保守的な計画である可能性を示す。なお業績予想の修正は「<strong>有</strong>」で、期初計画から見直されている。
+    </div>
+  </section>
+
+  <!-- 03 財政状態 -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">03</span>
+      <span class="section-title">財政状態・資本政策</span>
+    </div>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">要約中間連結財政状態計算書</div>
+        <div class="data-row">
+          <span class="data-key">資産合計</span>
+          <span class="data-val">294,449.79<span class="data-sub">億円（29兆4,449億円／前期末比 <span class="down">△1,471.74億円</span>）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">資本合計</span>
+          <span class="data-val">65,633.99<span class="data-sub">億円（前期末 64,812.39億円／<span class="up">+821.60億円</span>）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">親会社の所有者に帰属する持分</span>
+          <span class="data-val">65,025.88<span class="data-sub">億円（前期末 64,198.31億円／<span class="up">+827.57億円</span>）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">親会社所有者帰属持分比率</span>
+          <span class="data-val">22.1<span class="data-sub">%（前期末 21.7%／<span class="up">+0.4pt</span>）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">投資有価証券</span>
+          <span class="data-val">195,566.48<span class="data-sub">億円（前期末 201,328.34億円／<span class="down">△5,761.86億円</span>）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">保険契約負債</span>
+          <span class="data-val">184,387.10<span class="data-sub">億円（前期末 186,048.50億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">社債及び借入金</span>
+          <span class="data-val">11,896.32<span class="data-sub">億円（前期末 10,390.38億円）</span></span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title">株式数・資本取引（持分変動計算書）</div>
+        <div class="data-row">
+          <span class="data-key">期末発行済株式数</span>
+          <span class="data-val">1,492,551,732<span class="data-sub">株（前期末と同数）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">期末自己株式数</span>
+          <span class="data-val">71,561,519<span class="data-sub">株（前期末 41,612,213株／<span class="up">約2,995万株増</span>）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">期中平均株式数</span>
+          <span class="data-val">1,439,670,689<span class="data-sub">株（前年同期 1,503,886,532株／約6,422万株・4.3%減）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">自己株式の取得額</span>
+          <span class="data-val" style="color:var(--red);">△1,504.56<span class="data-sub">億円（前年同期 △760.93億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">配当金の支払</span>
+          <span class="data-val" style="color:var(--red);">△1,198.49<span class="data-sub">億円（前年同期 △1,096.96億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">利益剰余金</span>
+          <span class="data-val">53,410.88<span class="data-sub">億円（前期末 49,283.01億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">その他の資本の構成要素</span>
+          <span class="data-val">11,508.24<span class="data-sub">億円（前期末 13,354.34億円／<span class="down">△1,846.10億円</span>）</span></span>
+        </div>
+      </div>
+    </div>
+    <div class="highlight">
+      <strong>③ 持分比率22.1%（<span class="up">+0.4pt</span>）の読み方：</strong>親会社所有者帰属持分比率22.1%という水準は、<strong>保険業の業態特性（保険契約準備金という巨大な負債を抱える構造）</strong>によるもので、一般事業会社の自己資本比率と直接比較してはならない。本中間期末の保険契約負債は18兆4,387億円に達し、これが資産合計29兆4,449億円の大部分に対応する。資産合計は前期末29兆5,921億円から<span class="down">△1,471億円減</span>（投資有価証券が20兆1,328億円→19兆5,566億円へ<span class="down">△5,761億円</span>減少したことが主因）となったが、<strong>親会社の所有者に帰属する持分は6兆4,198億円→6兆5,025億円へ<span class="up">+827億円増加</span></strong>している。包括利益が<span class="down">▼ 57.9%</span>へ急減し、かつ約2,995万株・1,504億円の自己株式取得と1,198億円の配当支払を行いながら持分が増えたのは、中間利益3,637億円の計上がそれらを上回ったため（その他の資本の構成要素は13,354億円→11,508億円へ<span class="down">△1,846億円</span>減少しており、持分の増加は利益剰余金の積み上がりに支えられた構図）。分母の資産が減り分子の持分が増えた結果として比率が<span class="up">+0.4pt</span>改善している点を正しく理解する必要がある。
+    </div>
+    <div class="highlight">
+      <strong>④ 大規模な自己株式取得による還元：</strong>期末自己株式数は41,612,213株→<strong>71,561,519株へ約2,995万株増加</strong>し、取得額は当中間期<strong>1,504億円</strong>（前年同期760億円の約2倍）。期中平均株式数も1,503,886,532株→1,439,670,689株へ<strong>約6,422万株（約4.3%）減少</strong>しており、これが1株当たり指標を支えている。すなわち親会社の所有者に帰属する中間利益は<span class="down">▼ 17.3%</span>の減益だが、<strong>EPSの減少は252.65円／292.29円＝<span class="down">▼ 13.6%</span>にとどまる</strong>（株数減少が約3.7pt分の下支え）。年間配当+10円の増配と大規模な自己株式取得を併用する積極的な還元姿勢が明確。
+    </div>
+  </section>
+
+  <!-- 04 配当 -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">04</span>
+      <span class="section-title">配当</span>
+    </div>
+    <div class="div-row">
+      <div class="div-cell">
+        <div class="div-cell-label">前期実績（2026/3期）</div>
+        <div class="div-cell-val">160.00<span style="font-size:14px;color:var(--mid);">円</span></div>
+        <div class="div-cell-sub">中間77.50 + 期末82.50</div>
+      </div>
+      <div class="div-cell" style="background:var(--accent-pale);">
+        <div class="div-cell-label">当期予想（2027/3期）</div>
+        <div class="div-cell-val" style="color:var(--accent);">170.00<span style="font-size:14px;color:var(--mid);">円</span></div>
+        <div class="div-cell-sub">中間85.00（実績）+ 期末85.00</div>
+      </div>
+      <div class="div-cell">
+        <div class="div-cell-label">前期比増減</div>
+        <div class="div-cell-val" style="color:var(--green);">+10.00<span style="font-size:14px;color:var(--mid);">円</span></div>
+        <div class="div-cell-sub"><span class="up">▲ 6.3%</span>増配／予想の修正:無</div>
+      </div>
+      <div class="div-cell">
+        <div class="div-cell-label">配当性向（予想）</div>
+        <div class="div-cell-val" style="color:var(--accent);">約49.5<span style="font-size:14px;color:var(--mid);">%</span></div>
+        <div class="div-cell-sub">EPS予想343.56円ベース</div>
+      </div>
+    </div>
+    <div class="card" style="margin-top:16px;">
+      <div class="card-title">★★ 短信注記による普通配当・特別配当の内訳</div>
+      <div class="data-row">
+        <span class="data-key">2026年3月期 第2四半期末 77.50円</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">普通配当 60円00銭 ＋ 特別配当 17円50銭</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">2026年3月期 期末 82.50円</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">普通配当 65円00銭 ＋ 特別配当 17円50銭</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">2027年3月期 第2四半期末 85.00円（実績）</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">普通配当 70円00銭 ＋ 特別配当 15円00銭</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">2027年3月期 期末 85.00円（予想）</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">普通配当 70円00銭 ＋ 特別配当 15円00銭</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">普通配当ベース 年間</span>
+        <span class="data-val">125.00 → 140.00<span class="data-sub">円（<span class="up">+15.00円・▲ 12.0%</span>）</span></span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">特別配当ベース 年間</span>
+        <span class="data-val" style="color:var(--red);">35.00 → 30.00<span class="data-sub">円（<span class="down">△5.00円・▼ 14.3%</span>）</span></span>
+      </div>
+    </div>
+    <div class="highlight">
+      <strong>⑥ 配当の実質を正しく読む（重要）：</strong>年間170円は表面上<span class="up">+10円（▲ 6.3%）</span>の増配だが、短信注記の内訳を分解すると構図が異なる。<strong>普通配当は前期125円（60＋65）→当期140円（70＋70）の<span class="up">+15円増配（▲ 12.0%）</span></strong>であり、一方<strong>特別配当は前期35円（17.5＋17.5）→当期30円（15＋15）の<span class="down">△5円減少</span></strong>。すなわち<strong>年間+10円という表面の増配は、普通配当が+15円伸びて特別配当が△5円減った差し引きの結果</strong>であり、<strong>本体の普通配当の伸び（<span class="up">▲ 12.0%</span>）は表面の<span class="up">▲ 6.3%</span>より明確に力強い</strong>。ただし特別配当15円×2回＝年30円が将来終了すれば、<strong>普通配当のみでは140円水準</strong>となり表面の配当額は下がる点も併せて認識しておく必要がある。通期予想EPS343.56円に対し配当170円＝<strong>配当性向約49.5%</strong>。直近に公表されている配当予想からの修正は「<strong>無</strong>」で、期初計画どおりの増配である。配当支払開始予定日は2026年12月3日。
+    </div>
+  </section>
+
+  <!-- 05 主要リスク・トピックス -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">05</span>
+      <span class="section-title">主要リスク・トピックス</span>
+    </div>
+    <div class="risk-grid">
+      <div class="risk-item high">包括利益の急減<br><small>中間包括利益<span class="down">▼ 57.9%</span>。OCIが+3,854億円→△179億円へ転落し、損益の<span class="down">▼ 17%</span>減益を大きく超える資本の目減り</small></div>
+      <div class="risk-item high">資産運用環境の変動<br><small>投資損益5,008億円→1,558億円（<span class="down">▼ 68.9%</span>）。金利・株式市場の変動が投資損益と包括利益・持分に極めて大きく影響</small></div>
+      <div class="risk-item mid-level">自然災害リスク<br><small>国内外の風水害・地震等による保険金支払の増加。保険サービス費用は2兆8,209億円へ2,651億円増加</small></div>
+      <div class="risk-item mid-level">為替変動<br><small>在外営業活動体の為替換算差額が+361億円→<span class="down">△648億円</span>へ転落。海外事業の円換算値にも影響</small></div>
+      <div class="risk-item mid-level">再保険市場の動向<br><small>再保険損益が△2,178億円→<span class="down">△2,769億円</span>へ591億円悪化。再保険コストの上昇が収支を圧迫</small></div>
+      <div class="risk-item">通期予想の情報限定性<br><small>通期は当期利益4,900億円とEPS343.56円のみ開示。保険収益・税引前利益の予想は示されていない</small></div>
+      <div class="risk-item">特別配当の持続性<br><small>年30円（15円×2回）の特別配当が終了すれば普通配当のみ140円水準へ。還元額の変動要因</small></div>
+      <div class="risk-item">海外保険事業の業績<br><small>海外子会社・関連会社の収支と現地の災害・金利・規制動向。持分法投資損益は145億円→409億円へ拡大</small></div>
+      <div class="risk-item">巨大災害の集積リスク<br><small>単一事象による保険金支払の集中。業績予想は一定の前提に基づくもので実現を約束しない旨の注記あり</small></div>
+    </div>
+    <div style="margin-top:10px;font-size:11px;color:var(--mid);text-align:right;">
+      <span style="display:inline-block;width:10px;height:10px;background:var(--red);vertical-align:middle;margin-right:4px;"></span>高リスク
+      <span style="display:inline-block;width:10px;height:10px;background:#E67E22;vertical-align:middle;margin-left:12px;margin-right:4px;"></span>中リスク
+      <span style="display:inline-block;width:10px;height:10px;background:var(--accent);vertical-align:middle;margin-left:12px;margin-right:4px;"></span>その他
+    </div>
+  </section>
+
+  <!-- 06 総評 -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">06</span>
+      <span class="section-title">総評</span>
+    </div>
+    <div class="highlight">
+      保険収益3兆4,125億円（<span class="up">▲ 10.3%</span>）の二桁増収に対し、税引前4,751億円（<span class="down">▼ 18.3%</span>）・中間利益3,664億円（<span class="down">▼ 17.2%</span>）・親会社帰属3,637億円（<span class="down">▼ 17.3%</span>）と<strong>利益は全段階で約2割の減益</strong>という「増収減益」決算。保険サービス損益は3,198億円→3,146億円とほぼ横ばいを維持したが、<strong>投資損益が5,008億円→1,558億円（<span class="down">▼ 68.9%</span>）へ急減</strong>したことが決定的で、前年同期の高水準な資産運用成果からの反落に、再保険損益の591億円悪化が重なった。<br><br>
+      しかし最も重視すべきは<strong>中間包括利益3,484億円（<span class="down">▼ 57.9%</span>）</strong>である。損益の減益率（約<span class="down">▼ 17%</span>）を大きく超える急減であり、負債性金融商品に対する投資（<span class="down">△2,471億円</span>）・為替換算差額（<span class="down">△648億円</span>）・再保険契約割引率変動差額（<span class="down">△250億円</span>）といったその他の包括利益が大きくマイナスに働いた結果、税引後OCIは+3,854億円→<span class="down">△179億円</span>へ転落した。<strong>損益計算書の減益幅だけでは企業価値の変化を捉えきれない</strong>点を強く意識すべき局面である。<br><br>
+      財政状態は資産合計29兆4,449億円（<span class="down">△1,471億円</span>）に対し<strong>親会社の所有者に帰属する持分は6兆4,198億円→6兆5,025億円へ<span class="up">+827億円増加</span></strong>し、持分比率は22.1%（<span class="up">+0.4pt</span>）へ改善。包括利益の急減と約2,995万株・1,504億円の自己株式取得、1,198億円の配当支払を同時に吸収しながら持分が増えたのは中間利益3,637億円の寄与による。なお22.1%という比率は<strong>保険契約負債18兆4,387億円を抱える保険業の業態特性</strong>によるもので、一般事業会社の自己資本比率と直接比較できない。<br><br>
+      株主還元は積極的で、期中平均株式数が約6,422万株（4.3%）減少したことにより、<span class="down">▼ 17.3%</span>の減益に対しEPSの減少は<span class="down">▼ 13.6%</span>（252.65円）にとどまった。配当は年間170円（<span class="up">+10円・▲ 6.3%</span>、予想の修正:無）だが、<strong>内訳は普通配当125円→140円（<span class="up">+15円・▲ 12.0%</span>）／特別配当35円→30円（<span class="down">△5円</span>）</strong>であり、本体の普通配当の伸びは表面以上に力強い一方、特別配当年30円が将来終了すれば水準が下がる点にも留意が必要。通期予想EPS343.56円に対し配当性向約49.5%。<br><br>
+      <strong>配当方針について：</strong>本中間期決算短信には配当の内訳（普通配当・特別配当）の注記はあるものの、<strong>累進配当方針・DOE目標・配当性向目標・修正利益ベースの還元方針といった明示的な記載は無し</strong>（別添の決算説明資料に委ねられている）。実績面では年間170円への増配と1,504億円の自己株式取得を併用する積極還元姿勢、および普通配当を70円＋70円へ引き上げる一方で特別配当を15円＋15円へ縮小するという「普通配当重視」への移行が読み取れる。<br><br>
+      <strong>通期は当期利益4,900億円（<span class="down">▼ 4.0%</span>）・EPS343.56円のみの開示</strong>（保険収益・税引前利益の予想は無し、業績予想の修正:有）。中間進捗は<strong>74.2%</strong>で、下期に必要な利益は約1,263億円（中間の約34.7%）にとどまるため、下期の大幅減速を織り込んだ計画か、自然災害等の不確実性を厚めに見込んだ保守的な計画である可能性が高い。増収基調・積極還元・高い中間進捗という強みと、包括利益の急減・運用環境依存・通期開示の限定性というリスクを併せて評価すべき決算である。
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  本資料はＭＳ＆ＡＤインシュアランスグループホールディングス株式会社（8725）2027年3月期第2四半期（中間期）決算短信〔IFRS〕（連結）に基づく要約です。投資判断は自己責任にてお願いいたします。
+</footer>
+
+</body>
+</html>

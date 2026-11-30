@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>東京海上ホールディングス株式会社 2027年3月期 第2四半期（中間期） 決算要約</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600;700&family=Noto+Sans+JP:wght@300;400;500&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary: #0F3A5E;
+    --primary-light: #1C5480;
+    --primary-dark: #0A2840;
+    --accent: #C89A3C;
+    --accent-light: #DCB463;
+    --accent-pale: #F7EFDB;
+    --dark: #1A1A1A;
+    --charcoal: #2D2D2D;
+    --mid: #5A5A5A;
+    --light: #F7F6F2;
+    --white: #FFFFFF;
+    --red: #C0392B;
+    --green: #1E7E4A;
+    --border: rgba(15,58,94,0.15);
+    --border-light: rgba(0,0,0,0.08);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Noto Sans JP', sans-serif; background: var(--light); color: var(--dark); line-height: 1.7; }
+
+  header { background: var(--primary-dark); padding: 56px 48px 40px; position: relative; overflow: hidden; }
+  header::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, var(--accent), var(--accent-light), var(--accent)); }
+  header::after { content: 'Insurance'; position: absolute; right: -10px; top: 50%; transform: translateY(-50%); font-family: 'DM Serif Display', serif; font-size: 100px; font-weight: 700; color: rgba(255,255,255,0.05); pointer-events: none; white-space: nowrap; letter-spacing: -0.02em; }
+  .header-tag { display: inline-block; font-size: 11px; letter-spacing: 0.15em; color: var(--accent-light); border: 1px solid var(--accent); padding: 4px 12px; margin-bottom: 16px; }
+  header h1 { font-family: 'Noto Serif JP', serif; font-size: 26px; font-weight: 700; color: var(--white); margin-bottom: 8px; letter-spacing: 0.05em; }
+  header .subtitle { font-size: 13px; color: rgba(255,255,255,0.45); letter-spacing: 0.1em; }
+  .header-meta { margin-top: 24px; display: flex; gap: 24px; flex-wrap: wrap; }
+  .meta-item { font-size: 12px; color: rgba(255,255,255,0.4); }
+  .meta-item span { color: var(--accent-light); font-weight: 500; }
+
+  main { max-width: 900px; margin: 0 auto; padding: 48px 24px 80px; }
+
+  .kpi-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); margin-bottom: 48px; animation: fadeUp 0.6s ease both; }
+  .kpi-item { background: var(--white); padding: 24px 18px; text-align: center; transition: background 0.2s; }
+  .kpi-item:hover { background: var(--accent-pale); }
+  .kpi-label { font-size: 10px; letter-spacing: 0.12em; color: var(--mid); margin-bottom: 8px; }
+  .kpi-value { font-family: 'DM Serif Display', serif; font-size: 26px; color: var(--dark); line-height: 1.1; }
+  .kpi-unit { font-size: 11px; color: var(--mid); }
+  .kpi-change { font-size: 11px; margin-top: 6px; font-weight: 500; }
+  .up { color: var(--green); }
+  .down { color: var(--red); }
+
+  section { margin-bottom: 44px; animation: fadeUp 0.6s ease both; }
+  section:nth-child(2) { animation-delay: 0.1s; }
+  section:nth-child(3) { animation-delay: 0.15s; }
+  section:nth-child(4) { animation-delay: 0.2s; }
+  section:nth-child(5) { animation-delay: 0.25s; }
+  section:nth-child(6) { animation-delay: 0.3s; }
+  .section-header { display: flex; align-items: center; gap: 14px; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
+  .section-number { font-family: 'DM Serif Display', serif; font-size: 13px; color: var(--accent); letter-spacing: 0.05em; }
+  .section-title { font-family: 'Noto Serif JP', serif; font-size: 17px; font-weight: 600; color: var(--dark); letter-spacing: 0.05em; }
+
+  .card { background: var(--white); border: 1px solid var(--border-light); padding: 28px 32px; margin-bottom: 16px; }
+  .card-title { font-size: 12px; letter-spacing: 0.1em; color: var(--accent); margin-bottom: 14px; font-weight: 500; }
+  .data-row { display: flex; justify-content: space-between; align-items: baseline; padding: 10px 0; border-bottom: 1px solid rgba(0,0,0,0.06); font-size: 14px; }
+  .data-row:last-child { border-bottom: none; }
+  .data-key { color: var(--mid); }
+  .data-val { font-family: 'DM Serif Display', serif; font-size: 17px; color: var(--dark); }
+  .data-sub { font-size: 11px; color: var(--mid); margin-left: 6px; font-family: 'Noto Sans JP', sans-serif; }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+  .seg-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 4px; }
+  .seg-item { background: var(--white); border: 1px solid var(--border-light); border-top: 3px solid var(--primary); padding: 14px 16px; font-size: 13px; }
+  .seg-item.decline { border-top-color: var(--red); }
+  .seg-item.star { border-top-color: var(--accent); }
+  .seg-name { font-weight: 500; color: var(--primary); margin-bottom: 6px; font-size: 12px; }
+  .seg-row { display: flex; justify-content: space-between; font-size: 12px; color: var(--mid); padding: 2px 0; }
+  .seg-row span:last-child { font-family: 'DM Serif Display', serif; font-size: 13px; color: var(--dark); }
+
+  .risk-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .risk-item { background: var(--white); border: 1px solid var(--border-light); border-left: 3px solid var(--accent); padding: 14px 16px; font-size: 13px; color: var(--charcoal); line-height: 1.5; }
+  .risk-item.high { border-left-color: var(--red); }
+  .risk-item.mid-level { border-left-color: #E67E22; }
+  .risk-item small { color: var(--mid); font-size: 11px; }
+
+  .highlight { background: var(--accent-pale); border-left: 4px solid var(--accent); padding: 18px 24px; margin-top: 16px; font-size: 14px; color: var(--charcoal); line-height: 1.7; }
+  .highlight strong { color: var(--dark); }
+  .highlight.neutral { background: #f0f1f4; border-left-color: var(--primary); }
+
+  .div-row { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 1px; background: var(--border); border: 1px solid var(--border); }
+  .div-cell { background: var(--white); padding: 18px 16px; text-align: center; }
+  .div-cell-label { font-size: 11px; color: var(--mid); margin-bottom: 6px; letter-spacing: 0.05em; }
+  .div-cell-val { font-family: 'DM Serif Display', serif; font-size: 22px; color: var(--dark); }
+  .div-cell-sub { font-size: 11px; color: var(--mid); }
+
+  footer { background: var(--primary-dark); padding: 24px 48px; text-align: center; font-size: 11px; color: rgba(255,255,255,0.3); letter-spacing: 0.08em; border-top: 1px solid var(--accent); }
+
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+  @media (max-width: 640px) {
+    header { padding: 40px 24px 32px; }
+    .kpi-strip { grid-template-columns: repeat(2, 1fr); }
+    .two-col { grid-template-columns: 1fr; }
+    .risk-grid, .seg-grid { grid-template-columns: 1fr; }
+    .div-row { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-tag">Earnings Summary · IFRS · Consolidated · Q2 (Interim)</div>
+  <h1>東京海上ホールディングス株式会社</h1>
+  <p class="subtitle">2027年3月期　第2四半期（中間期）決算短信〔ＩＦＲＳ〕（連結）要約　／　証券コード 8766</p>
+  <div class="header-meta">
+    <div class="meta-item">決算発表日 <span>2026年11月19日</span></div>
+    <div class="meta-item">対象期間 <span>2026年4月1日〜2026年9月30日</span></div>
+    <div class="meta-item">上場 <span>東証</span></div>
+    <div class="meta-item">取締役社長 <span>小池 昌洋</span></div>
+  </div>
+</header>
+
+<main>
+
+  <div class="kpi-strip">
+    <div class="kpi-item">
+      <div class="kpi-label">保険収益</div>
+      <div class="kpi-value">42,236<span class="kpi-unit">億円</span></div>
+      <div class="kpi-change up">▲ 12.7%</div>
+    </div>
+    <div class="kpi-item">
+      <div class="kpi-label">税引前中間利益</div>
+      <div class="kpi-value">6,838<span class="kpi-unit">億円</span></div>
+      <div class="kpi-change up">▲ 12.3%</div>
+    </div>
+    <div class="kpi-item">
+      <div class="kpi-label">親会社所有者帰属中間利益</div>
+      <div class="kpi-value">4,784<span class="kpi-unit">億円</span></div>
+      <div class="kpi-change up">▲ 7.9%</div>
+    </div>
+    <div class="kpi-item">
+      <div class="kpi-label">中間包括利益合計額</div>
+      <div class="kpi-value">2,695<span class="kpi-unit">億円</span></div>
+      <div class="kpi-change down">▼ 63.7%</div>
+    </div>
+  </div>
+
+  <!-- 01 事業概要 -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">01</span>
+      <span class="section-title">事業概要</span>
+    </div>
+    <div class="card">
+      <div class="card-title">事業構成・開示体制</div>
+      <div class="data-row">
+        <span class="data-key">主要事業</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">保険持株会社（国内損害保険・国内生命保険・海外保険・ソリューション事業）</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">報告セグメント</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">当中間期より3区分（国内保険／海外保険／ソリューション）へ変更</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">会計基準</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">IFRS（2026年3月期から任意適用。前年同期の増減率は短信上「－」表記）</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">問合せ先</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">経営企画部 グローバルコミュニケーショングループ マネージャー 信澤 祐介（東京海上日動火災保険株式会社広報部常駐・TEL: 03-6704-4268）</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">補足説明資料・説明会</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">決算補足説明資料:有／決算説明会:有（アナリスト・機関投資家向け）</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">スケジュール</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">半期報告書提出予定日 2026年11月19日／配当支払開始予定日 2026年12月14日</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">株式分割</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">2026年10月1日付で普通株式1株につき15株の割合で株式分割を実施</span>
+      </div>
+    </div>
+    <div class="highlight">国内外で損害保険・生命保険を引き受ける大手保険グループ。当中間期は保険収益42,236億円（+12.7%）、税引前中間利益6,838億円（+12.3%）、親会社所有者帰属中間利益4,784億円（+7.9%）と全利益段階で増益。同社が本業の実力値とする<strong>修正純利益は5,248億円（+8.8%）・修正EPS 18.4円</strong>。報告セグメントは事業部体制の変更に伴い当中間期より従来の4区分（国内損害保険／国内生命保険／海外保険／ソリューション・その他）から<strong>3区分（国内保険／海外保険／ソリューション）</strong>へ変更され、セグメント利益の指標も当期利益から修正純利益へ変更された。一方で<strong>中間包括利益合計額は2,695億円（△63.7%）と急減</strong>しており、損益と包括利益が真逆の方向に動いた点が当決算の最大の論点。2026年10月1日付で1株→15株の株式分割を実施したため、1株当たり金額は分割後換算と分割前が混在して開示されている。</div>
+  </section>
+
+  <!-- 02 業績ハイライト -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">02</span>
+      <span class="section-title">業績ハイライト</span>
+    </div>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">損益サマリー（中間期・IFRS連結）</div>
+        <div class="data-row">
+          <span class="data-key">保険収益</span>
+          <span class="data-val">42,236<span class="data-sub">億円 +12.7%（前年 37,466億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">保険サービス損益</span>
+          <span class="data-val" style="color:var(--green);">6,958<span class="data-sub">億円 +969億円（前年 5,988億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">金融損益</span>
+          <span class="data-val" style="color:var(--green);">2,386<span class="data-sub">億円 +269億円（前年 2,116億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">税引前中間利益</span>
+          <span class="data-val">6,838<span class="data-sub">億円 +12.3%（前年 6,092億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">中間利益</span>
+          <span class="data-val">5,144<span class="data-sub">億円 +9.9%（前年 4,681億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">親会社所有者帰属中間利益</span>
+          <span class="data-val">4,784<span class="data-sub">億円 +7.9%（前年 4,435億円）</span></span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title">修正純利益・1株当たり指標</div>
+        <div class="data-row">
+          <span class="data-key">修正純利益</span>
+          <span class="data-val" style="color:var(--green);">5,248<span class="data-sub">億円 +8.8%（前年 4,824億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">修正EPS</span>
+          <span class="data-val">18.4<span class="data-sub">円（前年 16.8円・分割後換算）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">基本的1株当たり中間利益</span>
+          <span class="data-val">16.79<span class="data-sub">円（前年 15.45円・いずれも分割後換算）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">希薄化後1株当たり中間利益</span>
+          <span class="data-val">16.78<span class="data-sub">円（前年 15.44円・分割後換算）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">中間包括利益合計額</span>
+          <span class="data-val" style="color:var(--red);">2,695<span class="data-sub">億円 △63.7%（前年 7,425億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">その他の包括利益</span>
+          <span class="data-val" style="color:var(--red);">△2,449<span class="data-sub">億円（前年 +2,744億円）</span></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="seg-grid">
+      <div class="seg-item">
+        <div class="seg-name">国内保険事業</div>
+        <div class="seg-row"><span>保険収益</span><span>17,098億円</span></div>
+        <div class="seg-row"><span>前年同期</span><span>16,352億円</span></div>
+        <div class="seg-row"><span>修正純利益</span><span class="up">1,830億円 +16.0%</span></div>
+        <div class="seg-row"><span>内訳（損保/生保 修正純利益）</span><span>1,381 / 448億円</span></div>
+      </div>
+      <div class="seg-item star">
+        <div class="seg-name">海外保険事業</div>
+        <div class="seg-row"><span>保険収益</span><span>25,321億円</span></div>
+        <div class="seg-row"><span>前年同期</span><span>21,455億円</span></div>
+        <div class="seg-row"><span>修正純利益</span><span class="up">3,424億円 +6.9%</span></div>
+        <div class="seg-row"><span>保険収益増減</span><span class="up">+3,866億円 +18.0%</span></div>
+      </div>
+      <div class="seg-item">
+        <div class="seg-name">ソリューション事業</div>
+        <div class="seg-row"><span>売上収益</span><span>1,361億円</span></div>
+        <div class="seg-row"><span>前年同期</span><span>1,306億円</span></div>
+        <div class="seg-row"><span>修正純利益</span><span>21億円 +0億円</span></div>
+        <div class="seg-row"><span>売上収益増減</span><span class="up">+55億円 +4.2%</span></div>
+      </div>
+    </div>
+
+    <div class="highlight neutral" style="margin-top:16px;">
+      <strong>※ セグメント数値は決算短信「(セグメント情報) 4. 報告セグメントごとの損益等に関する情報」の実数値：</strong>当中間期より事業部体制の変更に伴い報告セグメントが4区分から3区分へ変更され、セグメント利益の指標も親会社の所有者に帰属する当期利益から<strong>修正純利益</strong>へ変更された（前年同期の数値も変更後の区分で組み替え）。国内損害保険・国内生命保険は国内保険事業の内訳として参考開示。国内生命保険の契約上のサービス・マージン（CSM）残高は前期末比<span class="down">△38億円</span>の11,458億円。国内保険事業の保険収益は損保15,743億円（+715億円）・生保1,354億円（+30億円）。
+    </div>
+
+    <div class="highlight">
+      <strong>◆ 重点①　増収だが利益段階を下るほど増益率が縮小：</strong>保険収益は+12.7%の高い増収（保険収益およびソリューション事業売上収益の合計は4兆3,484億円で+4,836億円）となったが、増益率は<strong>税引前+12.3% → 中間利益+9.9% → 親会社所有者帰属+7.9%</strong>と段階を下るごとに縮小している。要因は、法人所得税費用が1,411億円→1,694億円へ増加（実効税率24.8%）したことと、非支配持分に帰属する中間利益が246億円→<strong>360億円</strong>へ増加したことである。後者は海外保険事業（非支配持分帰属利益360億円）の伸びを反映しており、海外の成長が必ずしも全額親会社株主に帰属しない構造を示す。収益の伸びが最終利益まで十分に通っていない構図であり、保険サービス損益+969億円・金融損益+269億円の増加に対し、一般管理費が3,361億円→<strong>3,954億円（+592億円）</strong>へ膨らんだことも利益率を押さえた。
+    </div>
+
+    <div class="highlight">
+      <strong>★★ 重点②　中間包括利益2,695億円（△63.7%）が最大の注目点：</strong>親会社所有者帰属中間利益4,784億円（+7.9%）に対し、中間包括利益合計額は前年同期7,425億円から<strong>2,695億円へ△63.7%の大幅減</strong>となった。その他の包括利益が<span class="down">△2,449億円</span>（前年同期は+2,744億円）とマイナスに転じたためで、内訳は負債性金融商品に対する投資<span class="down">△5,306億円</span>（金利上昇による保有債券の評価減）、キャッシュ・フロー・ヘッジ<span class="down">△145億円</span>、在外営業活動体の換算差額<span class="down">△605億円</span>、再保険契約に係る割引率変動差額<span class="down">△547億円</span>で、保険契約に係る割引率変動差額+3,385億円・資本性金融商品に対する投資+767億円が一部を打ち消したにとどまる。<strong>損益は増益なのに包括利益は急減という真逆の方向</strong>である。<br><br>
+      この事実は貸借対照表と完全に整合する。資本合計は8兆523億円→8兆550億円と<strong>ほぼ横ばい</strong>、親会社の所有者に帰属する持分は7兆9,555億円→<strong>7兆9,174億円へ△381億円減少</strong>した。<strong>中間利益4,784億円を稼いでも持分は減っている</strong>のである。持分変動計算書によれば、中間利益+4,784億円に対し、その他の資本の構成要素<span class="down">△2,422億円</span>、剰余金の配当<span class="down">△2,113億円</span>、自己株式の取得<span class="down">△3,558億円</span>（処分+2,885億円）が差し引かれた結果である。<strong>包括利益の減少と株主還元（配当・自己株式取得）が稼いだ利益を相殺した</strong>という構造を正しく理解する必要がある。
+    </div>
+
+    <div class="highlight">
+      <strong>◆ 重点③　同社独自指標「修正純利益」の意味：</strong>当中間期の修正純利益は5,248億円（524,752百万円・+8.8%）で、IFRS上の親会社所有者帰属中間利益4,784億円（+7.9%）を上回る。短信注記は『修正純利益および修正EPSは、当社グループ全体の業績を示す経営指標です。<strong>これらはIFRSで定義されている指標ではありませんが</strong>、投資者にとって有用であると考え、開示しています。』と明記しており、定義は以下の通り。<br><br>
+      ・<strong>修正純利益＝親会社の所有者に帰属する当期利益 － ALM・ヘッジ関連損益 － キャピタル損益 － 事業投資関連損益</strong>（ALM＝Asset Liability Management／資産・負債総合管理）<br>
+      ・<strong>修正EPS＝修正純利益÷期中平均株式数</strong>　／　<strong>修正ROE＝修正純利益÷修正純資産（平均残高ベース）</strong>　（修正純資産＝親会社の所有者に帰属する持分－含み損益（AOCI））<br><br>
+      控除項目はセグメント注記で、ALM・ヘッジ関連損益＝ALM目的の債券およびデリバティブ取引から生じる売却損益・評価損益等、キャピタル損益＝金融商品等から生じる売却損益・評価損益・予想信用損失等、事業投資関連損益＝事業投資に係る無形資産の償却費およびのれん・無形資産の減損損失等と定義される。当中間期の控除額はALM・ヘッジ関連損益+250億円、キャピタル損益<span class="down">△511億円</span>、事業投資関連損益<span class="down">△202億円</span>。すなわち修正純利益は<strong>市場変動や資産売却の影響を除いた本業（保険引受）の実力値</strong>を示す指標であり、修正EPSは18.4円（前年同期16.8円）。<strong>IFRSで定義された指標ではない</strong>点を踏まえ、IFRS利益と併読すべきである。
+    </div>
+
+    <div class="card" style="margin-top:16px;">
+      <div class="card-title">2027年3月期 通期連結業績予想（予想の修正:有）</div>
+      <div class="two-col">
+        <div>
+          <div class="data-row">
+            <span class="data-key">親会社所有者帰属当期利益</span>
+            <span class="data-val">8,300<span class="data-sub">億円 +56.2%</span></span>
+          </div>
+          <div class="data-row">
+            <span class="data-key">基本的1株当たり当期利益</span>
+            <span class="data-val">29.44<span class="data-sub">円（分割後／分割前換算441.71円）</span></span>
+          </div>
+          <div class="data-row">
+            <span class="data-key">中間進捗（当期利益ベース）</span>
+            <span class="data-val" style="color:var(--green);">57.6<span class="data-sub">% （4,784億円 / 8,300億円）</span></span>
+          </div>
+        </div>
+        <div>
+          <div class="data-row">
+            <span class="data-key">修正純利益</span>
+            <span class="data-val">9,700<span class="data-sub">億円 +10.0%</span></span>
+          </div>
+          <div class="data-row">
+            <span class="data-key">修正EPS / 修正ROE</span>
+            <span class="data-val">34.4<span class="data-sub">円（分割前換算516.2円） / 13.4%</span></span>
+          </div>
+          <div class="data-row">
+            <span class="data-key">中間進捗（修正純利益ベース）</span>
+            <span class="data-val" style="color:var(--green);">54.1<span class="data-sub">% （5,248億円 / 9,700億円）</span></span>
+          </div>
+        </div>
+      </div>
+      <div class="highlight neutral" style="margin-top:12px;">
+        <strong>※ 予想の前提（短信記載）：</strong>保険収益は国内保険事業3兆4,460億円・海外保険事業4兆9,650億円を見込む。当年度発生の自然災害に係る正味発生保険金は国内保険事業<strong>910億円</strong>・海外保険事業<strong>700億円</strong>を見込む。市場金利・為替レート・株式相場は<strong>2026年9月末から大きくは変動しない前提</strong>。直近に公表されている業績予想からの修正の有無：<strong>有</strong>。
+      </div>
+    </div>
+
+    <div class="highlight">
+      <strong>★★ 重点④　通期当期利益+56.2%という数字の読み方（極めて重要）：</strong>通期の親会社所有者帰属当期利益は8,300億円・<strong>+56.2%</strong>という大幅増益計画だが、<strong>同社自身が本業の実力値とする修正純利益は9,700億円で+10.0%にとどまる</strong>。この乖離は、IFRS上の当期利益にはALM・ヘッジ関連損益やキャピタル損益（資産売却益等）が含まれる一方、修正純利益はそれらを控除するためである。したがって<strong>+56.2%を本業の成長率と誤読してはならない</strong>。実力ベースの成長率は+10.0%であり、修正ROEは13.4%の計画。中間時点の進捗は当期利益ベースで<strong>57.6%</strong>（4,784億円/8,300億円）、修正純利益ベースで<strong>54.1%</strong>（5,248億円/9,700億円）と、いずれも半分超に到達している。なお通期予想は「修正の有無：有」であり、修正純利益9,700億円は上記の自然災害・市場前提の見直しを織り込んだ水準。市場前提が「2026年9月末から大きくは変動しない」ことを置いている点も、下期の実績が前提乖離で振れ得ることを意味する。
+    </div>
+  </section>
+
+  <!-- 03 財政状態 -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">03</span>
+      <span class="section-title">財政状態</span>
+    </div>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">バランスシート（2026年9月30日）</div>
+        <div class="data-row">
+          <span class="data-key">資産合計</span>
+          <span class="data-val" style="color:var(--red);">32兆9,604<span class="data-sub">億円（前期末 33兆26億円 / △421億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">負債合計</span>
+          <span class="data-val">24兆9,054<span class="data-sub">億円（前期末 24兆9,502億円 / △447億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">資本合計</span>
+          <span class="data-val">8兆550<span class="data-sub">億円（前期末 8兆523億円 / +26億円・ほぼ横ばい）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">親会社の所有者に帰属する持分</span>
+          <span class="data-val" style="color:var(--red);">7兆9,174<span class="data-sub">億円（前期末 7兆9,555億円 / △381億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">親会社所有者帰属持分比率</span>
+          <span class="data-val" style="color:var(--red);">24.0<span class="data-sub">% （前期末 24.1% / △0.1pt）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">保険契約負債 / 投資有価証券</span>
+          <span class="data-val">19兆9,941<span class="data-sub">億円 / 20兆4,618億円（前期末 20兆2,191億円 / 21兆627億円）</span></span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title">持分の内訳と変動要因（親会社所有者帰属持分）</div>
+        <div class="data-row">
+          <span class="data-key">利益剰余金</span>
+          <span class="data-val" style="color:var(--green);">7兆5,205<span class="data-sub">億円（前期末 7兆131億円 / +5,074億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">自己株式</span>
+          <span class="data-val" style="color:var(--red);">△3,917<span class="data-sub">億円（前期末 △3,041億円 / △876億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">その他の資本の構成要素</span>
+          <span class="data-val" style="color:var(--red);">6,386<span class="data-sub">億円（前期末 1兆966億円 / △4,580億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">当中間期の自己株式取得</span>
+          <span class="data-val" style="color:var(--red);">△3,558<span class="data-sub">億円（処分 +2,885億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">当中間期の剰余金の配当</span>
+          <span class="data-val" style="color:var(--red);">△2,113<span class="data-sub">億円（前年同期 △1,750億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">現金及び現金同等物</span>
+          <span class="data-val" style="color:var(--green);">2兆8,747<span class="data-sub">億円（前期末 2兆3,324億円 / +5,423億円）</span></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="highlight">
+      <strong>★ 持分比率24.0%の読み方（必読の注記）：</strong>親会社所有者帰属持分比率24.0%（前期末24.1%・<span class="down">△0.1pt</span>）は、<strong>保険業の業態特性によるもので一般事業会社の自己資本比率と直接比較できない</strong>。保険会社は保険料を預かり将来の保険金支払に備える<strong>保険契約準備金という大きな負債</strong>を抱える構造であり、当社も資産合計32兆9,604億円に対し保険契約負債19兆9,941億円・再保険契約負債235億円を計上している。したがって24.0%という水準は資本不足を意味せず、むしろ保険持株会社としては厚い資本基盤である。比率の<span class="down">△0.1pt</span>低下は、分母の資産合計が△421億円縮小する一方で分子の親会社所有者帰属持分が△381億円減少したことによる。なお自己株式数は<strong>832,307,520株→813,011,625株へ減少</strong>している（いずれも分割後換算ベース）が、これは自己株式の取得3,558億円を上回る規模の処分2,885億円が行われたこと等を反映しており、金額ベースの自己株式は△3,041億円→△3,917億円へ増加（控除額拡大）している点に注意。期末発行済株式数は29,010,000,000株（前期末同数・分割後換算）、期中平均株式数は28,478,668,120株（前年同期 28,687,783,405株）。
+    </div>
+  </section>
+
+  <!-- 04 配当 -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">04</span>
+      <span class="section-title">配当</span>
+    </div>
+    <div class="div-row">
+      <div class="div-cell">
+        <div class="div-cell-label">前期実績（2026/3期・分割後換算）</div>
+        <div class="div-cell-val">14.53<span style="font-size:14px;color:var(--mid);">円</span></div>
+        <div class="div-cell-sub">分割前 年間218.00円（中間105.50＋期末112.50）</div>
+      </div>
+      <div class="div-cell" style="background:var(--accent-pale);">
+        <div class="div-cell-label">当期予想（2027/3期・分割後換算）</div>
+        <div class="div-cell-val" style="color:var(--accent);">16.34<span style="font-size:14px;color:var(--mid);">円</span></div>
+        <div class="div-cell-sub">分割前換算 年間245.05円（短信注記）</div>
+      </div>
+      <div class="div-cell">
+        <div class="div-cell-label">前期比増減（分割前ベース）</div>
+        <div class="div-cell-val" style="color:var(--green);">+27.05<span style="font-size:14px;color:var(--mid);">円</span></div>
+        <div class="div-cell-sub">+12.4% 増配（分割後換算 +1.81円）</div>
+      </div>
+      <div class="div-cell">
+        <div class="div-cell-label">配当性向（予想）</div>
+        <div class="div-cell-val" style="color:var(--accent);">約47.5<span style="font-size:14px;color:var(--mid);">%</span></div>
+        <div class="div-cell-sub">修正EPS34.4円ベース（IFRS EPS29.44円ベースでは約55.5%）</div>
+      </div>
+    </div>
+    <div class="highlight">
+      <strong>★★ 株式分割（2026年10月1日付 1株→15株）を跨ぐため、配当表示は極めて複雑：減配ではなく増配です。</strong><br><br>
+      短信の配当欄は<strong>分割前の金額と分割後の金額が混在</strong>している。2027年3月期の第2四半期末配当金<strong>122.50円は株式分割前の金額</strong>、期末配当金予想<strong>8.17円は株式分割後の金額</strong>である。そのため短信は『2027年3月期（予想）の1株当たり年間配当金合計は、株式分割の実施により、<strong>第2四半期末配当金と期末配当金との単純合計ができないため記載していません</strong>』と明記し、年間合計欄を空欄としている。あわせて『<strong>株式分割を考慮しない場合の2027年3月期（予想）の1株当たりの期末配当金は122.55円、年間配当金合計は245.05円となります</strong>』という注記が付されている。<br><br>
+      <strong>表示上は「122.50円 → 8.17円」と激減して見えるが、これは分割前と分割後という基準の違いによる見かけ上の数字であり、実質は増配である。</strong>分割を考慮しない（分割前）ベースで整理すると、前期2026年3月期の年間配当218.00円（中間105.50円＋期末112.50円、いずれも分割前）に対し、当期2027年3月期は<strong>245.05円（第2四半期末122.50円＋期末予想122.55円）</strong>で、<strong>+27.05円・+12.4%の増配</strong>となる。<br><br>
+      CLAUDE.md の分割後換算統一ルールに従い分割後換算を基準に据えると、前期年間配当は<strong>14.53円</strong>（分割前218.00円÷15、カッコ書き注記：分割前実績は中間105.50円＋期末112.50円＝年間218.00円）、当期予想年間配当は<strong>16.34円</strong>（分割前換算245.05円÷15）に相当し、<strong>分割後換算で+1.81円の増配</strong>。第2四半期末配当122.50円（分割前）は分割後換算で約8.17円、期末予想8.17円（分割後）は分割前換算122.55円である。<br><br>
+      <strong>配当予想の修正：無</strong>（業績予想は「有」だが配当予想は修正されていない）。配当性向は通期修正EPS34.4円に対し約47.5%、IFRS上の基本的1株当たり当期利益29.44円に対しては約55.5%となる。<strong>なお本決算短信には累進配当方針・DOE目標・配当性向目標といった配当方針の明示的な記載は無く</strong>、方針面は当社ウェブサイトの決算説明資料「2026年度第2四半期決算概要及び通期業績予想（IFRS）」や中期経営計画の確認が必要。ただし当中間期には配当2,113億円に加え<strong>自己株式取得3,558億円</strong>を実施しており、配当と自己株式取得を併用した積極的な総還元姿勢が実績として確認できる。
+    </div>
+  </section>
+
+  <!-- 05 主要リスク・トピックス -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">05</span>
+      <span class="section-title">主要リスク・トピックス</span>
+    </div>
+    <div class="risk-grid">
+      <div class="risk-item high">自然災害による保険金支払<br><small>通期前提は国内保険910億円・海外保険700億円の正味発生保険金。国内外の風水害・地震の発生次第で大きく変動</small></div>
+      <div class="risk-item high">金利・株式市場の変動<br><small>包括利益と持分への影響が極めて大きい。当中間期は負債性金融商品の評価△5,306億円がその他の包括利益を△2,449億円に押し下げ</small></div>
+      <div class="risk-item mid-level">為替変動と海外事業への依存<br><small>海外保険の保険収益25,321億円＝連結の約6割。在外営業活動体の換算差額は△605億円</small></div>
+      <div class="risk-item mid-level">キャピタル損益依存と指標の乖離<br><small>通期当期利益+56.2%に対し修正純利益は+10.0%。ALM・ヘッジ／キャピタル／事業投資損益の振れが当期利益を左右</small></div>
+      <div class="risk-item mid-level">再保険市場の動向と巨大災害の集積リスク<br><small>当中間期の再保険損益は△2,326億円（前年△1,972億円）。再保険コストの上昇と巨大災害の集積が収益を圧迫</small></div>
+      <div class="risk-item">株式分割の実施（2026年10月1日付 1株→15株）<br><small>流動性向上の一方、配当表示が分割前後で混在。年間配当合計は短信上「記載なし」</small></div>
+      <div class="risk-item">報告セグメントの変更<br><small>当中間期より4区分→3区分、セグメント利益も当期利益→修正純利益へ変更。時系列比較には組替後数値の使用が必要</small></div>
+      <div class="risk-item">株主還元の実施<br><small>当中間期に配当2,113億円＋自己株式取得3,558億円。自己株式数は832,307,520株→813,011,625株へ減少（分割後換算）</small></div>
+      <div class="risk-item">海外子会社の業績と買収案件<br><small>海外保険の修正純利益3,424億円（+220億円・+6.9%）。事業投資関連損益△202億円（無形資産償却・のれん減損等）</small></div>
+    </div>
+    <div style="margin-top:10px;font-size:11px;color:var(--mid);text-align:right;">
+      <span style="display:inline-block;width:10px;height:10px;background:var(--red);vertical-align:middle;margin-right:4px;"></span>高リスク
+      <span style="display:inline-block;width:10px;height:10px;background:#E67E22;vertical-align:middle;margin-left:12px;margin-right:4px;"></span>中リスク
+      <span style="display:inline-block;width:10px;height:10px;background:var(--accent);vertical-align:middle;margin-left:12px;margin-right:4px;"></span>その他
+    </div>
+  </section>
+
+  <!-- 06 総評 -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">06</span>
+      <span class="section-title">総評</span>
+    </div>
+    <div class="highlight">
+      当中間期は保険収益42,236億円（+12.7%）の増収と全利益段階の増益（税引前6,838億円+12.3%／中間利益5,144億円+9.9%／親会社所有者帰属4,784億円+7.9%）を達成した。ただし<strong>利益段階を下るほど増益率が縮小</strong>しており、法人所得税費用の増加（1,411億円→1,694億円）と非支配持分帰属利益の増加（246億円→360億円）、一般管理費の膨張（3,361億円→3,954億円）が収益の伸びを最終利益まで通し切れていない。セグメント別では海外保険事業の保険収益が25,321億円（+3,866億円・+18.0%）と最大の牽引役で修正純利益3,424億円（+6.9%）、国内保険事業は保険収益17,098億円（+746億円）に対し修正純利益1,830億円（+16.0%）と利益の伸びが収益を上回る良質な改善、ソリューション事業は売上収益1,361億円（+55億円）・修正純利益21億円で横ばい。<br><br>
+      <strong>当決算の最大の論点は、中間包括利益合計額2,695億円（△63.7%）である。</strong>親会社所有者帰属中間利益4,784億円（+7.9%）に対し包括利益は前年同期7,425億円から大幅に減少した。その他の包括利益が<span class="down">△2,449億円</span>（前年+2,744億円）とマイナスに転じ、負債性金融商品に対する投資<span class="down">△5,306億円</span>・在外営業活動体の換算差額<span class="down">△605億円</span>が保険契約に係る割引率変動差額+3,385億円を上回った。<strong>損益は増益なのに包括利益は急減という真逆の方向</strong>であり、これは資本合計が8兆523億円→8兆550億円とほぼ横ばい、親会社の所有者に帰属する持分が7兆9,555億円→<strong>7兆9,174億円へ△381億円減少</strong>した事実と完全に整合する。<strong>中間利益4,784億円を稼いでも持分は減っている</strong>のであり、包括利益の減少と株主還元（配当2,113億円・自己株式取得3,558億円）が稼いだ利益を相殺した構造を押さえるべきである。<br><br>
+      同社は本業の実力値として<strong>修正純利益</strong>（＝親会社の所有者に帰属する当期利益－ALM・ヘッジ関連損益－キャピタル損益－事業投資関連損益）を開示しており、当中間期は5,248億円（+8.8%）・修正EPS18.4円（前年16.8円）。これはIFRS上の親会社所有者帰属中間利益4,784億円を上回り、市場変動や資産売却の影響を除いた保険引受の実力が着実に改善していることを示す。ただし短信注記の通り<strong>IFRSで定義された指標ではない</strong>ため、IFRS利益と併読する姿勢が必要である。<br><br>
+      通期予想（修正:有）は親会社所有者帰属当期利益8,300億円・<strong>+56.2%</strong>だが、<strong>同社自身が実力値とする修正純利益は9,700億円・+10.0%にとどまる</strong>。この乖離は当期利益にALM・ヘッジ関連損益やキャピタル損益が含まれることによるもので、<strong>+56.2%を本業の成長率と誤読してはならない</strong>。修正ROEは13.4%の計画で、中間進捗は当期利益ベース57.6%・修正純利益ベース54.1%といずれも半分超。予想前提は自然災害正味発生保険金が国内910億円・海外700億円、市場前提は2026年9月末から大きく変動しないこととされている。<br><br>
+      配当は株式分割（2026年10月1日付 1株→15株）を跨ぐため表示が複雑で、第2四半期末122.50円は分割前・期末予想8.17円は分割後の金額であり、短信も年間合計を「単純合計ができないため記載していません」としている。<strong>表示上「122.50円→8.17円」と激減して見えるが減配ではなく、分割前ベースでは前期218.00円→当期予想245.05円の+27.05円・+12.4%の増配</strong>（分割後換算では14.53円→16.34円、+1.81円）である。配当予想の修正は「無」。配当性向は修正EPS34.4円ベースで約47.5%、IFRS EPS29.44円ベースで約55.5%。<strong>本短信には累進配当方針・DOE目標・配当性向目標の明示的な記載は無い</strong>ものの、当中間期に配当2,113億円と自己株式取得3,557億円を併用した実績は積極的な総還元姿勢を裏付ける。親会社所有者帰属持分比率24.0%（<span class="down">△0.1pt</span>）は保険契約準備金という大きな負債を抱える業態特性によるもので、一般事業会社の自己資本比率と直接比較すべきではない。総じて、保険引受の実力は堅調に伸び還元も厚いが、<strong>金利・株式市場の変動が包括利益と持分を直撃する構造リスクと、IFRS当期利益の高い増益率が本業成長率を過大に見せる点が最大の注視点</strong>となる。
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  本資料は東京海上ホールディングス株式会社（8766）2027年3月期 第2四半期（中間期）決算短信〔ＩＦＲＳ〕（連結）に基づく要約です。投資判断は自己責任にてお願いいたします。
+</footer>
+
+</body>
+</html>
