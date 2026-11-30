@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>株式会社サンゲツ 2027年3月期 第2四半期（中間期） 決算要約</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600;700&family=Noto+Sans+JP:wght@300;400;500&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary: #463A5E;
+    --primary-light: #625280;
+    --primary-dark: #2E253E;
+    --accent: #C08A4C;
+    --accent-light: #D4A473;
+    --accent-pale: #F5EBDC;
+    --dark: #1A1A1A;
+    --charcoal: #2D2D2D;
+    --mid: #5A5A5A;
+    --light: #F7F6F2;
+    --white: #FFFFFF;
+    --red: #C0392B;
+    --green: #1E7E4A;
+    --border: rgba(70,58,94,0.15);
+    --border-light: rgba(0,0,0,0.08);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Noto Sans JP', sans-serif; background: var(--light); color: var(--dark); line-height: 1.7; }
+
+  header { background: var(--primary-dark); padding: 56px 48px 40px; position: relative; overflow: hidden; }
+  header::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, var(--accent), var(--accent-light), var(--accent)); }
+  header::after { content: 'Interior'; position: absolute; right: -10px; top: 50%; transform: translateY(-50%); font-family: 'DM Serif Display', serif; font-size: 100px; font-weight: 700; color: rgba(255,255,255,0.05); pointer-events: none; white-space: nowrap; letter-spacing: -0.02em; }
+  .header-tag { display: inline-block; font-size: 11px; letter-spacing: 0.15em; color: var(--accent-light); border: 1px solid var(--accent); padding: 4px 12px; margin-bottom: 16px; }
+  header h1 { font-family: 'Noto Serif JP', serif; font-size: 26px; font-weight: 700; color: var(--white); margin-bottom: 8px; letter-spacing: 0.05em; }
+  header .subtitle { font-size: 13px; color: rgba(255,255,255,0.45); letter-spacing: 0.1em; }
+  .header-meta { margin-top: 24px; display: flex; gap: 24px; flex-wrap: wrap; }
+  .meta-item { font-size: 12px; color: rgba(255,255,255,0.4); }
+  .meta-item span { color: var(--accent-light); font-weight: 500; }
+
+  main { max-width: 900px; margin: 0 auto; padding: 48px 24px 80px; }
+
+  .kpi-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); margin-bottom: 48px; animation: fadeUp 0.6s ease both; }
+  .kpi-item { background: var(--white); padding: 24px 18px; text-align: center; transition: background 0.2s; }
+  .kpi-item:hover { background: var(--accent-pale); }
+  .kpi-label { font-size: 10px; letter-spacing: 0.12em; color: var(--mid); margin-bottom: 8px; }
+  .kpi-value { font-family: 'DM Serif Display', serif; font-size: 26px; color: var(--dark); line-height: 1.1; }
+  .kpi-unit { font-size: 11px; color: var(--mid); }
+  .kpi-change { font-size: 11px; margin-top: 6px; font-weight: 500; }
+  .up { color: var(--green); }
+  .down { color: var(--red); }
+
+  section { margin-bottom: 44px; animation: fadeUp 0.6s ease both; }
+  section:nth-child(2) { animation-delay: 0.1s; }
+  section:nth-child(3) { animation-delay: 0.15s; }
+  section:nth-child(4) { animation-delay: 0.2s; }
+  section:nth-child(5) { animation-delay: 0.25s; }
+  section:nth-child(6) { animation-delay: 0.3s; }
+  .section-header { display: flex; align-items: center; gap: 14px; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
+  .section-number { font-family: 'DM Serif Display', serif; font-size: 13px; color: var(--accent); letter-spacing: 0.05em; }
+  .section-title { font-family: 'Noto Serif JP', serif; font-size: 17px; font-weight: 600; color: var(--dark); letter-spacing: 0.05em; }
+
+  .card { background: var(--white); border: 1px solid var(--border-light); padding: 28px 32px; margin-bottom: 16px; }
+  .card-title { font-size: 12px; letter-spacing: 0.1em; color: var(--accent); margin-bottom: 14px; font-weight: 500; }
+  .data-row { display: flex; justify-content: space-between; align-items: baseline; padding: 10px 0; border-bottom: 1px solid rgba(0,0,0,0.06); font-size: 14px; }
+  .data-row:last-child { border-bottom: none; }
+  .data-key { color: var(--mid); }
+  .data-val { font-family: 'DM Serif Display', serif; font-size: 17px; color: var(--dark); }
+  .data-sub { font-size: 11px; color: var(--mid); margin-left: 6px; font-family: 'Noto Sans JP', sans-serif; }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+  .seg-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 4px; }
+  .seg-item { background: var(--white); border: 1px solid var(--border-light); border-top: 3px solid var(--primary); padding: 14px 16px; font-size: 13px; }
+  .seg-item.decline { border-top-color: var(--red); }
+  .seg-item.star { border-top-color: var(--accent); }
+  .seg-name { font-weight: 500; color: var(--primary); margin-bottom: 6px; font-size: 12px; }
+  .seg-row { display: flex; justify-content: space-between; font-size: 12px; color: var(--mid); padding: 2px 0; }
+  .seg-row span:last-child { font-family: 'DM Serif Display', serif; font-size: 13px; color: var(--dark); }
+
+  .risk-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .risk-item { background: var(--white); border: 1px solid var(--border-light); border-left: 3px solid var(--accent); padding: 14px 16px; font-size: 13px; color: var(--charcoal); line-height: 1.5; }
+  .risk-item.high { border-left-color: var(--red); }
+  .risk-item.mid-level { border-left-color: #E67E22; }
+  .risk-item small { color: var(--mid); font-size: 11px; }
+
+  .highlight { background: var(--accent-pale); border-left: 4px solid var(--accent); padding: 18px 24px; margin-top: 16px; font-size: 14px; color: var(--charcoal); line-height: 1.7; }
+  .highlight strong { color: var(--dark); }
+  .highlight.neutral { background: #f0f1f4; border-left-color: var(--primary); }
+
+  .div-row { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 1px; background: var(--border); border: 1px solid var(--border); }
+  .div-cell { background: var(--white); padding: 18px 16px; text-align: center; }
+  .div-cell-label { font-size: 11px; color: var(--mid); margin-bottom: 6px; letter-spacing: 0.05em; }
+  .div-cell-val { font-family: 'DM Serif Display', serif; font-size: 22px; color: var(--dark); }
+  .div-cell-sub { font-size: 11px; color: var(--mid); }
+
+  footer { background: var(--primary-dark); padding: 24px 48px; text-align: center; font-size: 11px; color: rgba(255,255,255,0.3); letter-spacing: 0.08em; border-top: 1px solid var(--accent); }
+
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+  @media (max-width: 640px) {
+    header { padding: 40px 24px 32px; }
+    .kpi-strip { grid-template-columns: repeat(2, 1fr); }
+    .two-col { grid-template-columns: 1fr; }
+    .risk-grid, .seg-grid { grid-template-columns: 1fr; }
+    .div-row { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-tag">Earnings Summary · J-GAAP · Consolidated · Q2 (H1)</div>
+  <h1>株式会社サンゲツ</h1>
+  <p class="subtitle">2027年3月期　第2四半期（中間期）決算短信（連結）要約　／　証券コード 8130</p>
+  <div class="header-meta">
+    <div class="meta-item">決算発表日 <span>2026年11月13日</span></div>
+    <div class="meta-item">対象期間 <span>2026年4月1日〜2026年9月30日</span></div>
+    <div class="meta-item">上場 <span>東証・名証</span></div>
+    <div class="meta-item">代表者 <span>代表取締役 社長執行役員 近藤 康正</span></div>
+  </div>
+</header>
+
+<main>
+
+  <div class="kpi-strip">
+    <div class="kpi-item">
+      <div class="kpi-label">売上高（中間期）</div>
+      <div class="kpi-value">1,050.24<span class="kpi-unit">億円</span></div>
+      <div class="kpi-change up">▲ 6.2%</div>
+    </div>
+    <div class="kpi-item">
+      <div class="kpi-label">営業利益</div>
+      <div class="kpi-value">102.76<span class="kpi-unit">億円</span></div>
+      <div class="kpi-change up">▲ 25.5%</div>
+    </div>
+    <div class="kpi-item">
+      <div class="kpi-label">親会社株主帰属中間純利益</div>
+      <div class="kpi-value">83.18<span class="kpi-unit">億円</span></div>
+      <div class="kpi-change up">▲ 31.8%</div>
+    </div>
+    <div class="kpi-item">
+      <div class="kpi-label">EPS（基本・潜在調整後同額）</div>
+      <div class="kpi-value">141.47<span class="kpi-unit">円</span></div>
+      <div class="kpi-change up">前年同期 107.40円</div>
+    </div>
+  </div>
+
+  <!-- 01 事業概要 -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">01</span>
+      <span class="section-title">事業概要</span>
+    </div>
+    <div class="card">
+      <div class="card-title">事業構成</div>
+      <div class="data-row">
+        <span class="data-key">主要事業</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">壁紙・床材・ファブリック等インテリア（内装材）の企画開発・販売</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">目指す企業像</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">素材とデザインを起点に、インテリアから文化をつくる企業</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">報告セグメント</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">国内インテリア／国内エクステリア／海外（3区分）</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">中期経営計画</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">「中期経営計画 2029」（2026年5月策定）に基づく成長戦略を推進</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">IR</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">決算補足説明資料:有／決算説明会:有（アナリスト・機関投資家向け・11月25日オンライン）</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">問合せ先</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">執行役員 コーポレート部門ゼネラルマネージャー 山下 栄二</span>
+      </div>
+    </div>
+    <div class="highlight">壁紙・床材・カーテン等のインテリア（内装材）の企画開発・販売を手がける専門商社。コアである「トータルインテリア」のソリューション提案力を軸に、中核の国内インテリア事業を収益基盤としつつ、海外インテリア事業の成長加速と、隣接領域である空間総合事業・エクステリア事業の育成に注力。当中間期は売上高+6.2%・営業利益+25.5%・経常利益+26.3%・中間純利益+31.8%と全段階で増収増益、かつ増益率が加速した。半期報告書提出予定日 2026年11月13日、配当支払開始予定日 2026年12月1日。</div>
+  </section>
+
+  <!-- 02 業績ハイライト -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">02</span>
+      <span class="section-title">業績ハイライトとセグメント別動向</span>
+    </div>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">中間期 損益サマリー</div>
+        <div class="data-row">
+          <span class="data-key">売上高</span>
+          <span class="data-val">1,050.24<span class="data-sub">億円 +6.2%（前年同期 988.92億円／+5.3%）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">営業利益</span>
+          <span class="data-val">102.76<span class="data-sub">億円 +25.5%（前年同期 81.85億円／+10.9%）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">経常利益</span>
+          <span class="data-val">107.67<span class="data-sub">億円 +26.3%（前年同期 85.26億円／+12.1%）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">親会社株主帰属中間純利益</span>
+          <span class="data-val">83.18<span class="data-sub">億円 +31.8%（前年同期 63.13億円／+26.4%）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">中間包括利益</span>
+          <span class="data-val">81.91<span class="data-sub">億円 +22.8%（前年同期 66.69億円／+9.4%）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">営業利益率</span>
+          <span class="data-val">9.8<span class="data-sub">% （前年同期 8.3% / +1.5pt）</span></span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title">増益の主因（短信記載ベース）</div>
+        <div class="data-row" style="display:block;padding:10px 0;">
+          <span style="font-size:13px;color:var(--charcoal);display:block;">本年7月実施の商品価格改定が全体の業績を押し上げ</span>
+        </div>
+        <div class="data-row" style="display:block;padding:10px 0;">
+          <span style="font-size:13px;color:var(--charcoal);display:block;">仕入先工場の火災事故に伴う供給制約の解消が進展</span>
+        </div>
+        <div class="data-row" style="display:block;padding:10px 0;">
+          <span style="font-size:13px;color:var(--charcoal);display:block;">床材ユニットが+12.5%と高伸長（木質床材「ハイブリッドフローリング」投入）</span>
+        </div>
+        <div class="data-row" style="display:block;padding:10px 0;">
+          <span style="font-size:13px;color:var(--charcoal);display:block;">空間総合事業で受注案件の精査・提案力向上＋大型案件の完工が寄与</span>
+        </div>
+        <div class="data-row" style="display:block;padding:10px 0;">
+          <span style="font-size:13px;color:var(--charcoal);display:block;">海外は北米が好調、海外空間総合事業の採算改善で営業黒字転換</span>
+        </div>
+        <div class="data-row" style="display:block;padding:10px 0;">
+          <span style="font-size:13px;color:var(--charcoal);display:block;">特別利益9.62億円（退職給付制度終了益5.18億円・助成金収入4.42億円）</span>
+        </div>
+      </div>
+    </div>
+    <div class="highlight">
+      <strong>増収増益かつ増益率が加速：</strong>売上高+6.2%に対して営業+25.5%・経常+26.3%・中間純利益+31.8%と、<strong>利益段階を下るほど増益率が拡大</strong>。前年同期も増収増益（売上+5.3%・営業+10.9%）だったが、営業増益率は<strong>+10.9%→+25.5%へ大きく加速</strong>した。売上の伸び（+6.2%）を大きく超える利益の伸びは<strong>採算の明確な改善</strong>を示し、営業利益率は前年同期8.3%（81.85億円÷988.92億円）から<strong>9.8%（102.76億円÷1,050.24億円）へ+1.5pt向上</strong>した計算になる。価格改定の浸透と供給制約の解消が揃って効いた局面。
+    </div>
+    <div class="highlight neutral">
+      <strong>経常利益が営業利益を上回る構造：</strong>経常利益107.67億円は営業利益102.76億円を<strong>4.91億円上回る</strong>。営業外収益6.88億円（受取利息2.15億円・受取配当金1.32億円・不動産賃貸料2.18億円等）が営業外費用1.97億円（支払利息1.16億円等）を純額で上回る構造で、前年同期も経常85.26億円＞営業81.85億円と<strong>同じ構造が継続</strong>している。
+    </div>
+    <div class="highlight">
+      <strong>包括利益も損益と同方向：</strong>中間包括利益81.91億円（+22.8%）は、中間純利益（+31.8%）よりやや伸びが小さいものの、<strong>損益と同方向のしっかりした増加</strong>。その他の包括利益は△1.13億円（その他有価証券評価差額金+1.06億円、為替換算調整勘定+3.36億円、退職給付に係る調整額△5.57億円）で小幅マイナスにとどまり、他社に見られるような<strong>損益と包括利益の逆行は起きていない</strong>。会計上の評価差額に頼らない健全な増益内容と評価できる。
+    </div>
+    <div class="seg-grid">
+      <div class="seg-item star">
+        <div class="seg-name">国内インテリア</div>
+        <div class="seg-row"><span>売上高</span><span>844.65億円</span></div>
+        <div class="seg-row"><span>前年同期比</span><span class="up">+8.3%</span></div>
+        <div class="seg-row"><span>営業利益</span><span>101.30億円</span></div>
+        <div class="seg-row"><span>前年同期比</span><span class="up">+22.7%</span></div>
+        <div class="seg-row"><span>構成比（売上）</span><span>80.4%</span></div>
+      </div>
+      <div class="seg-item decline">
+        <div class="seg-name">国内エクステリア</div>
+        <div class="seg-row"><span>売上高</span><span>32.42億円</span></div>
+        <div class="seg-row"><span>前年同期比</span><span class="down">▼ 4.1%</span></div>
+        <div class="seg-row"><span>営業損益</span><span class="down">△0.55億円</span></div>
+        <div class="seg-row"><span>前年同期</span><span>+0.36億円</span></div>
+        <div class="seg-row"><span>構成比（売上）</span><span>3.1%</span></div>
+      </div>
+      <div class="seg-item">
+        <div class="seg-name">海外</div>
+        <div class="seg-row"><span>売上高</span><span>173.25億円</span></div>
+        <div class="seg-row"><span>前年同期比</span><span class="down">▼ 1.0%</span></div>
+        <div class="seg-row"><span>営業利益</span><span class="up">+1.98億円</span></div>
+        <div class="seg-row"><span>前年同期</span><span class="down">△1.06億円</span></div>
+        <div class="seg-row"><span>構成比（売上）</span><span>16.5%</span></div>
+      </div>
+    </div>
+    <div class="highlight neutral">
+      <strong>セグメント詳細（短信記載の実数）：</strong>国内インテリア（インテリア事業＋空間総合事業）は売上844.65億円（+8.3%）・営業利益101.30億円（+22.7%）で<strong>全社営業利益のほぼ全額を稼ぐ収益基盤</strong>。ユニット別では壁装410.34億円（+4.3%）、床材290.98億円（+12.5%）、ファブリック50.75億円（+5.1%）、デザインフィー・施工を含むその他92.56億円（+16.1%）で、<strong>床材とその他が二桁伸長</strong>。国内エクステリア（中核＝株式会社サングリーン）は新設住宅分野の漸減、自然災害に起因する納品遅延・施工延期により減収、営業損失△0.55億円に転落（前年同期は+0.36億円）。海外（海外関係会社の2026年1〜6月実績を算入）は海外空間総合事業の減収で売上173.25億円（△1.0%）となったが、北米（米国・カナダ）の好調と、D'Perception Pte Ltd の案件別採算管理徹底・前期一過性費用の剥落により<strong>営業損益が△1.06億円→+1.98億円へ黒字転換</strong>。アジアは東南アジアで中東情勢の影響・中国勢との競合激化により損益が悪化、中国・香港は厳しい環境下でも営業損失が縮小した。
+    </div>
+    <div class="card" style="margin-top:0;">
+      <div class="card-title">通期業績予想（2027年3月期）※本日付で修正済</div>
+      <div class="two-col">
+        <div>
+          <div class="data-row">
+            <span class="data-key">売上高</span>
+            <span class="data-val">2,170.00<span class="data-sub">億円 +5.1%</span></span>
+          </div>
+          <div class="data-row">
+            <span class="data-key">営業利益</span>
+            <span class="data-val">215.00<span class="data-sub">億円 +10.8%</span></span>
+          </div>
+        </div>
+        <div>
+          <div class="data-row">
+            <span class="data-key">経常利益</span>
+            <span class="data-val">222.00<span class="data-sub">億円 +10.2%</span></span>
+          </div>
+          <div class="data-row">
+            <span class="data-key">当期純利益</span>
+            <span class="data-val">160.00<span class="data-sub">億円 +9.3%（EPS 272.10円）</span></span>
+          </div>
+        </div>
+      </div>
+      <div class="highlight" style="margin-top:12px;">
+        <strong>★業績予想の修正：有／通期計画は中間の勢いより保守的：</strong>短信注記では「連結業績予想の修正については、本日（2026年11月13日）公表しました『<strong>通期連結業績予想の修正に関するお知らせ</strong>』をご覧ください」とされ、上記の通期予想値は<strong>本日付で修正された後の数値</strong>（2026年5月13日公表予想を修正）である。修正前の各数値は本短信には記載されていないため、修正幅は別途開示の当該お知らせを参照する必要がある。<br><br>
+        中間進捗は売上<strong>48.4%</strong>・営業<strong>47.8%</strong>・経常<strong>48.5%</strong>・純利益<strong>52.0%</strong>。通期は売上+5.1%・営業+10.8%・経常+10.2%・純利益+9.3%の増収増益計画だが、<strong>中間実績の営業+25.5%・純利益+31.8%という伸びに比べると通期計画の増益率は大幅に低い</strong>。通期計画を前提にすると下期の営業利益は約112.24億円（215.00億円−102.76億円）＝<strong>中間102.76億円の約1.09倍</strong>にとどまり、増益率は中間の+25.5%から大きく減速する前提になる。<strong>本日付で通期予想を修正しているにもかかわらず、なお中間の勢いより保守的な計画</strong>であり、下期に価格改定効果と供給制約解消の寄与が続けば<strong>上振れ余地</strong>がある一方、計画が建設需要の弱含みや下期コスト増を織り込んだ慎重な前提である可能性にも留意したい。
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 財政状態 -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">03</span>
+      <span class="section-title">財政状態</span>
+    </div>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">バランスシート（2026年9月30日）</div>
+        <div class="data-row">
+          <span class="data-key">総資産</span>
+          <span class="data-val">1,910.28<span class="data-sub">億円（前期末 1,889.07億円 / +21.21億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">純資産</span>
+          <span class="data-val">1,259.54<span class="data-sub">億円（前期末 1,222.59億円 / +36.95億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">自己資本</span>
+          <span class="data-val">1,252.34<span class="data-sub">億円（前期末 1,215.49億円 / +36.85億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">自己資本比率</span>
+          <span class="data-val">65.6<span class="data-sub">% （前期末 64.3% / +1.3pt）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">負債合計</span>
+          <span class="data-val">650.74<span class="data-sub">億円（前期末 666.47億円 / △15.72億円）</span></span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title">主な増減要因・株式数</div>
+        <div class="data-row">
+          <span class="data-key">流動資産</span>
+          <span class="data-val">1,201.11<span class="data-sub">億円（+20.90億円／商品及び製品+27.43億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">固定資産</span>
+          <span class="data-val">709.16<span class="data-sub">億円（+0.30億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">利益剰余金</span>
+          <span class="data-val">839.78<span class="data-sub">億円（+37.62億円／純利益83.18億円・配当45.56億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">期末発行済株式数</span>
+          <span class="data-val">59,200,000<span class="data-sub">株（前期末と同数）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">期末自己株式数</span>
+          <span class="data-val">387,936<span class="data-sub">株（前期末 408,298株 / 減少）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">期中平均株式数</span>
+          <span class="data-val">58,800,913<span class="data-sub">株（前年同期 58,779,815株）</span></span>
+        </div>
+      </div>
+    </div>
+    <div class="highlight">
+      <strong>利益の内部留保による純粋な財務改善：</strong>自己資本比率は64.3%→<strong>65.6%（+1.3pt）へ改善</strong>し、純資産も+36.95億円増加した。注目すべきは、<strong>総資産の増加（+21.21億円）を上回って自己資本が増えている（+36.85億円）</strong>点で、これは中間純利益83.18億円の計上が配当45.56億円を大きく上回ったことによる<strong>利益の内部留保がもたらした純粋な財務改善</strong>である（負債合計は△15.72億円の減少）。自己株式も408,298株→<strong>387,936株へ減少</strong>しており、期中平均株式数は58,779,815株→58,800,913株へわずかに増加。流動負債は賞与引当金△10.57億円・未払法人税等△6.55億円等で△15.76億円減少した。商品及び製品が+27.43億円増加している点は、供給制約解消に伴う在庫復元と下期販売への備えと読めるが、在庫水準の推移は今後の注視点。
+    </div>
+  </section>
+
+  <!-- 04 配当 -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">04</span>
+      <span class="section-title">配当</span>
+    </div>
+    <div class="div-row">
+      <div class="div-cell">
+        <div class="div-cell-label">前期実績（2026/3）</div>
+        <div class="div-cell-val">155.00<span style="font-size:14px;color:var(--mid);">円</span></div>
+        <div class="div-cell-sub">中間77.50 + 期末77.50</div>
+      </div>
+      <div class="div-cell" style="background:var(--accent-pale);">
+        <div class="div-cell-label">当期予想（2027/3）</div>
+        <div class="div-cell-val" style="color:var(--accent);">155.00<span style="font-size:14px;color:var(--mid);">円</span></div>
+        <div class="div-cell-sub">中間77.50（実績）+ 期末77.50（予想）</div>
+      </div>
+      <div class="div-cell">
+        <div class="div-cell-label">前期比増減</div>
+        <div class="div-cell-val">0.00<span style="font-size:14px;color:var(--mid);">円</span></div>
+        <div class="div-cell-sub">維持（前期同額・配当予想の修正:無）</div>
+      </div>
+      <div class="div-cell">
+        <div class="div-cell-label">配当性向（通期予想ベース）</div>
+        <div class="div-cell-val" style="color:var(--accent);">約57.0<span style="font-size:14px;color:var(--mid);">%</span></div>
+        <div class="div-cell-sub">EPS予想 272.10円ベース</div>
+      </div>
+    </div>
+    <div class="highlight">
+      <strong>年間155円を維持：</strong>当中間期の配当は1株77.50円を実施済（配当支払開始予定日 2026年12月1日）、期末も77.50円を予想し、<strong>年間155.00円＝前期（2026年3月期）と同額の据え置き</strong>。直近に公表されている<strong>配当予想からの修正は「無」</strong>。増収増益・財務改善が進むなかでの据え置きであり、通期予想EPS272.10円に対して配当155円＝<strong>配当性向約57.0%</strong>と既に高めの水準にある。中間期の剰余金の配当支払額は45.56億円。なお、本短信には<strong>累進配当方針・DOE目標・配当性向目標といった明示的な配当方針の記載は無く</strong>、前期同額の安定配当を継続している事実のみが確認できる。
+    </div>
+  </section>
+
+  <!-- 05 リスク・トピックス -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">05</span>
+      <span class="section-title">主要リスク・トピックス</span>
+    </div>
+    <div class="risk-grid">
+      <div class="risk-item high">国内建設需要の弱含み<br><small>新設住宅は着工戸数・床面積が回復も、建設コスト高止まり・金利上昇による取得マインド低下と人口動態変化で需要は弱含み。新設非住宅も着工床面積が前年割れで低調</small></div>
+      <div class="risk-item high">原材料・物流コストの上昇<br><small>原油・ナフサ等の粗原料価格高騰に連動した調達・物流コスト上昇。物流業界の構造的なコスト上昇圧力も継続</small></div>
+      <div class="risk-item mid-level">エクステリア事業の営業損失<br><small>国内エクステリアは売上32.42億円（△4.1%）・営業損失△0.55億円。新設住宅依存の低減が進むかが焦点</small></div>
+      <div class="risk-item mid-level">海外・為替と地政学リスク<br><small>仕入先・海外生産地の為替変動、中東情勢の緊迫化によるアジアの需要冷え込み・工期遅延、中国勢との競合激化、中国・香港の不動産市況低迷</small></div>
+      <div class="risk-item mid-level">金利上昇と不動産投資<br><small>金利上昇は住宅取得マインドと非住宅の不動産投資を抑制。投資不動産49.46億円を保有</small></div>
+      <div class="risk-item">通期計画の保守性（両面）<br><small>中間の営業+25.5%に対し通期計画は+10.8%。下期営業利益は中間の約1.09倍で減速前提＝上振れ余地がある一方、計画の慎重な前提が需要悪化を織り込んでいる可能性</small></div>
+      <div class="risk-item">価格改定と供給制約の解消<br><small>2026年7月の商品価格改定が業績を押し上げ、仕入先工場の火災事故による供給制約の解消も進展。価格転嫁の継続性が鍵</small></div>
+      <div class="risk-item">在庫・サンプル帳コストの負担<br><small>商品及び製品が+27.43億円増の216.96億円。原材料・貯蔵品も+11.35億円増。在庫・サンプル帳関連コストの管理が必要</small></div>
+      <div class="risk-item">財務健全性と成長投資<br><small>自己資本比率65.6%（+1.3pt）・現金及び預金369.68億円。中期経営計画2029に基づき木質床材「ハイブリッドフローリング」等の新機軸商品や省人化設備投資を推進。人件費上昇への対応も課題</small></div>
+    </div>
+    <div style="margin-top:10px;font-size:11px;color:var(--mid);text-align:right;">
+      <span style="display:inline-block;width:10px;height:10px;background:var(--red);vertical-align:middle;margin-right:4px;"></span>高リスク
+      <span style="display:inline-block;width:10px;height:10px;background:#E67E22;vertical-align:middle;margin-left:12px;margin-right:4px;"></span>中リスク
+      <span style="display:inline-block;width:10px;height:10px;background:var(--accent);vertical-align:middle;margin-left:12px;margin-right:4px;"></span>その他
+    </div>
+  </section>
+
+  <!-- 06 総評 -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">06</span>
+      <span class="section-title">総評</span>
+    </div>
+    <div class="highlight">
+      売上高+6.2%・営業利益+25.5%・経常利益+26.3%・中間純利益+31.8%と<strong>全段階で増収増益、かつ利益段階を下るほど増益率が拡大</strong>した良質な中間決算。前年同期も増収増益（売上+5.3%・営業+10.9%）だったが、営業増益率は+10.9%→+25.5%へ大きく加速し、売上の伸びを大きく超える利益の伸びは<strong>営業利益率8.3%→9.8%（+1.5pt）という採算の明確な改善</strong>を示す。2026年7月の商品価格改定と、仕入先工場の火災事故に伴う供給制約の解消が揃って効いた。経常利益107.67億円が営業利益102.76億円を上回る構造は前年同期から継続。中間包括利益81.91億円（+22.8%）も損益と同方向のしっかりした増加で、<strong>損益と包括利益の逆行は起きておらず健全</strong>。セグメントでは国内インテリアが売上844.65億円（+8.3%）・営業利益101.30億円（+22.7%）と牽引し、床材ユニット+12.5%・その他+16.1%が高伸長。海外は売上△1.0%ながら北米好調と海外空間総合事業の採算改善で営業損益が△1.06億円→+1.98億円へ<strong>黒字転換</strong>した一方、国内エクステリアは減収・営業損失△0.55億円と課題を残す。財務は自己資本比率65.6%（+1.3pt）へ改善し、総資産増（+21.21億円）を上回る自己資本増（+36.85億円）＝<strong>利益の内部留保による純粋な財務改善</strong>で、自己株式も減少。<strong>配当は年間155円を維持（前期同額・修正無）</strong>で、通期予想EPS272.10円に対し配当性向約57.0%と既に高水準。本短信に累進配当方針・DOE目標・配当性向目標といった<strong>明示的な配当方針の記載は無く</strong>、安定配当の継続事実のみが確認できる。<strong>通期予想は本日付で修正済（修正:有）</strong>だが、中間進捗（売上48.4%・営業47.8%・経常48.5%・純利益52.0%）に対し通期計画は営業+10.8%・純利益+9.3%にとどまり、下期営業利益は中間の約1.09倍＝増益率が大きく減速する前提。<strong>修正後もなお中間の勢いより保守的な計画であり上振れ余地を意識したい</strong>一方、国内建設需要の弱含み・原材料と物流コストの上昇・金利上昇といった下振れ要因も同時に抱える。中期経営計画2029に沿った「トータルインテリア」の進化と海外・空間総合・エクステリアの育成が、下期以降の実力を測る試金石となる。
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  本資料は株式会社サンゲツ（8130）2027年3月期第2四半期（中間期）決算短信に基づく要約です。投資判断は自己責任にてお願いいたします。
+</footer>
+
+</body>
+</html>
