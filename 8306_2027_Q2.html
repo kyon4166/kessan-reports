@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>株式会社三菱UFJフィナンシャル・グループ 2027年3月期 第2四半期（中間期） 決算要約</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600;700&family=Noto+Sans+JP:wght@300;400;500&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary: #8B1523;
+    --primary-light: #A8303E;
+    --primary-dark: #5E0D18;
+    --accent: #C09A3C;
+    --accent-light: #D4B463;
+    --accent-pale: #F5EDD8;
+    --dark: #1A1A1A;
+    --charcoal: #2D2D2D;
+    --mid: #5A5A5A;
+    --light: #F7F6F2;
+    --white: #FFFFFF;
+    --red: #C0392B;
+    --green: #1E7E4A;
+    --border: rgba(139,21,35,0.15);
+    --border-light: rgba(0,0,0,0.08);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Noto Sans JP', sans-serif; background: var(--light); color: var(--dark); line-height: 1.7; }
+
+  header { background: var(--primary-dark); padding: 56px 48px 40px; position: relative; overflow: hidden; }
+  header::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, var(--accent), var(--accent-light), var(--accent)); }
+  header::after { content: 'Banking'; position: absolute; right: -10px; top: 50%; transform: translateY(-50%); font-family: 'DM Serif Display', serif; font-size: 100px; font-weight: 700; color: rgba(255,255,255,0.05); pointer-events: none; white-space: nowrap; letter-spacing: -0.02em; }
+  .header-tag { display: inline-block; font-size: 11px; letter-spacing: 0.15em; color: var(--accent-light); border: 1px solid var(--accent); padding: 4px 12px; margin-bottom: 16px; }
+  header h1 { font-family: 'Noto Serif JP', serif; font-size: 26px; font-weight: 700; color: var(--white); margin-bottom: 8px; letter-spacing: 0.05em; }
+  header .subtitle { font-size: 13px; color: rgba(255,255,255,0.45); letter-spacing: 0.1em; }
+  .header-meta { margin-top: 24px; display: flex; gap: 24px; flex-wrap: wrap; }
+  .meta-item { font-size: 12px; color: rgba(255,255,255,0.4); }
+  .meta-item span { color: var(--accent-light); font-weight: 500; }
+
+  main { max-width: 900px; margin: 0 auto; padding: 48px 24px 80px; }
+
+  .kpi-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); margin-bottom: 48px; animation: fadeUp 0.6s ease both; }
+  .kpi-item { background: var(--white); padding: 24px 18px; text-align: center; transition: background 0.2s; }
+  .kpi-item:hover { background: var(--accent-pale); }
+  .kpi-label { font-size: 10px; letter-spacing: 0.12em; color: var(--mid); margin-bottom: 8px; }
+  .kpi-value { font-family: 'DM Serif Display', serif; font-size: 26px; color: var(--dark); line-height: 1.1; }
+  .kpi-unit { font-size: 11px; color: var(--mid); }
+  .kpi-change { font-size: 11px; margin-top: 6px; font-weight: 500; }
+  .up { color: var(--green); }
+  .down { color: var(--red); }
+
+  section { margin-bottom: 44px; animation: fadeUp 0.6s ease both; }
+  section:nth-child(2) { animation-delay: 0.1s; }
+  section:nth-child(3) { animation-delay: 0.15s; }
+  section:nth-child(4) { animation-delay: 0.2s; }
+  section:nth-child(5) { animation-delay: 0.25s; }
+  section:nth-child(6) { animation-delay: 0.3s; }
+  .section-header { display: flex; align-items: center; gap: 14px; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
+  .section-number { font-family: 'DM Serif Display', serif; font-size: 13px; color: var(--accent); letter-spacing: 0.05em; }
+  .section-title { font-family: 'Noto Serif JP', serif; font-size: 17px; font-weight: 600; color: var(--dark); letter-spacing: 0.05em; }
+
+  .card { background: var(--white); border: 1px solid var(--border-light); padding: 28px 32px; margin-bottom: 16px; }
+  .card-title { font-size: 12px; letter-spacing: 0.1em; color: var(--accent); margin-bottom: 14px; font-weight: 500; }
+  .data-row { display: flex; justify-content: space-between; align-items: baseline; padding: 10px 0; border-bottom: 1px solid rgba(0,0,0,0.06); font-size: 14px; }
+  .data-row:last-child { border-bottom: none; }
+  .data-key { color: var(--mid); }
+  .data-val { font-family: 'DM Serif Display', serif; font-size: 17px; color: var(--dark); }
+  .data-sub { font-size: 11px; color: var(--mid); margin-left: 6px; font-family: 'Noto Sans JP', sans-serif; }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+  .seg-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 4px; }
+  .seg-item { background: var(--white); border: 1px solid var(--border-light); border-top: 3px solid var(--primary); padding: 14px 16px; font-size: 13px; }
+  .seg-item.decline { border-top-color: var(--red); }
+  .seg-item.star { border-top-color: var(--accent); }
+  .seg-name { font-weight: 500; color: var(--primary); margin-bottom: 6px; font-size: 12px; }
+  .seg-row { display: flex; justify-content: space-between; font-size: 12px; color: var(--mid); padding: 2px 0; }
+  .seg-row span:last-child { font-family: 'DM Serif Display', serif; font-size: 13px; color: var(--dark); }
+
+  .risk-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .risk-item { background: var(--white); border: 1px solid var(--border-light); border-left: 3px solid var(--accent); padding: 14px 16px; font-size: 13px; color: var(--charcoal); line-height: 1.5; }
+  .risk-item.high { border-left-color: var(--red); }
+  .risk-item.mid-level { border-left-color: #E67E22; }
+  .risk-item small { color: var(--mid); font-size: 11px; }
+
+  .highlight { background: var(--accent-pale); border-left: 4px solid var(--accent); padding: 18px 24px; margin-top: 16px; font-size: 14px; color: var(--charcoal); line-height: 1.7; }
+  .highlight strong { color: var(--dark); }
+  .highlight.neutral { background: #f0f1f4; border-left-color: var(--primary); }
+
+  .div-row { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 1px; background: var(--border); border: 1px solid var(--border); }
+  .div-cell { background: var(--white); padding: 18px 16px; text-align: center; }
+  .div-cell-label { font-size: 11px; color: var(--mid); margin-bottom: 6px; letter-spacing: 0.05em; }
+  .div-cell-val { font-family: 'DM Serif Display', serif; font-size: 22px; color: var(--dark); }
+  .div-cell-sub { font-size: 11px; color: var(--mid); }
+
+  footer { background: var(--primary-dark); padding: 24px 48px; text-align: center; font-size: 11px; color: rgba(255,255,255,0.3); letter-spacing: 0.08em; border-top: 1px solid var(--accent); }
+
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+  @media (max-width: 640px) {
+    header { padding: 40px 24px 32px; }
+    .kpi-strip { grid-template-columns: repeat(2, 1fr); }
+    .two-col { grid-template-columns: 1fr; }
+    .risk-grid, .seg-grid { grid-template-columns: 1fr; }
+    .div-row { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-tag">Earnings Summary · J-GAAP · Consolidated · Q2 (Interim)</div>
+  <h1>株式会社 三菱ＵＦＪフィナンシャル・グループ</h1>
+  <p class="subtitle">2027年3月期　第2四半期（中間期）決算短信〔日本基準〕（連結）要約　／　証券コード 8306</p>
+  <div class="header-meta">
+    <div class="meta-item">決算発表日 <span>2026年11月13日</span></div>
+    <div class="meta-item">対象期間 <span>2026年4月1日〜2026年9月30日</span></div>
+    <div class="meta-item">上場 <span>東証・名証</span></div>
+    <div class="meta-item">代表執行役社長 <span>半沢 淳一</span></div>
+  </div>
+</header>
+
+<main>
+
+  <div class="kpi-strip">
+    <div class="kpi-item">
+      <div class="kpi-label">経常収益</div>
+      <div class="kpi-value">79,951<span class="kpi-unit">億円</span></div>
+      <div class="kpi-change up">▲ 16.0%</div>
+    </div>
+    <div class="kpi-item">
+      <div class="kpi-label">経常利益</div>
+      <div class="kpi-value">22,610<span class="kpi-unit">億円</span></div>
+      <div class="kpi-change up">▲ 29.4%</div>
+    </div>
+    <div class="kpi-item">
+      <div class="kpi-label">親会社株主帰属中間純利益</div>
+      <div class="kpi-value">16,309<span class="kpi-unit">億円</span></div>
+      <div class="kpi-change up">▲ 26.1%</div>
+    </div>
+    <div class="kpi-item">
+      <div class="kpi-label">EPS（1株当たり中間純利益）</div>
+      <div class="kpi-value">144.73<span class="kpi-unit">円</span></div>
+      <div class="kpi-change up">▲ 28.0%（前年 113.07円）</div>
+    </div>
+  </div>
+
+  <!-- 01 事業概要 -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">01</span>
+      <span class="section-title">事業概要</span>
+    </div>
+    <div class="card">
+      <div class="card-title">事業構成・開示体制</div>
+      <div class="data-row">
+        <span class="data-key">主要事業</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">銀行業・信託銀行業・証券業・クレジットカード／貸金業等の金融サービス業</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">連結子会社／持分法適用会社</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">342社 / 54社（前年同期 344社 / 51社）</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">問合せ先</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">財務企画部主計室 室長 高橋 昌久（TEL: 050-3613-1179）</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">特定取引勘定設置の有無</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">有（特定取引資産 48兆6,351億円・前期末 39兆9,953億円）</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">補足説明資料・説明会</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">決算補足説明資料:有／決算説明会:有（機関投資家・アナリスト向け）</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">スケジュール</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">半期報告書提出予定日 2026年11月30日／配当支払開始予定日 2026年12月7日</span>
+      </div>
+    </div>
+    <div class="highlight">邦銀最大手の総合金融グループ。当中間期は経常収益+16.0%・経常利益+29.4%・親会社株主帰属中間純利益+26.1%と全段階で大幅増収増益。連結業務粗利益は34,524億円（+17.6%）で、うち資金利益が18,512億円（<strong>+28.6%</strong>）と最大の牽引役。三菱UFJ銀行単体の国内業務部門では総資金利鞘が0.20%→<strong>0.44%（+0.24pt）</strong>、貸出金利回が1.09%→1.52%（+0.42pt）へ拡大しており、金利上昇局面での預貸ビジネスの収益力回復が増益の中核にある。一方で通期は「業績予想」ではなく<strong>親会社株主帰属当期純利益28,000億円の「目標値」</strong>が示されるのみで、経常収益・経常利益の通期予想は開示されていない。</div>
+  </section>
+
+  <!-- 02 業績ハイライト -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">02</span>
+      <span class="section-title">業績ハイライト</span>
+    </div>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">損益サマリー（中間期・連結）</div>
+        <div class="data-row">
+          <span class="data-key">経常収益</span>
+          <span class="data-val">79,951<span class="data-sub">億円 +16.0%（前年 68,938億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">経常利益</span>
+          <span class="data-val">22,610<span class="data-sub">億円 +29.4%（前年 17,467億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">親会社株主帰属中間純利益</span>
+          <span class="data-val">16,309<span class="data-sub">億円 +26.1%（前年 12,930億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">中間包括利益</span>
+          <span class="data-val" style="color:var(--green);">12,451<span class="data-sub">億円 +10.9%（前年 11,230億円・△15.0%）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">潜在株式調整後EPS</span>
+          <span class="data-val">144.40<span class="data-sub">円（前年 112.77円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">ROE（東証基準・親会社株主帰属利益ベース）</span>
+          <span class="data-val">14.47<span class="data-sub">% （前年同期 12.49% / +1.98pt）</span></span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title">連結業務粗利益・業務純益の内訳</div>
+        <div class="data-row">
+          <span class="data-key">連結業務粗利益</span>
+          <span class="data-val">34,524<span class="data-sub">億円 +5,166億円（+17.6%）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">連結業務純益</span>
+          <span class="data-val">16,927<span class="data-sub">億円 +3,766億円（+28.6%）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">営業費</span>
+          <span class="data-val" style="color:var(--red);">18,349<span class="data-sub">億円 +1,862億円（経費率53.1%・前年56.2%）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">持分法による投資損益</span>
+          <span class="data-val" style="color:var(--green);">4,733<span class="data-sub">億円 +913億円</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">株式等関係損益</span>
+          <span class="data-val" style="color:var(--green);">2,104<span class="data-sub">億円 +801億円（売却益2,426億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">与信関係費用総額</span>
+          <span class="data-val" style="color:var(--red);">△710<span class="data-sub">億円（前年 △764億円）</span></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="seg-grid">
+      <div class="seg-item star">
+        <div class="seg-name">資金利益（金利ビジネス）</div>
+        <div class="seg-row"><span>当中間期</span><span>18,512億円</span></div>
+        <div class="seg-row"><span>前年同期</span><span>14,400億円</span></div>
+        <div class="seg-row"><span>増減</span><span class="up">+4,112億円 +28.6%</span></div>
+        <div class="seg-row"><span>内訳</span><span>貸出金利息22,996億円</span></div>
+      </div>
+      <div class="seg-item">
+        <div class="seg-name">役務取引等利益＋信託報酬</div>
+        <div class="seg-row"><span>当中間期</span><span>12,296億円</span></div>
+        <div class="seg-row"><span>前年同期</span><span>10,780億円</span></div>
+        <div class="seg-row"><span>増減</span><span class="up">+1,517億円 +14.1%</span></div>
+        <div class="seg-row"><span>内訳</span><span>信託報酬912億円</span></div>
+      </div>
+      <div class="seg-item decline">
+        <div class="seg-name">特定取引利益＋その他業務利益</div>
+        <div class="seg-row"><span>当中間期</span><span>3,715億円</span></div>
+        <div class="seg-row"><span>前年同期</span><span>4,178億円</span></div>
+        <div class="seg-row"><span>増減</span><span class="down">△463億円 △11.1%</span></div>
+        <div class="seg-row"><span>国債等債券関係損益</span><span class="down">△1,961億円</span></div>
+      </div>
+    </div>
+
+    <div class="highlight neutral" style="margin-top:16px;">
+      <strong>※ セグメント開示について：</strong>当社の決算短信（日本基準）には事業本部別（デジタルサービス／法人・リテール／グローバルコマーシャルバンキング／受託財産／市場／グローバルCIB 等）のセグメント損益は開示されていません。上記3区分は決算短信の補足説明資料「損益状況【三菱UFJフィナンシャル・グループ連結】」に記載された<strong>連結業務粗利益の構成要素の実数値</strong>であり、事業本部別の数値ではありません。事業本部別の内訳は当社ウェブサイトの決算説明資料をご参照ください。
+    </div>
+
+    <div class="highlight">
+      <strong>◆ 重点①　全段階の大幅増収増益＝前年同期からの明確な加速：</strong>当中間期は経常収益+16.0%・経常利益+29.4%・中間純利益+26.1%。前年同期（2026年3月期中間期）は経常収益+0.5%・経常利益<span class="down">△0.6%</span>・中間純利益+2.8%とほぼ横ばいだったため、当期は明確な加速局面に入った。要因は金利上昇局面での資金利益の改善で、連結の資金利益は14,400億円→18,512億円（<strong>+4,112億円・+28.6%</strong>）、貸出金利息は19,959億円→22,996億円、有価証券利息配当金は8,800億円→11,114億円へ増加。三菱UFJ銀行単体（国内業務部門）では総資金利鞘0.20%→0.44%（+0.24pt）、預貸金利回差0.92%→1.20%（+0.27pt）と利鞘が明確に拡大した。もっとも資金調達費用も27,438億円→28,974億円（うち預金利息10,066億円→11,300億円）へ増加しており、調達コスト上昇を伴う構造的な利鞘拡大である点には留意が必要。
+    </div>
+
+    <div class="highlight">
+      <strong>◆ 重点②　包括利益+10.9%が純利益+26.1%を大きく下回る（重要）：</strong>中間包括利益12,451億円（1,245,132百万円）は中間純利益16,309億円（1,630,897百万円）を<strong>3,858億円（385,765百万円）下回っている</strong>。その他の包括利益合計が<span class="down">△4,561億円（△456,095百万円）</span>とマイナスに働いたためで、内訳はその他有価証券評価差額金<span class="down">△1,910億円</span>（前年同期は+3,139億円）、繰延ヘッジ損益<span class="down">△1,566億円</span>、持分法適用会社に対する持分相当額<span class="down">△1,704億円</span>、退職給付に係る調整額<span class="down">△183億円</span>で、為替換算調整勘定+869億円（前年同期 △2,533億円）が一部を打ち消したにとどまる。保有有価証券の評価差額や為替・ヘッジ関連の変動が損益の大幅増益を相殺した形であり、<strong>損益の+26.1%だけで企業価値（株主資本＋評価差額）の増加を測ることはできない</strong>。前年同期も包括利益<span class="down">△15.0%</span>に対し純利益+2.8%と同方向の乖離が生じており、2期連続で「損益は増益・包括利益は劣後」という構図が続いている。
+    </div>
+
+    <div class="card" style="margin-top:16px;">
+      <div class="card-title">2027年3月期 通期「業績目標」（業績予想ではない）</div>
+      <div class="data-row">
+        <span class="data-key">親会社株主に帰属する当期純利益（目標値）</span>
+        <span class="data-val">28,000<span class="data-sub">億円（2026年5月15日公表の目標値から変更）</span></span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">中間実績による進捗率</span>
+        <span class="data-val" style="color:var(--green);">58.2<span class="data-sub">% （16,309億円 / 28,000億円）</span></span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">下期に必要な純利益</span>
+        <span class="data-val">11,691<span class="data-sub">億円（中間実績の約0.72倍）</span></span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">経常収益・経常利益の通期予想</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">開示なし（目標値は当期純利益のみ）</span>
+      </div>
+      <div class="highlight neutral" style="margin-top:12px;">
+        <strong>※ 「業績予想」ではなく「業績目標」である理由（短信記載）：</strong>短信は『2027年3月期の「親会社株主に帰属する当期純利益」は<strong>28,000億円</strong>を目標としております。（2026年5月15日公表の目標値から変更しております。）』と記載し、その理由として『当社グループは、銀行業、信託銀行業、証券業、クレジットカード・貸金業等の金融サービス業を展開しておりますが、これらの業務には、経済情勢、相場環境等に起因するさまざまな不確実性が存在するため、<strong>業績予想に代えて、親会社株主に帰属する当期純利益の目標値を記載</strong>しております。』と明記している。すなわち会社自身が相場環境による振れの大きさを前提としており、目標値は確度の保証された予想とは性質が異なる。
+      </div>
+    </div>
+
+    <div class="highlight">
+      <strong>◆ 重点③　進捗58.2%＝目標は保守的に見えるが、目標値自体が上方変更されている：</strong>中間純利益16,309億円は通期目標28,000億円に対し<strong>進捗58.2%</strong>と、中間時点で既に約6割に到達した。下期に必要な純利益は約<strong>11,691億円</strong>（中間実績の約0.72倍）にとどまり、単純な期間按分で見れば<strong>目標は保守的</strong>に映る。ただし留意点が2つある。第一に、この28,000億円という目標値は<strong>2026年5月15日公表の目標値から変更（上方修正）された後の水準</strong>であり、すでに上期の好調を織り込んだ数字である。第二に、短信自身が「経済情勢、相場環境等に起因するさまざまな不確実性」を理由に予想ではなく目標としている通り、下期は保有有価証券の評価や市場関連損益（当中間期も国債等債券関係損益は<span class="down">△1,961億円</span>）次第で振れる性質を持つ。進捗率の高さを無条件の上振れ余地と読むべきではない。
+    </div>
+  </section>
+
+  <!-- 03 財政状態 -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">03</span>
+      <span class="section-title">財政状態</span>
+    </div>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">バランスシート（2026年9月30日）</div>
+        <div class="data-row">
+          <span class="data-key">総資産</span>
+          <span class="data-val" style="color:var(--red);">425兆7,754<span class="data-sub">億円（前期末 431兆7,315億円 / △5兆9,561億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">純資産</span>
+          <span class="data-val" style="color:var(--green);">24兆2,732<span class="data-sub">億円（前期末 23兆7,441億円 / +5,291億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">自己資本</span>
+          <span class="data-val" style="color:var(--green);">22兆8,008<span class="data-sub">億円（前期末 22兆2,739億円 / +5,269億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">自己資本比率（短信ベース）</span>
+          <span class="data-val" style="color:var(--green);">5.4<span class="data-sub">% （前期末 5.2% / +0.2pt）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">貸出金 / 預金</span>
+          <span class="data-val">133兆9,607<span class="data-sub">億円 / 233兆3,637億円（預金は前期末比 △6兆756億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">有価証券 / 現金預け金</span>
+          <span class="data-val">80兆1,379<span class="data-sub">億円 / 76兆2,616億円（前期末 85兆7,148億円 / 90兆455億円）</span></span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title">規制上の自己資本比率と資産の質（国際統一基準・速報）</div>
+        <div class="data-row">
+          <span class="data-key">総自己資本比率</span>
+          <span class="data-val" style="color:var(--green);">17.12<span class="data-sub">% （前期末 16.85% / +0.27pt）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">Tier1比率</span>
+          <span class="data-val" style="color:var(--green);">15.23<span class="data-sub">% （前期末 14.95% / +0.28pt）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">普通株式等Tier1比率（CET1）</span>
+          <span class="data-val" style="color:var(--green);">12.65<span class="data-sub">% （前期末 12.47% / +0.18pt）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">リスク・アセットの額</span>
+          <span class="data-val">123兆6,897<span class="data-sub">億円（前期末比 +3兆4,079億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">不良債権比率（銀行法・再生法ベース）</span>
+          <span class="data-val" style="color:var(--green);">0.81<span class="data-sub">% （前期末 0.96% / △0.14pt）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">不良債権残高（部分直接償却後）</span>
+          <span class="data-val" style="color:var(--green);">12,462<span class="data-sub">億円（前期末 14,608億円 / △2,146億円）</span></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="highlight">
+      <strong>★ 自己資本比率5.4%の読み方（必読の注記）：</strong>短信の注記は『「自己資本比率」は、（期末純資産の部合計－期末新株予約権－期末非支配株主持分）を期末資産の部合計で除して算出しております。』と明記している。すなわちこの5.4%は<strong>単純な会計上の自己資本／総資産比率であり、自己資本比率告示に定める規制上の自己資本比率（バーゼル規制上の指標）ではない</strong>。銀行業は預金という負債を原資に資産を運用するレバレッジ前提のビジネスモデルであり、総資産425兆7,754億円に対し自己資本22兆8,008億円という構造は業態特性そのものである。したがって<strong>一般事業会社の自己資本比率（例えば製造業の40〜60%）と直接比較してはならない</strong>。健全性を測るべき指標は規制資本比率であり、当社の普通株式等Tier1比率（CET1）は<strong>12.65%（+0.18pt）</strong>、総自己資本比率17.12%、Tier1比率15.23%といずれも前期末から改善しており、国際的な規制水準に対して十分な資本余力を確保している。
+    </div>
+
+    <div class="highlight">
+      <strong>◆ 重点④　総資産が約6兆円減少したのに自己資本比率は+0.2pt上昇：</strong>総資産は431兆7,315億円→425兆7,754億円へ<strong>5兆9,561億円（5,956,144百万円）減少</strong>した。主因は現金預け金の90兆455億円→76兆2,616億円（<span class="down">△13兆7,839億円</span>）と有価証券の85兆7,148億円→80兆1,379億円（<span class="down">△5兆5,769億円</span>）で、特定取引資産の39兆9,953億円→48兆6,351億円（<span class="up">+8兆6,398億円</span>）が一部を埋め戻している。負債側では預金が239兆4,392億円→233兆3,637億円（<span class="down">△6兆756億円</span>）へ減少。一方で自己資本は<strong>+5,269億円</strong>増加（純利益16,309億円の計上が、配当5,768億円・自己株式取得1,000億円・その他の包括利益累計額の減少4,356億円を上回った）。つまり<strong>分子（自己資本）の増加と分母（総資産）の縮小が同時に起きた</strong>結果として比率が5.2%→5.4%へ改善している。比率の改善は資本蓄積とバランスシート圧縮の両面によるもので、リスク・アセットは+3兆4,079億円増加しているにもかかわらずCET1比率が+0.18pt改善した点も、資本の積み上がりの強さを示す。
+    </div>
+  </section>
+
+  <!-- 04 配当 -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">04</span>
+      <span class="section-title">配当</span>
+    </div>
+    <div class="div-row">
+      <div class="div-cell">
+        <div class="div-cell-label">前期実績（2026/3期）</div>
+        <div class="div-cell-val">86.00<span style="font-size:14px;color:var(--mid);">円</span></div>
+        <div class="div-cell-sub">中間35.00 + 期末51.00</div>
+      </div>
+      <div class="div-cell" style="background:var(--accent-pale);">
+        <div class="div-cell-label">当期予想（2027/3期）</div>
+        <div class="div-cell-val" style="color:var(--accent);">100.00<span style="font-size:14px;color:var(--mid);">円</span></div>
+        <div class="div-cell-sub">中間48.00（実績）+ 期末予想52.00</div>
+      </div>
+      <div class="div-cell">
+        <div class="div-cell-label">前期比増減</div>
+        <div class="div-cell-val" style="color:var(--green);">+14.00<span style="font-size:14px;color:var(--mid);">円</span></div>
+        <div class="div-cell-sub">+16.3% 増配／配当予想の修正:有</div>
+      </div>
+      <div class="div-cell">
+        <div class="div-cell-label">配当性向（目標値ベース）</div>
+        <div class="div-cell-val" style="color:var(--accent);">約40.2<span style="font-size:14px;color:var(--mid);">%</span></div>
+        <div class="div-cell-sub">目標純利益28,000億円 ÷ 期中平均株式数 ≒ 1株約248.5円</div>
+      </div>
+    </div>
+    <div class="highlight">
+      <strong>◆ 重点⑤⑥　配当予想の修正「有」での+14円増配と、自己株式取得の併用：</strong>2027年3月期の年間配当予想は前期86.00円から<strong>100.00円（+14.00円・+16.3%）</strong>へ増額され、短信は「直近に公表されている配当予想からの修正の有無：<strong>有</strong>」と明示している。中間配当は48.00円（前期中間35.00円から+13.00円）が既に実績として確定し、期末は52.00円の予想。還元はこれにとどまらず、期末自己株式数が<strong>580,104,991株→609,166,329株へ約2,906万株増加</strong>し（当中間期の自己株式取得額1,000億円、処分24億円）、期中平均株式数は11,435,439,515株→<strong>11,268,223,988株へ約1.67億株減少</strong>した。この株数減少が1株当たり利益を押し上げており、親会社株主帰属中間純利益が<strong>+26.1%</strong>の増益に対し<strong>EPSは113.07円→144.73円の+28.0%</strong>と増益率を上回る伸びとなっている。<strong>増配と自己株式取得を併用した積極的な株主還元姿勢</strong>が鮮明である。なお配当性向は通期目標純利益28,000億円を期中平均株式数で割った1株当たり約248.5円に対し配当100円で<strong>約40.2%</strong>。<strong>ただし本決算短信には累進配当方針・DOE目標・配当性向目標といった配当方針の明示的な記載は無い</strong>（短信は配当予想の修正有無のみを記載）ため、方針面は当社の中期経営計画・決算説明資料の確認が必要。株式分割は当期中に実施されておらず、1株当たり金額はすべて同一ベースで比較可能。
+    </div>
+  </section>
+
+  <!-- 05 主要リスク・トピックス -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">05</span>
+      <span class="section-title">主要リスク・トピックス</span>
+    </div>
+    <div class="risk-grid">
+      <div class="risk-item high">金利・相場環境の変動<br><small>短信が「業績予想に代えて目標値を記載」する理由そのもの。利鞘拡大の恩恵と債券評価損の表裏一体</small></div>
+      <div class="risk-item high">保有有価証券の評価損<br><small>その他有価証券評価差額金△1,910億円・繰延ヘッジ損益△1,566億円。包括利益の最大の下振れ要因</small></div>
+      <div class="risk-item mid-level">為替変動<br><small>為替換算調整勘定+869億円（前年△2,533億円）。持分法適用会社持分相当額は△1,704億円</small></div>
+      <div class="risk-item mid-level">信用コストと地政学リスク<br><small>与信関係費用△2,102億円（総額△710億円）。中東情勢を含む地政学要因による将来見込み調整は299億円（前期末244億円）</small></div>
+      <div class="risk-item mid-level">海外事業・規制資本（バーゼル規制）への対応<br><small>リスク・アセット123兆6,897億円（+3兆4,079億円）。CET1 12.65%の維持が必要</small></div>
+      <div class="risk-item">システム障害・サイバーリスク<br><small>決済・勘定系インフラを担う社会的責任。連結子会社342社の統制</small></div>
+      <div class="risk-item">業績目標値の変更<br><small>通期目標28,000億円は2026年5月15日公表値から変更済。相場環境次第で再変動の可能性</small></div>
+      <div class="risk-item">株主還元の強化<br><small>年間配当100円（+14円・修正有）＋自己株式取得で期中平均株式数△1.67億株</small></div>
+      <div class="risk-item">資産の質の改善<br><small>不良債権比率0.96%→0.81%（△0.14pt）、残高14,608億円→12,462億円。ROE14.47%（+1.98pt）</small></div>
+    </div>
+    <div style="margin-top:10px;font-size:11px;color:var(--mid);text-align:right;">
+      <span style="display:inline-block;width:10px;height:10px;background:var(--red);vertical-align:middle;margin-right:4px;"></span>高リスク
+      <span style="display:inline-block;width:10px;height:10px;background:#E67E22;vertical-align:middle;margin-left:12px;margin-right:4px;"></span>中リスク
+      <span style="display:inline-block;width:10px;height:10px;background:var(--accent);vertical-align:middle;margin-left:12px;margin-right:4px;"></span>その他
+    </div>
+  </section>
+
+  <!-- 06 総評 -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">06</span>
+      <span class="section-title">総評</span>
+    </div>
+    <div class="highlight">
+      当中間期は経常収益79,951億円（+16.0%）・経常利益22,610億円（+29.4%）・親会社株主帰属中間純利益16,309億円（+26.1%）と<strong>全段階で大幅な増収増益</strong>を達成した。前年同期が経常収益+0.5%・経常利益<span class="down">△0.6%</span>とほぼ横ばいだったことを踏まえれば、明確な加速局面への転換である。牽引役は金利上昇局面での資金利益で、連結資金利益は18,512億円（+28.6%）、三菱UFJ銀行単体の国内業務部門では総資金利鞘が0.20%→0.44%（+0.24pt）へ拡大した。役務取引等利益＋信託報酬も12,296億円（+14.1%）と伸び、持分法投資損益4,733億円（+913億円）・株式等関係損益2,104億円（+801億円）も上乗せされた。一方で国債等債券関係損益は<span class="down">△1,961億円</span>（前年+30億円）と市場関連は逆風である。<br><br>
+      もっとも<strong>この増益率をそのまま企業価値の増加と読むことはできない</strong>。中間包括利益12,451億円（+10.9%）は中間純利益16,309億円を<strong>3,858億円下回っており</strong>、その他の包括利益合計が<span class="down">△4,561億円</span>（その他有価証券評価差額金<span class="down">△1,910億円</span>、繰延ヘッジ損益<span class="down">△1,566億円</span>、持分法持分相当額<span class="down">△1,704億円</span>）とマイナスに働いた。前年同期も包括利益<span class="down">△15.0%</span>／純利益+2.8%と同方向の乖離が生じており、金利上昇が利鞘を押し上げる一方で保有債券の評価を押し下げる<strong>表裏一体の構造</strong>が2期連続で確認できる。<br><br>
+      財政状態では総資産が431兆7,315億円→425兆7,754億円へ<strong>約6兆円縮小</strong>する一方、自己資本は+5,269億円増加し、短信ベースの自己資本比率は5.2%→5.4%（+0.2pt）へ改善した。この5.4%は短信注記の通り（純資産－新株予約権－非支配株主持分）÷総資産という<strong>会計上の計算値であり、規制上の自己資本比率（バーゼル規制上の指標）ではない</strong>。預金を原資に資産運用を行うレバレッジ前提の業態特性による水準であり、一般事業会社の自己資本比率と直接比較すべきものではない。健全性の尺度である規制資本は普通株式等Tier1比率12.65%（+0.18pt）・総自己資本比率17.12%（+0.27pt）といずれも改善、不良債権比率も0.96%→0.81%へ低下し資産の質も向上している。<br><br>
+      株主還元は年間配当を86円→<strong>100円（+14円・+16.3%、配当予想の修正「有」）</strong>へ増額し、自己株式取得（当中間期1,000億円・期末自己株式約2,906万株増）を併用。期中平均株式数が約1.67億株減少したことで、純利益+26.1%に対しEPSは+28.0%と増益率を上回る伸びとなった。<strong>なお本短信には累進配当方針・DOE目標・配当性向目標といった配当方針の明示的な記載は無い</strong>。通期目標純利益28,000億円ベースの1株当たり約248.5円に対し配当100円で配当性向は約40.2%となる。<br><br>
+      通期は「業績予想」ではなく<strong>親会社株主帰属当期純利益28,000億円の「業績目標」</strong>が示されるのみで、経常収益・経常利益の通期予想は開示されていない。これは短信自身が『経済情勢、相場環境等に起因するさまざまな不確実性が存在するため、業績予想に代えて…目標値を記載しております』と説明する通りである。中間実績による進捗は<strong>58.2%</strong>、下期必要額は約11,691億円（中間の約0.72倍）で<strong>目標は保守的に映る</strong>が、この28,000億円は2026年5月15日公表値から既に変更（上方修正）された水準であり、かつ相場環境次第で振れる性質を持つ点に留意すべきである。総じて、金利正常化の恩恵を最大限享受しつつ資本・資産の質を改善し、増配と自己株式取得で還元を強化した強い中間決算である一方、包括利益の劣後が示す市場リスクの大きさが最大の注視点となる。
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  本資料は株式会社三菱ＵＦＪフィナンシャル・グループ（8306）2027年3月期 第2四半期（中間期）決算短信〔日本基準〕（連結）に基づく要約です。投資判断は自己責任にてお願いいたします。
+</footer>
+
+</body>
+</html>

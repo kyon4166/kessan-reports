@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ケーユーホールディングス 2027年3月期 第2四半期 決算要約</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600;700&family=Noto+Sans+JP:wght@300;400;500&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary: #1A3A4E;
+    --primary-light: #2A5670;
+    --primary-dark: #102534;
+    --accent: #D0842A;
+    --accent-light: #E0A055;
+    --accent-pale: #FAEBD8;
+    --dark: #1A1A1A;
+    --charcoal: #2D2D2D;
+    --mid: #5A5A5A;
+    --light: #F7F6F2;
+    --white: #FFFFFF;
+    --red: #C0392B;
+    --green: #1E7E4A;
+    --border: rgba(26,58,78,0.15);
+    --border-light: rgba(0,0,0,0.08);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Noto Sans JP', sans-serif; background: var(--light); color: var(--dark); line-height: 1.7; }
+
+  header { background: var(--primary-dark); padding: 56px 48px 40px; position: relative; overflow: hidden; }
+  header::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, var(--accent), var(--accent-light), var(--accent)); }
+  header::after { content: 'Motors'; position: absolute; right: -10px; top: 50%; transform: translateY(-50%); font-family: 'DM Serif Display', serif; font-size: 100px; font-weight: 700; color: rgba(255,255,255,0.05); pointer-events: none; white-space: nowrap; letter-spacing: -0.02em; }
+  .header-tag { display: inline-block; font-size: 11px; letter-spacing: 0.15em; color: var(--accent-light); border: 1px solid var(--accent); padding: 4px 12px; margin-bottom: 16px; }
+  header h1 { font-family: 'Noto Serif JP', serif; font-size: 26px; font-weight: 700; color: var(--white); margin-bottom: 8px; letter-spacing: 0.05em; }
+  header .subtitle { font-size: 13px; color: rgba(255,255,255,0.45); letter-spacing: 0.1em; }
+  .header-meta { margin-top: 24px; display: flex; gap: 24px; flex-wrap: wrap; }
+  .meta-item { font-size: 12px; color: rgba(255,255,255,0.4); }
+  .meta-item span { color: var(--accent-light); font-weight: 500; }
+
+  main { max-width: 900px; margin: 0 auto; padding: 48px 24px 80px; }
+
+  .kpi-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); margin-bottom: 48px; animation: fadeUp 0.6s ease both; }
+  .kpi-item { background: var(--white); padding: 24px 18px; text-align: center; transition: background 0.2s; }
+  .kpi-item:hover { background: var(--accent-pale); }
+  .kpi-label { font-size: 10px; letter-spacing: 0.12em; color: var(--mid); margin-bottom: 8px; }
+  .kpi-value { font-family: 'DM Serif Display', serif; font-size: 26px; color: var(--dark); line-height: 1.1; }
+  .kpi-unit { font-size: 11px; color: var(--mid); }
+  .kpi-change { font-size: 11px; margin-top: 6px; font-weight: 500; }
+  .up { color: var(--green); }
+  .down { color: var(--red); }
+
+  section { margin-bottom: 44px; animation: fadeUp 0.6s ease both; }
+  section:nth-child(2) { animation-delay: 0.1s; }
+  section:nth-child(3) { animation-delay: 0.15s; }
+  section:nth-child(4) { animation-delay: 0.2s; }
+  section:nth-child(5) { animation-delay: 0.25s; }
+  section:nth-child(6) { animation-delay: 0.3s; }
+  .section-header { display: flex; align-items: center; gap: 14px; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
+  .section-number { font-family: 'DM Serif Display', serif; font-size: 13px; color: var(--accent); letter-spacing: 0.05em; }
+  .section-title { font-family: 'Noto Serif JP', serif; font-size: 17px; font-weight: 600; color: var(--dark); letter-spacing: 0.05em; }
+
+  .card { background: var(--white); border: 1px solid var(--border-light); padding: 28px 32px; margin-bottom: 16px; }
+  .card-title { font-size: 12px; letter-spacing: 0.1em; color: var(--accent); margin-bottom: 14px; font-weight: 500; }
+  .data-row { display: flex; justify-content: space-between; align-items: baseline; padding: 10px 0; border-bottom: 1px solid rgba(0,0,0,0.06); font-size: 14px; }
+  .data-row:last-child { border-bottom: none; }
+  .data-key { color: var(--mid); }
+  .data-val { font-family: 'DM Serif Display', serif; font-size: 17px; color: var(--dark); }
+  .data-sub { font-size: 11px; color: var(--mid); margin-left: 6px; font-family: 'Noto Sans JP', sans-serif; }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+  .seg-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 4px; }
+  .seg-item { background: var(--white); border: 1px solid var(--border-light); border-top: 3px solid var(--primary); padding: 14px 16px; font-size: 13px; }
+  .seg-item.decline { border-top-color: var(--red); }
+  .seg-item.star { border-top-color: var(--accent); }
+  .seg-name { font-weight: 500; color: var(--primary); margin-bottom: 6px; font-size: 12px; }
+  .seg-row { display: flex; justify-content: space-between; font-size: 12px; color: var(--mid); padding: 2px 0; }
+  .seg-row span:last-child { font-family: 'DM Serif Display', serif; font-size: 13px; color: var(--dark); }
+
+  .risk-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .risk-item { background: var(--white); border: 1px solid var(--border-light); border-left: 3px solid var(--accent); padding: 14px 16px; font-size: 13px; color: var(--charcoal); line-height: 1.5; }
+  .risk-item.high { border-left-color: var(--red); }
+  .risk-item.mid-level { border-left-color: #E67E22; }
+  .risk-item small { color: var(--mid); font-size: 11px; }
+
+  .highlight { background: var(--accent-pale); border-left: 4px solid var(--accent); padding: 18px 24px; margin-top: 16px; font-size: 14px; color: var(--charcoal); line-height: 1.7; }
+  .highlight strong { color: var(--dark); }
+  .highlight.neutral { background: #f0f1f4; border-left-color: var(--primary); }
+
+  .div-row { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 1px; background: var(--border); border: 1px solid var(--border); }
+  .div-cell { background: var(--white); padding: 18px 16px; text-align: center; }
+  .div-cell-label { font-size: 11px; color: var(--mid); margin-bottom: 6px; letter-spacing: 0.05em; }
+  .div-cell-val { font-family: 'DM Serif Display', serif; font-size: 22px; color: var(--dark); }
+  .div-cell-sub { font-size: 11px; color: var(--mid); }
+
+  footer { background: var(--primary-dark); padding: 24px 48px; text-align: center; font-size: 11px; color: rgba(255,255,255,0.3); letter-spacing: 0.08em; border-top: 1px solid var(--accent); }
+
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+  @media (max-width: 640px) {
+    header { padding: 40px 24px 32px; }
+    .kpi-strip { grid-template-columns: repeat(2, 1fr); }
+    .two-col { grid-template-columns: 1fr; }
+    .risk-grid, .seg-grid { grid-template-columns: 1fr; }
+    .div-row { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-tag">Earnings Summary · J-GAAP · Consolidated · Q2 (中間期)</div>
+  <h1>株式会社ケーユーホールディングス</h1>
+  <p class="subtitle">2027年3月期　第2四半期（中間期）決算短信（連結）要約　／　証券コード 9856</p>
+  <div class="header-meta">
+    <div class="meta-item">決算発表日 <span>2026年11月13日</span></div>
+    <div class="meta-item">対象期間 <span>2026年4月1日〜2026年9月30日</span></div>
+    <div class="meta-item">上場 <span>東証</span></div>
+  </div>
+</header>
+
+<main>
+
+  <div class="kpi-strip">
+    <div class="kpi-item">
+      <div class="kpi-label">売上高（中間期）</div>
+      <div class="kpi-value">842.29<span class="kpi-unit">億円</span></div>
+      <div class="kpi-change up">▲ 2.8%</div>
+    </div>
+    <div class="kpi-item">
+      <div class="kpi-label">営業利益</div>
+      <div class="kpi-value">42.00<span class="kpi-unit">億円</span></div>
+      <div class="kpi-change up">▲ 5.5%</div>
+    </div>
+    <div class="kpi-item">
+      <div class="kpi-label">親会社株主帰属中間純利益</div>
+      <div class="kpi-value">28.12<span class="kpi-unit">億円</span></div>
+      <div class="kpi-change up">▲ 1.0%</div>
+    </div>
+    <div class="kpi-item">
+      <div class="kpi-label">EPS（基本的）</div>
+      <div class="kpi-value">89.48<span class="kpi-unit">円</span></div>
+      <div class="kpi-change up">▲ 5.8%（前年 84.58円）</div>
+    </div>
+  </div>
+
+  <!-- 01 事業概要 -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">01</span>
+      <span class="section-title">事業概要</span>
+    </div>
+    <div class="card">
+      <div class="card-title">事業構成</div>
+      <div class="data-row">
+        <span class="data-key">代表者</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">代表取締役社長 板東 徹行（TEL: 042-799-2435）</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">問合せ先</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">執行役員経理本部長 平山 達也</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">報告セグメント</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">国産車販売事業／輸入車ディーラー事業（持株会社体制）</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">主要事業</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">中古車を中核とする自動車販売（「ケーユー」ブランド）、輸入車新車ディーラー</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">開示日程</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">半期報告書提出予定 2026年11月13日／配当支払開始予定 2026年12月7日</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">開示体制</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">決算補足説明資料：無／決算説明会：無</span>
+      </div>
+    </div>
+    <div class="highlight">中古車販売を中核とする自動車販売グループ。報告セグメントは「国産車販売事業」（中古車主体の「ケーユー」ブランド店舗網）と「輸入車ディーラー事業」の2本柱で、持株会社体制をとる。短信によれば当中間期の業界環境は、軽自動車を含む国産新車の総登録台数が2,285千台（前年同期比+5.0%）と増加した一方、<strong>軽自動車を含めた中古車販売台数は3,143千台で前年同期比△0.5%と減少</strong>、外国メーカー車の新車登録台数は121千台（同+0.7%）と小幅増。実質賃金の持ち直しが個人消費を下支えするものの、中東情勢による原油価格・消費者物価の上昇、米国の金融政策や金利動向が懸念要因と説明されている。</div>
+  </section>
+
+  <!-- 02 業績ハイライト -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">02</span>
+      <span class="section-title">業績ハイライト（中間期）とセグメント</span>
+    </div>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">損益サマリー（当中間期）</div>
+        <div class="data-row">
+          <span class="data-key">売上高</span>
+          <span class="data-val">842.29<span class="data-sub">億円 +2.8%（+23.13億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">営業利益</span>
+          <span class="data-val" style="color:var(--green);">42.00<span class="data-sub">億円 +5.5%（+2.17億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">経常利益</span>
+          <span class="data-val" style="color:var(--green);">42.81<span class="data-sub">億円 +4.2%（営業利益超）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">親会社株主帰属中間純利益</span>
+          <span class="data-val">28.12<span class="data-sub">億円 +1.0%（+0.27億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">中間包括利益</span>
+          <span class="data-val" style="color:var(--green);">29.77<span class="data-sub">億円 +4.5%</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">EPS（基本的／潜在株式調整後）</span>
+          <span class="data-val">89.48<span class="data-sub">円 ／ 85.06円（前年 84.58円／80.58円）</span></span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title">前年同期との比較（減益→増益へ転換）</div>
+        <div class="data-row">
+          <span class="data-key">売上高</span>
+          <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">前年 +3.7% → 当期 <strong>+2.8%</strong></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">営業利益</span>
+          <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">前年 △17.4% → 当期 <strong style="color:var(--green);">+5.5%</strong></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">経常利益</span>
+          <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">前年 △16.7% → 当期 <strong style="color:var(--green);">+4.2%</strong></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">中間純利益</span>
+          <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">前年 △16.3% → 当期 <strong style="color:var(--green);">+1.0%</strong></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">中間包括利益</span>
+          <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">前年 △12.4% → 当期 <strong style="color:var(--green);">+4.5%</strong></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">売上総利益率／販管費</span>
+          <span class="data-val">17.0<span class="data-sub">%（前年16.2%）／販管費 100.95億円（+8.7%）</span></span>
+        </div>
+      </div>
+    </div>
+    <div class="highlight">
+      <strong>重点1：減益から増益への明確な転換。</strong>前年同期は売上+3.7%の増収ながら営業△17.4%・経常△16.7%・純利益△16.3%の大幅減益だったが、当中間期は売上+2.8%・営業<strong>+5.5%</strong>・経常<strong>+4.2%</strong>・純利益<strong>+1.0%</strong>と<strong>全段階で増益に復帰</strong>。売上総利益は132.66→142.96億円（+7.8%）、売上総利益率も16.2%→17.0%へ改善しており、減益局面からの回復という位置づけで捉えるべき局面。
+    </div>
+    <div class="highlight">
+      <strong>重点2：利益段階を下るほど増益率が縮小（営業+5.5% → 経常+4.2% → 純利益+1.0%）。</strong>純利益+1.0%はほぼ横ばいで、<strong>営業増益が最終利益まで通りきっていない</strong>。経常利益42.81億円は営業利益42.00億円を上回り（営業外収益2.04億円 &gt; 営業外費用1.24億円で<strong>営業外損益は純額プラス</strong>）、ただし支払利息が0.33→0.76億円へ倍増し営業外費用は0.69→1.24億円に増加。さらに前年同期は負ののれん発生益0.20億円等の特別利益があったのに当期は特別損益ゼロ、加えて法人税等が13.38→14.69億円（税負担率 前年32.5%→当期34.3%）へ増えたため、<strong>経常から純利益への段階で増益幅が削られる構図</strong>となっている。
+    </div>
+    <div class="highlight neutral">
+      <strong>重点3：中間包括利益29.77億円（+4.5%）は純利益（+1.0%）より良好。</strong>その他の包括利益がその他有価証券評価差額金+1.65億円（前年+0.63億円）とプラス寄与したため。前年同期の包括利益は△12.4%だったため、<strong>方向性も水準も改善</strong>している。
+    </div>
+    <div class="seg-grid">
+      <div class="seg-item">
+        <div class="seg-name">国産車販売事業</div>
+        <div class="seg-row"><span>売上高</span><span>262.37億円</span></div>
+        <div class="seg-row"><span>前年同期比</span><span style="color:var(--green);">+0.9%</span></div>
+        <div class="seg-row"><span>セグメント利益</span><span>9.20億円</span></div>
+        <div class="seg-row"><span>前年同期比</span><span style="color:var(--red);">△10.4%</span></div>
+        <div class="seg-row" style="display:block;margin-top:6px;"><span style="font-size:11px;">増収だが減益。中古車販売台数の全国市場が△0.5%と減少する環境下で利益率が低下</span></div>
+      </div>
+      <div class="seg-item star">
+        <div class="seg-name">輸入車ディーラー事業</div>
+        <div class="seg-row"><span>売上高</span><span>579.91億円</span></div>
+        <div class="seg-row"><span>前年同期比</span><span style="color:var(--green);">+3.7%</span></div>
+        <div class="seg-row"><span>セグメント利益</span><span>26.31億円</span></div>
+        <div class="seg-row"><span>前年同期比</span><span style="color:var(--green);">+10.5%</span></div>
+        <div class="seg-row" style="display:block;margin-top:6px;"><span style="font-size:11px;">売上の約69%を占める最大事業。増収増益で全体の増益を牽引</span></div>
+      </div>
+      <div class="seg-item">
+        <div class="seg-name">調整額（持株会社等）</div>
+        <div class="seg-row"><span>売上高</span><span>△2.59億円</span></div>
+        <div class="seg-row"><span>内容</span><span>内部売上消去</span></div>
+        <div class="seg-row"><span>利益調整額</span><span style="color:var(--green);">+6.48億円</span></div>
+        <div class="seg-row"><span>前年同期</span><span>+5.73億円</span></div>
+        <div class="seg-row" style="display:block;margin-top:6px;"><span style="font-size:11px;">内部取引消去+14.01億円・セグメント間消去+0.10億円・全社費用△7.62億円の純額</span></div>
+      </div>
+    </div>
+    <div class="highlight neutral">
+      セグメント数値は短信「セグメント情報等の注記」および経営成績の概況に記載された実数値。報告セグメント計35.52億円（前年34.09億円）に調整額+6.48億円を加えて連結営業利益42.00億円。<strong>注目点は2セグメントの方向が逆</strong>であること——売上の約69%を占める輸入車ディーラー事業が売上+3.7%・利益+10.5%と好調な一方、<strong>国産車販売事業は増収（+0.9%）ながら利益は△10.4%の減益</strong>。連結の増益は実質的に輸入車ディーラー事業の寄与によるもので、中古車中核の国産車販売は収益性が低下している。
+    </div>
+    <div class="card" style="margin-top:0;">
+      <div class="card-title">通期業績予想（2027年3月期・修正無）</div>
+      <div class="two-col">
+        <div>
+          <div class="data-row">
+            <span class="data-key">売上高</span>
+            <span class="data-val">1,700.00<span class="data-sub">億円 +0.5%（進捗49.5%）</span></span>
+          </div>
+          <div class="data-row">
+            <span class="data-key">営業利益</span>
+            <span class="data-val" style="color:var(--red);">81.00<span class="data-sub">億円 △3.3%（進捗51.9%）</span></span>
+          </div>
+        </div>
+        <div>
+          <div class="data-row">
+            <span class="data-key">経常利益</span>
+            <span class="data-val" style="color:var(--red);">82.00<span class="data-sub">億円 △4.7%（進捗52.2%）</span></span>
+          </div>
+          <div class="data-row">
+            <span class="data-key">当期純利益</span>
+            <span class="data-val" style="color:var(--red);">56.00<span class="data-sub">億円 △1.8%（進捗50.2%・EPS178.59円）</span></span>
+          </div>
+        </div>
+      </div>
+      <div class="highlight" style="margin-top:12px;">
+        <strong>重点4：中間の増益基調と通期の減益計画が逆を向いている。</strong>中間期は全段階で増益なのに、<strong>通期予想は売上+0.5%にとどまり営業△3.3%・経常△4.7%・純利益△1.8%の減益計画</strong>のまま（業績予想の修正：無、2026年5月13日公表の予想から変更なし）。中間進捗は売上49.5%・営業<strong>51.9%</strong>・経常<strong>52.2%</strong>・純利益<strong>50.2%</strong>と各項目で半分を超えている。通期計画を前提にすると<strong>下期の営業利益は約39.00億円＝中間42.00億円の約93%</strong>にとどまり、<strong>下期は減速する前提</strong>の計画ということになる。解釈は両面あり、(a) 単に<strong>保守的な計画</strong>を据え置いているだけで上振れ余地がある、(b) <strong>下期の中古車市況悪化を織り込んでいる</strong>——中古車販売台数は全国で既に前年同期比△0.5%と減少しており、国産車販売事業も減益。いずれにせよ中間時点で修正を行わなかった判断の背景は短信から読み取れず、下期の進捗が注目点となる。
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 財政状態 -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">03</span>
+      <span class="section-title">財政状態・キャッシュフロー</span>
+    </div>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">バランスシート</div>
+        <div class="data-row">
+          <span class="data-key">総資産</span>
+          <span class="data-val">1,004.08<span class="data-sub">億円（前期末 957.48／+46.60億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">純資産</span>
+          <span class="data-val" style="color:var(--green);">720.62<span class="data-sub">億円（前期末 699.02／+21.59億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">自己資本</span>
+          <span class="data-val">713.80<span class="data-sub">億円（前期末 692.20／+21.60億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">自己資本比率</span>
+          <span class="data-val">71.1<span class="data-sub">%（前期末 72.3% / △1.2pt）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">棚卸資産（商品及び製品）</span>
+          <span class="data-val">235.57<span class="data-sub">億円（前期末 218.20／+17.36億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">有利子負債</span>
+          <span class="data-val">148.27<span class="data-sub">億円（前期末 131.81／+16.46億円）</span></span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title">キャッシュフロー</div>
+        <div class="data-row">
+          <span class="data-key">営業CF</span>
+          <span class="data-val" style="color:var(--green);">+24.89<span class="data-sub">億円（前年同期 △3.99億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">投資CF</span>
+          <span class="data-val" style="color:var(--red);">△3.85<span class="data-sub">億円（前年同期 △24.96億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">財務CF</span>
+          <span class="data-val" style="color:var(--green);">+4.39<span class="data-sub">億円（長期借入+50.00／返済△23.53・配当△11.93）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">フリーCF</span>
+          <span class="data-val" style="color:var(--green);">+21.04<span class="data-sub">億円（前年同期 △28.95億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">現金及び現金同等物</span>
+          <span class="data-val">152.90<span class="data-sub">億円（期首 127.47／+25.42億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">減価償却費</span>
+          <span class="data-val">17.90<span class="data-sub">億円（前年同期 16.87億円）</span></span>
+        </div>
+      </div>
+    </div>
+    <div class="highlight">
+      <strong>重点5：自己資本比率71.1%（△1.2pt）。</strong>総資産が+46.60億円増加する一方で<strong>自己資本の増加は+21.60億円にとどまったため比率が低下</strong>したが、それでも71%台の高い健全性を維持。資産増の中身は現預金+25.42億円と商品及び製品（中古車在庫）+17.36億円で、資金調達は長期借入金+23.31億円が主。注目すべきは株式数の動きで、<strong>期末自己株式が12,770,077株→12,453,297株へ約32万株減少</strong>（資本剰余金が141.13→143.37億円へ+2.24億円増加していることから自己株式の処分によるもの）、さらに<strong>期中平均株式数は32,919,024株→31,426,909株へ約149万株（△4.5%）減少</strong>している（過年度の自己株式取得の影響）。この<strong>期中平均株式数の減少が、純利益の伸び（+1.0%）を大きく上回るEPS89.48円（+5.8%）を生んでいる</strong>——EPSの伸びの大半は株数減少によるものである点を押さえておきたい。
+    </div>
+    <div class="highlight neutral">
+      <strong>重点6：潜在株式調整後EPS 85.06円が基本EPS 89.48円を下回る（希薄化率約4.9%）。</strong>中間連結貸借対照表の純資産には<strong>新株予約権 6.82億円</strong>が計上されており（純資産720.62億円 − 自己資本713.80億円＝6.82億円、前期末から横ばい）、これが潜在株式の実体。短信本体には新株予約権の内容・行使条件等の詳細な記載はないが、<strong>将来の希薄化要因として存在すること自体は貸借対照表上で確認できる</strong>。前年同期も基本84.58円に対し調整後80.58円（希薄化率約4.7%）とほぼ同水準の希薄化率で、規模は安定している。
+    </div>
+  </section>
+
+  <!-- 04 配当 -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">04</span>
+      <span class="section-title">配当</span>
+    </div>
+    <div class="div-row">
+      <div class="div-cell">
+        <div class="div-cell-label">前期実績（2026/3期）</div>
+        <div class="div-cell-val">58.00<span style="font-size:14px;color:var(--mid);">円</span></div>
+        <div class="div-cell-sub">中間20.00 + 期末38.00</div>
+      </div>
+      <div class="div-cell" style="background:var(--accent-pale);">
+        <div class="div-cell-label">当期予想（2027/3期）</div>
+        <div class="div-cell-val" style="color:var(--accent);">58.00<span style="font-size:14px;color:var(--mid);">円</span></div>
+        <div class="div-cell-sub">中間20.00（実績）+ 期末38.00（予想）</div>
+      </div>
+      <div class="div-cell">
+        <div class="div-cell-label">前期比増減</div>
+        <div class="div-cell-val">0.00<span style="font-size:14px;color:var(--mid);">円</span></div>
+        <div class="div-cell-sub">維持（前期同額・修正無）</div>
+      </div>
+      <div class="div-cell">
+        <div class="div-cell-label">配当性向（通期予想EPSベース）</div>
+        <div class="div-cell-val" style="color:var(--green);">約32.5<span style="font-size:14px;color:var(--mid);">%</span></div>
+        <div class="div-cell-sub">EPS予想178.59円 ÷ 配当58円</div>
+      </div>
+    </div>
+    <div class="highlight">
+      <strong>重点7：配当は58円を維持（前期同額、配当予想の修正：無）。</strong>中間配当20.00円は実績として確定し、配当支払開始予定日は2026年12月7日。期末は38.00円予想で年間58.00円。通期予想EPS178.59円に対し配当58円＝<strong>配当性向約32.5%と余裕のある水準</strong>で、仮に通期が減益計画どおりに着地しても配当余力は十分。中間期の配当金支払額は11.93億円に対し中間純利益28.12億円、営業CF+24.89億円と原資も厚い。なお<strong>本短信には累進配当・ＤＯＥ・配当性向目標といった明示的な配当方針の記載は無く</strong>、読み取れるのは「年間58円を前期と同額で据え置き、中間時点で修正していない」という実績事実のみ。自己株式は処分により約32万株減少し、期中平均株式数は約149万株減少しており、株主還元は配当と自己株式政策の両面で動いている。
+    </div>
+  </section>
+
+  <!-- 05 主要リスク・トピックス -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">05</span>
+      <span class="section-title">主要リスク・トピックス</span>
+    </div>
+    <div class="risk-grid">
+      <div class="risk-item high">中古車市況・販売価格の変動<br><small>全国の中古車販売台数は3,143千台で前年同期比△0.5%と減少。中核の国産車販売事業は増収（+0.9%）ながら利益△10.4%の減益</small></div>
+      <div class="risk-item high">中間増益と通期減益計画の乖離<br><small>中間は営業+5.5%・経常+4.2%なのに通期は営業△3.3%・経常△4.7%。進捗51.9%で下期営業は約39.00億円（中間の約93%）という減速前提。修正は「無」</small></div>
+      <div class="risk-item mid-level">新車供給動向が中古車相場に与える影響<br><small>国産新車の総登録台数は2,285千台（+5.0%）と増加。新車供給の回復は中古車の相場・流通量の両面に波及</small></div>
+      <div class="risk-item mid-level">在庫評価リスク<br><small>商品及び製品は218.20→235.57億円へ+17.36億円増加。棚卸資産の増減額は営業CF上△35.70億円。相場下落時の評価損リスク</small></div>
+      <div class="risk-item mid-level">金利上昇とオートローン需要<br><small>支払利息は0.33→0.76億円へ倍増。有利子負債は131.81→148.27億円（長期借入+23.31億円）。短信も米国の金融政策・金利動向を懸念要因に挙げる</small></div>
+      <div class="risk-item">人件費・店舗運営費の上昇<br><small>販管費は92.83→100.95億円（+8.7%）と売上の伸び（+2.8%）を上回るペースで増加</small></div>
+      <div class="risk-item">潜在株式による希薄化<br><small>新株予約権6.82億円を純資産に計上。潜在株式調整後EPS85.06円は基本89.48円を下回り希薄化率約4.9%</small></div>
+      <div class="risk-item">天候・季節性<br><small>自動車販売は下期偏重・決算期需要等の季節性があり、中間進捗の単純年率換算は不適</small></div>
+      <div class="risk-item">財務の健全性（ポジティブ要素）<br><small>自己資本比率71.1%・現預金152.90億円・フリーCF+21.04億円（前年同期△28.95億円から大幅改善）。連結範囲・会計方針の変更はいずれも無</small></div>
+    </div>
+    <div style="margin-top:10px;font-size:11px;color:var(--mid);text-align:right;">
+      <span style="display:inline-block;width:10px;height:10px;background:var(--red);vertical-align:middle;margin-right:4px;"></span>高リスク
+      <span style="display:inline-block;width:10px;height:10px;background:#E67E22;vertical-align:middle;margin-left:12px;margin-right:4px;"></span>中リスク
+      <span style="display:inline-block;width:10px;height:10px;background:var(--accent);vertical-align:middle;margin-left:12px;margin-right:4px;"></span>その他
+    </div>
+  </section>
+
+  <!-- 06 総評 -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">06</span>
+      <span class="section-title">総評</span>
+    </div>
+    <div class="highlight">
+      当中間期は売上高842.29億円（+2.8%）・営業利益42.00億円（+5.5%）・経常利益42.81億円（+4.2%）・中間純利益28.12億円（+1.0%）と<strong>全段階で増益に復帰</strong>。前年同期が売上+3.7%の増収ながら営業△17.4%・経常△16.7%・純利益△16.3%の大幅減益だったことを踏まえると、<strong>減益局面からの明確な転換点</strong>と位置づけられる。売上総利益率も16.2%→17.0%へ改善。ただし<strong>利益段階を下るほど増益率は縮小（営業+5.5%→経常+4.2%→純利益+1.0%）</strong>し、純利益はほぼ横ばい。経常42.81億円が営業42.00億円を上回る営業外プラス構造は維持しているが、支払利息の倍増（0.33→0.76億円）、前年にあった負ののれん発生益0.20億円等の特別利益の消失、税負担率の上昇（32.5%→34.3%）が最終利益まで増益を通しきれなかった要因。セグメントでは<strong>売上の約69%を占める輸入車ディーラー事業（579.91億円・+3.7%／利益26.31億円・+10.5%）が増益を牽引した一方、中核の国産車販売事業（262.37億円・+0.9%／利益9.20億円・△10.4%）は増収減益</strong>と方向が逆で、全国の中古車販売台数が△0.5%と減少する環境下で収益性の低下が見える。中間包括利益29.77億円（+4.5%）は純利益を上回る改善（前年△12.4%）。<strong>最大の論点は通期計画との整合</strong>で、中間が全段階増益なのに通期は売上+0.5%・営業△3.3%・経常△4.7%・純利益△1.8%の減益計画が修正なく据え置かれ、進捗は営業51.9%・経常52.2%・純利益50.2%と半分超。通期前提では下期営業利益は約39.00億円（中間の約93%）と<strong>減速前提</strong>になり、保守的計画による上振れ余地と、下期の中古車市況悪化を織り込んでいる可能性の両面を見ておく必要がある。財務は自己資本比率71.1%（△1.2pt、総資産+46.60億円に対し自己資本+21.60億円）と高水準を維持し、営業CFは前年同期△3.99億円から+24.89億円へ、フリーCFも△28.95→+21.04億円へ大幅改善、現預金152.90億円。<strong>自己株式が約32万株減少（12,770,077→12,453,297株）し期中平均株式数が約149万株（△4.5%）減少したことで、EPSは89.48円（+5.8%）と純利益の伸び（+1.0%）を大きく上回って押し上げられている</strong>点は留意が必要。また新株予約権6.82億円が純資産に計上され、潜在株式調整後EPS85.06円は基本EPSを約4.9%下回る希薄化要因となっている。<strong>配当は年58円を維持（前期同額・修正無、中間20円実績＋期末38円予想、支払開始予定2026年12月7日）で、通期予想EPS178.59円に対し配当性向約32.5%と余裕のある水準。ただし本短信には累進配当・ＤＯＥ・配当性向目標といった明示的な配当方針の記載は無く</strong>、読み取れるのは据え置きの実績事実のみ。増益転換・高財務健全性・潤沢なキャッシュフローと余裕ある配当性向を備える一方、中古車市況の軟化と保守的な通期減益計画の行方が下期の焦点となる。
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  本資料は株式会社ケーユーホールディングス（9856）2027年3月期第2四半期（中間期）決算短信に基づく要約です。投資判断は自己責任にてお願いいたします。
+</footer>
+
+</body>
+</html>
