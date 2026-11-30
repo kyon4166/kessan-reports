@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>アジア航測株式会社 2026年9月期 通期 決算要約</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600;700&family=Noto+Sans+JP:wght@300;400;500&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary: #1E4A3E;
+    --primary-light: #2E6B58;
+    --primary-dark: #133229;
+    --accent: #3AA0C0;
+    --accent-light: #6BBDD5;
+    --accent-pale: #E2F2F7;
+    --dark: #1A1A1A;
+    --charcoal: #2D2D2D;
+    --mid: #5A5A5A;
+    --light: #F7F6F2;
+    --white: #FFFFFF;
+    --red: #C0392B;
+    --green: #1E7E4A;
+    --border: rgba(30,74,62,0.15);
+    --border-light: rgba(0,0,0,0.08);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Noto Sans JP', sans-serif; background: var(--light); color: var(--dark); line-height: 1.7; }
+
+  header { background: var(--primary-dark); padding: 56px 48px 40px; position: relative; overflow: hidden; }
+  header::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, var(--accent), var(--accent-light), var(--accent)); }
+  header::after { content: 'Survey'; position: absolute; right: -10px; top: 50%; transform: translateY(-50%); font-family: 'DM Serif Display', serif; font-size: 100px; font-weight: 700; color: rgba(255,255,255,0.05); pointer-events: none; white-space: nowrap; letter-spacing: -0.02em; }
+  .header-tag { display: inline-block; font-size: 11px; letter-spacing: 0.15em; color: var(--accent-light); border: 1px solid var(--accent); padding: 4px 12px; margin-bottom: 16px; }
+  header h1 { font-family: 'Noto Serif JP', serif; font-size: 26px; font-weight: 700; color: var(--white); margin-bottom: 8px; letter-spacing: 0.05em; }
+  header .subtitle { font-size: 13px; color: rgba(255,255,255,0.45); letter-spacing: 0.1em; }
+  .header-meta { margin-top: 24px; display: flex; gap: 24px; flex-wrap: wrap; }
+  .meta-item { font-size: 12px; color: rgba(255,255,255,0.4); }
+  .meta-item span { color: var(--accent-light); font-weight: 500; }
+
+  main { max-width: 900px; margin: 0 auto; padding: 48px 24px 80px; }
+
+  .kpi-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); margin-bottom: 48px; animation: fadeUp 0.6s ease both; }
+  .kpi-item { background: var(--white); padding: 24px 18px; text-align: center; transition: background 0.2s; }
+  .kpi-item:hover { background: var(--accent-pale); }
+  .kpi-label { font-size: 10px; letter-spacing: 0.12em; color: var(--mid); margin-bottom: 8px; }
+  .kpi-value { font-family: 'DM Serif Display', serif; font-size: 26px; color: var(--dark); line-height: 1.1; }
+  .kpi-unit { font-size: 11px; color: var(--mid); }
+  .kpi-change { font-size: 11px; margin-top: 6px; font-weight: 500; }
+  .up { color: var(--green); }
+  .down { color: var(--red); }
+
+  section { margin-bottom: 44px; animation: fadeUp 0.6s ease both; }
+  section:nth-child(2) { animation-delay: 0.1s; }
+  section:nth-child(3) { animation-delay: 0.15s; }
+  section:nth-child(4) { animation-delay: 0.2s; }
+  section:nth-child(5) { animation-delay: 0.25s; }
+  section:nth-child(6) { animation-delay: 0.3s; }
+  .section-header { display: flex; align-items: center; gap: 14px; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
+  .section-number { font-family: 'DM Serif Display', serif; font-size: 13px; color: var(--accent); letter-spacing: 0.05em; }
+  .section-title { font-family: 'Noto Serif JP', serif; font-size: 17px; font-weight: 600; color: var(--dark); letter-spacing: 0.05em; }
+
+  .card { background: var(--white); border: 1px solid var(--border-light); padding: 28px 32px; margin-bottom: 16px; }
+  .card-title { font-size: 12px; letter-spacing: 0.1em; color: var(--accent); margin-bottom: 14px; font-weight: 500; }
+  .data-row { display: flex; justify-content: space-between; align-items: baseline; padding: 10px 0; border-bottom: 1px solid rgba(0,0,0,0.06); font-size: 14px; }
+  .data-row:last-child { border-bottom: none; }
+  .data-key { color: var(--mid); }
+  .data-val { font-family: 'DM Serif Display', serif; font-size: 17px; color: var(--dark); }
+  .data-sub { font-size: 11px; color: var(--mid); margin-left: 6px; font-family: 'Noto Sans JP', sans-serif; }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+  .seg-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 4px; }
+  .seg-item { background: var(--white); border: 1px solid var(--border-light); border-top: 3px solid var(--primary); padding: 14px 16px; font-size: 13px; }
+  .seg-item.decline { border-top-color: var(--red); }
+  .seg-item.star { border-top-color: var(--accent); }
+  .seg-name { font-weight: 500; color: var(--primary); margin-bottom: 6px; font-size: 12px; }
+  .seg-row { display: flex; justify-content: space-between; font-size: 12px; color: var(--mid); padding: 2px 0; }
+  .seg-row span:last-child { font-family: 'DM Serif Display', serif; font-size: 13px; color: var(--dark); }
+
+  .risk-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .risk-item { background: var(--white); border: 1px solid var(--border-light); border-left: 3px solid var(--accent); padding: 14px 16px; font-size: 13px; color: var(--charcoal); line-height: 1.5; }
+  .risk-item.high { border-left-color: var(--red); }
+  .risk-item.mid-level { border-left-color: #E67E22; }
+  .risk-item small { color: var(--mid); font-size: 11px; }
+
+  .highlight { background: var(--accent-pale); border-left: 4px solid var(--accent); padding: 18px 24px; margin-top: 16px; font-size: 14px; color: var(--charcoal); line-height: 1.7; }
+  .highlight strong { color: var(--dark); }
+  .highlight.neutral { background: #f0f1f4; border-left-color: var(--primary); }
+
+  .div-row { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 1px; background: var(--border); border: 1px solid var(--border); }
+  .div-cell { background: var(--white); padding: 18px 16px; text-align: center; }
+  .div-cell-label { font-size: 11px; color: var(--mid); margin-bottom: 6px; letter-spacing: 0.05em; }
+  .div-cell-val { font-family: 'DM Serif Display', serif; font-size: 22px; color: var(--dark); }
+  .div-cell-sub { font-size: 11px; color: var(--mid); }
+
+  footer { background: var(--primary-dark); padding: 24px 48px; text-align: center; font-size: 11px; color: rgba(255,255,255,0.3); letter-spacing: 0.08em; border-top: 1px solid var(--accent); }
+
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+  @media (max-width: 640px) {
+    header { padding: 40px 24px 32px; }
+    .kpi-strip { grid-template-columns: repeat(2, 1fr); }
+    .two-col { grid-template-columns: 1fr; }
+    .risk-grid, .seg-grid { grid-template-columns: 1fr; }
+    .div-row { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-tag">Earnings Summary · J-GAAP · Consolidated · FY (Q4)</div>
+  <h1>アジア航測株式会社</h1>
+  <p class="subtitle">2026年9月期　通期決算短信（連結）要約　／　証券コード 9233</p>
+  <div class="header-meta">
+    <div class="meta-item">決算発表日 <span>2026年11月13日</span></div>
+    <div class="meta-item">対象期間 <span>2025年10月1日〜2026年9月30日</span></div>
+    <div class="meta-item">上場 <span>東証</span></div>
+    <div class="meta-item">代表者 <span>代表取締役社長 畠山 仁</span></div>
+  </div>
+</header>
+
+<main>
+
+  <div class="kpi-strip">
+    <div class="kpi-item">
+      <div class="kpi-label">売上高（通期）</div>
+      <div class="kpi-value">422.40<span class="kpi-unit">億円</span></div>
+      <div class="kpi-change up">▲ 1.6%</div>
+    </div>
+    <div class="kpi-item">
+      <div class="kpi-label">営業利益</div>
+      <div class="kpi-value">28.64<span class="kpi-unit">億円</span></div>
+      <div class="kpi-change up">▲ 0.3%</div>
+    </div>
+    <div class="kpi-item">
+      <div class="kpi-label">親会社株主帰属当期純利益</div>
+      <div class="kpi-value">16.90<span class="kpi-unit">億円</span></div>
+      <div class="kpi-change down">▼ 6.2%</div>
+    </div>
+    <div class="kpi-item">
+      <div class="kpi-label">ROE（自己資本当期純利益率）</div>
+      <div class="kpi-value">7.5<span class="kpi-unit">%</span></div>
+      <div class="kpi-change down">▼ 0.9pt（前期 8.4%）</div>
+    </div>
+  </div>
+
+  <!-- 01 事業概要 -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">01</span>
+      <span class="section-title">事業概要</span>
+    </div>
+    <div class="card">
+      <div class="card-title">事業構成</div>
+      <div class="data-row">
+        <span class="data-key">主要事業</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">航空測量・空間情報コンサルタント（航空写真測量、3次元レーザ計測、防災・インフラ維持管理コンサルティング）</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">報告セグメント</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">空間情報コンサルタント事業の単一セグメント（開示は事業区分別）</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">事業区分</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">社会インフラマネジメント／国土保全コンサルタント／その他</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">需要構造</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">国土強靭化・インフラ維持管理・安全保障・自治体デジタル化の需要が堅調（公共事業連動型）</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">経営計画</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">中期経営計画2026（当期が最終年度）→ 長期ビジョン2033 第2フェーズ「中期経営計画2029」を2026年9月策定</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">主要日程</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">定時株主総会 2026年12月16日／配当支払開始 2026年12月17日／有報提出 2026年12月14日</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">問合せ先</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">取締役経営戦略本部長 梅村 裕也（決算補足説明資料:有／決算説明会:有・アナリスト向け）</span>
+      </div>
+    </div>
+    <div class="highlight">航空測量と空間情報技術を核に、計測から課題解決までを一貫して提供する空間情報コンサルタント。自社航空機・3次元レーザ計測・生成AI等を活用し、国土強靭化、社会インフラ維持管理の高度化、安全保障（DS＝ディフェンス＆セキュリティ）、自治体DX、災害時の迅速な状況把握を支援する。<strong>公共事業予算・防災関連投資との連動性が高い事業構造</strong>。当期は中期経営計画2026の最終年度にあたるが、同計画の目標数値「連結売上高450億円以上」「連結営業利益30億円以上」「自己資本利益率9%以上」はいずれも<strong>達成に至らなかった</strong>（実績＝売上422.40億円・営業28.64億円・ROE7.5%）。受注高は436.62億円（+5.0%）、期末受注残高は274.66億円（前期末 260.37億円）と受注面は積み上がっている。</div>
+  </section>
+
+  <!-- 02 業績ハイライト -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">02</span>
+      <span class="section-title">業績ハイライトと事業区分別動向</span>
+    </div>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">通期 損益サマリー（連結）</div>
+        <div class="data-row">
+          <span class="data-key">受注高</span>
+          <span class="data-val">436.62<span class="data-sub">億円 +5.0%（前期 415.80億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">売上高</span>
+          <span class="data-val">422.40<span class="data-sub">億円 +1.6%（前期 415.91億円／+3.3%）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">営業利益</span>
+          <span class="data-val">28.64<span class="data-sub">億円 +0.3%（前期 28.56億円／+0.2%）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">経常利益</span>
+          <span class="data-val">30.56<span class="data-sub">億円 +1.1%（前期 30.23億円／△0.5%）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">親会社株主帰属当期純利益</span>
+          <span class="data-val" style="color:var(--red);">16.90<span class="data-sub">億円 △6.2%（前期 18.03億円／△5.2%）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">包括利益</span>
+          <span class="data-val" style="color:var(--green);">21.26<span class="data-sub">億円 +7.7%（前期 19.74億円／+11.4%）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">EPS</span>
+          <span class="data-val" style="color:var(--red);">92.92<span class="data-sub">円（前期 99.09円／潜在株式調整後は「－」）</span></span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title">収益性指標と最終減益の要因</div>
+        <div class="data-row">
+          <span class="data-key">ROE（自己資本当期純利益率）</span>
+          <span class="data-val" style="color:var(--red);">7.5<span class="data-sub">% （前期 8.4% / △0.9pt）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">総資産経常利益率</span>
+          <span class="data-val" style="color:var(--red);">7.5<span class="data-sub">% （前期 8.0% / △0.5pt）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">売上高営業利益率</span>
+          <span class="data-val" style="color:var(--red);">6.8<span class="data-sub">% （前期 6.9% / △0.1pt）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">特別利益</span>
+          <span class="data-val" style="color:var(--red);">0.00<span class="data-sub">億円（前期 0.68億円：固定資産売却益・投資有価証券売却益）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">特別損失</span>
+          <span class="data-val" style="color:var(--red);">2.17<span class="data-sub">億円（前期 1.81億円／投資有価証券評価損 2.10億円・前期1.37億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">税金等調整前当期純利益</span>
+          <span class="data-val" style="color:var(--red);">28.39<span class="data-sub">億円（前期 29.11億円／△2.5%）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">法人税等合計</span>
+          <span class="data-val">11.13<span class="data-sub">億円（前期 10.79億円／負担率 37.1%→39.2%）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">持分法投資損益</span>
+          <span class="data-val" style="color:var(--green);">1.59<span class="data-sub">億円（前期 0.97億円）</span></span>
+        </div>
+      </div>
+    </div>
+    <div class="highlight">
+      <strong>★横ばい圏の売上・営業利益と、2期連続の最終減益：</strong>売上高+1.6%・営業利益+0.3%・経常利益+1.1%とほぼ横ばいながら、<strong>親会社株主帰属当期純利益は△6.2%の減益</strong>で、前期（△5.2%）に続く<strong>2期連続の最終減益</strong>。EPSも99.09円→92.92円へ低下した。営業・経常がほぼ前期並みなのに最終利益だけが減った要因は、短信の連結損益計算書から<strong>営業・経常段階より下の3点</strong>に特定できる。(1)<strong>特別利益が前期0.68億円→当期ゼロ</strong>（前期は固定資産売却益0.03億円＋投資有価証券売却益0.66億円）、(2)<strong>特別損失が1.81億円→2.17億円へ拡大</strong>（うち投資有価証券評価損が1.37億円→<strong>2.10億円</strong>）、(3)<strong>税負担の上昇</strong>で法人税等合計10.79億円→11.13億円、税前利益に対する負担率は37.1%→<strong>39.2%</strong>へ切り上がった。この結果、税金等調整前当期純利益は29.11億円→28.39億円（△2.5%）、非支配株主帰属分も0.29億円→0.35億円へ増えて、最終利益は△6.2%の減益となった。<strong>本業の悪化ではなく、投資有価証券評価損と税負担・特別益の反動という損益計算書下部の要因が主因</strong>である点が重要。
+    </div>
+    <div class="highlight">
+      <strong>★収益性指標の悪化（資本の積み上がりに利益がついていかない）：</strong><strong>ROEは8.4%→7.5%（△0.9pt）</strong>、総資産経常利益率は8.0%→7.5%（△0.5pt）、売上高営業利益率は6.9%→6.8%（△0.1pt）といずれも低下。とくにROEは、<strong>自己資本が219.62億円→231.46億円へ+11.84億円積み上がる一方で純利益が18.03億円→16.90億円へ減った</strong>ため、分母の拡大と分子の縮小が同時に起きた構図である。利益を内部留保して自己資本は厚くなっているが、その資本を使って稼ぐ力が追いついていない＝<strong>資本効率の低下</strong>が数値に表れた。中期経営計画2026が掲げた「自己資本利益率9%以上」の目標に対しても7.5%で未達となった。
+    </div>
+    <div class="highlight neutral">
+      <strong>包括利益が純利益と逆方向に増加：</strong>包括利益は21.26億円（+7.7%）で、純利益△6.2%とは<strong>逆方向の増加</strong>。その他の包括利益が1.42億円→4.00億円へ拡大したことによるもので、内訳は退職給付に係る調整額△0.63億円→<strong>+3.20億円</strong>、その他有価証券評価差額金+0.36億円、為替換算調整勘定+0.09億円、持分法適用会社に対する持分相当額△0.38億円→+0.34億円。損益の減益にもかかわらず包括利益が増えたことは、純資産が+12.35億円増加した事実と整合する（その他の包括利益累計額は21.15億円→24.96億円）。
+    </div>
+    <div class="seg-grid">
+      <div class="seg-item star">
+        <div class="seg-name">社会インフラマネジメント</div>
+        <div class="seg-row"><span>売上高</span><span>260.31億円</span></div>
+        <div class="seg-row"><span>前期比</span><span class="up">+3.2%</span></div>
+        <div class="seg-row"><span>構成比</span><span>61.6%</span></div>
+        <div class="seg-row"><span>受注高</span><span>280.54億円</span></div>
+        <div class="seg-row"><span>受注残高</span><span>200.45億円</span></div>
+      </div>
+      <div class="seg-item">
+        <div class="seg-name">国土保全コンサルタント</div>
+        <div class="seg-row"><span>売上高</span><span>135.34億円</span></div>
+        <div class="seg-row"><span>前期比</span><span class="up">+5.0%</span></div>
+        <div class="seg-row"><span>構成比</span><span>32.0%</span></div>
+        <div class="seg-row"><span>受注高</span><span>132.79億円</span></div>
+        <div class="seg-row"><span>受注残高</span><span>63.03億円</span></div>
+      </div>
+      <div class="seg-item decline">
+        <div class="seg-name">その他</div>
+        <div class="seg-row"><span>売上高</span><span>26.75億円</span></div>
+        <div class="seg-row"><span>前期比</span><span class="down">▼ 23.0%</span></div>
+        <div class="seg-row"><span>構成比</span><span>6.4%</span></div>
+        <div class="seg-row"><span>受注高</span><span>23.28億円</span></div>
+        <div class="seg-row"><span>受注残高</span><span>11.18億円</span></div>
+      </div>
+    </div>
+    <div class="highlight neutral">
+      <strong>事業区分別の実数（短信記載・単一セグメントのため事業区分別開示）：</strong>社会インフラマネジメント事業は売上260.31億円（+3.2%・構成比61.6%）で<strong>収益の6割超を占める中核</strong>。DS（ディフェンス＆セキュリティ）分野でインフラ強靭化に向けた測量から設計・施工管理へ領域を拡大、行政支援分野では「Project PLATEAU」対応・統合型／公開型GIS導入・ウォーターPPP、道路分野ではBIM/CIMと舗装損傷推定技術の特許取得、鉄道分野では鉄道ICTソリューション「RaiLis」、復興分野では福島県下の放射線モニタリング、エネルギー分野では群馬県前橋市で公共用地を活用した太陽光発電所を設置し公共施設への地産地消型電力供給を開始（受託型に加え<strong>事業型モデル</strong>へ展開）。国土保全コンサルタント事業は売上135.34億円（+5.0%・構成比32.0%）で、流域治水・森林環境・防災減災の各分野に3次元計測・衛星データ・AI解析を組み合わせ、令和8年熊本地震、林野火災、台風25号豪雨災害等で航空機撮影・レーザ計測による迅速な状況把握を実施。ただし<strong>受注高は132.79億円（△0.2億円）・受注残高は63.03億円（△2.48億円）と前期から小幅減少</strong>。その他は売上26.75億円（<strong>△23.0%</strong>）・受注高23.28億円（△2.61億円）と大きく縮小し、全社の増収率を押し下げた。なお、再生可能エネルギー関連投資の停滞や協力企業への発注単価の上昇により<strong>一部分野で収益性に影響が生じた</strong>と短信は記載している。
+    </div>
+    <div class="card" style="margin-top:0;">
+      <div class="card-title">来期業績予想（2027年9月期・2026年10月1日〜2027年9月30日）</div>
+      <div class="two-col">
+        <div>
+          <div class="data-row">
+            <span class="data-key">売上高</span>
+            <span class="data-val">435.00<span class="data-sub">億円 +3.0%</span></span>
+          </div>
+          <div class="data-row">
+            <span class="data-key">営業利益</span>
+            <span class="data-val">30.00<span class="data-sub">億円 +4.7%</span></span>
+          </div>
+        </div>
+        <div>
+          <div class="data-row">
+            <span class="data-key">経常利益</span>
+            <span class="data-val" style="color:var(--red);">28.40<span class="data-sub">億円 △7.1%</span></span>
+          </div>
+          <div class="data-row">
+            <span class="data-key">当期純利益</span>
+            <span class="data-val">17.60<span class="data-sub">億円 +4.1%（EPS 96.71円）</span></span>
+          </div>
+        </div>
+      </div>
+      <div class="highlight" style="margin-top:12px;">
+        <strong>★来期予想の歪み（営業増益なのに経常だけ減益）：</strong>来期は売上高+3.0%・営業利益+4.7%・当期純利益+4.1%の増収増益計画でありながら、<strong>経常利益だけが28.40億円で△7.1%の減益</strong>という明確な歪みがある。当期の営業外収益4.34億円（前期3.34億円）には<strong>持分法による投資利益1.59億円</strong>（前期0.97億円）・受取配当金1.35億円・保険配当金0.50億円が含まれており、来期計画はこの<strong>営業外収益の反動</strong>を見込んでいる可能性が高い。加えて当期の営業外費用は2.42億円（前期1.67億円）で、うち<strong>支払利息が0.92億円→1.73億円へほぼ倍増</strong>している（短期借入金が+16.20億円増加）。借入増と金利上昇が続けば<strong>金融費用のさらなる増加</strong>が経常段階を圧迫する構図であり、営業利益30億円を達成しても経常は前期を下回る計画になっている。この<strong>営業と経常の逆行は来期の最大の注目点</strong>。なお来期純利益が+4.1%増となるのは、当期に計上した投資有価証券評価損2.10億円等の特別損失の反動を織り込んでいるものと読める。
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 財政状態 -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">03</span>
+      <span class="section-title">財政状態・キャッシュフロー</span>
+    </div>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">バランスシート（2026年9月30日・連結）</div>
+        <div class="data-row">
+          <span class="data-key">総資産</span>
+          <span class="data-val">415.53<span class="data-sub">億円（前期 395.98億円 / +19.55億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">負債合計</span>
+          <span class="data-val">180.69<span class="data-sub">億円（+7.19億円／短期借入金+16.20億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">純資産</span>
+          <span class="data-val">234.83<span class="data-sub">億円（前期 222.48億円 / +12.35億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">自己資本</span>
+          <span class="data-val">231.46<span class="data-sub">億円（前期 219.62億円 / +11.84億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">自己資本比率</span>
+          <span class="data-val">55.7<span class="data-sub">% （前期 55.5% / +0.2pt）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">1株当たり純資産</span>
+          <span class="data-val">1,271.86<span class="data-sub">円（前期 1,206.81円）</span></span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title">キャッシュフロー</div>
+        <div class="data-row">
+          <span class="data-key">営業CF</span>
+          <span class="data-val" style="color:var(--green);">+13.92<span class="data-sub">億円（前期 +7.05億円／約2.0倍）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">投資CF</span>
+          <span class="data-val" style="color:var(--red);">△20.97<span class="data-sub">億円（前期 △32.17億円／支出縮小）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">財務CF</span>
+          <span class="data-val" style="color:var(--green);">+6.00<span class="data-sub">億円（前期 +4.57億円／短期借入純増+16.20億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">フリーCF（営業＋投資）</span>
+          <span class="data-val" style="color:var(--red);">△7.05<span class="data-sub">億円（投資先行でマイナス）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">現金及び現金同等物期末残高</span>
+          <span class="data-val" style="color:var(--red);">45.46<span class="data-sub">億円（前期 46.46億円 / △1.00億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">株式数</span>
+          <span class="data-val" style="font-family:'Noto Sans JP';font-size:12px;">発行済 18,614,000株（前期同数）／自己株式 415,474株（前期 414,901株）／期中平均 18,197,959株</span>
+        </div>
+      </div>
+    </div>
+    <div class="highlight">
+      <strong>★投資が営業CFを上回る投資先行の局面：</strong>営業CFは+7.05億円→<strong>+13.92億円へ約2.0倍に改善</strong>（税金等調整前当期純利益28.39億円等）、投資CFも△32.17億円→<strong>△20.97億円へ支出が縮小</strong>（有形固定資産の取得13.06億円等）した。それでも<strong>営業CF＋投資CFのフリーCFは△7.05億円のマイナス</strong>で、財務CF+6.00億円（短期借入金の純増減額+16.20億円等による調達）で補ったものの、現金及び現金同等物は46.46億円→<strong>45.46億円へ1.00億円減少</strong>した。<strong>投資が営業CFを上回る投資先行の局面であり、手元資金が目減りしている</strong>点は留意が必要。新たな航空センサの導入による計測体制強化や発電・蓄電事業など、成長投資が先行していることの裏返しでもある。
+    </div>
+    <div class="highlight neutral">
+      <strong>財政状態の内訳：</strong>総資産は+19.55億円増の415.53億円で、主因は<strong>受取手形・売掛金及び契約資産が+25.56億円増加</strong>（168.19億円→193.75億円）したこと。負債は短期借入金+16.20億円を主因に+7.19億円増。純資産は当期純利益16.90億円の計上で増加し配当金8.94億円の支払で減少、差引+12.35億円増の234.83億円。<strong>自己資本比率は55.5%→55.7%（+0.2pt）でほぼ横ばい</strong>にとどまり、総資産の増加に自己資本の増加がほぼ見合う形。リース資産（純額）は21.33億円→25.86億円、土地は7.06億円→9.45億円、航空機（純額）は2.49億円→2.42億円。
+    </div>
+    <div class="highlight neutral">
+      <strong>★期中における連結範囲の重要な変更：有：</strong>短信注記のとおり、<strong>2025年10月21日付で株式会社エアフォートサービスの全株式を取得し、第1四半期連結会計期間より連結の範囲に含めている</strong>（新規1社）。同社が当連結会計年度の期首時点で有していた受注残高は当期期首の受注残高として集計されており、受注残高が260.37億円→274.66億円へ増加した背景の一部をなす。総資産の+19.55億円増加や、有形固定資産の取得13.06億円を含む投資CF△20.97億円とも関係する。なお会計方針の変更・会計上の見積りの変更・修正再表示はいずれも「無」。別途、前期（2025年7月17日）の株式会社エフウォーターマネジメントとの企業結合については<strong>暫定的な会計処理が当期に確定</strong>し、暫定計上のれん9.99億円が0.19億円減少して<strong>9.80億円</strong>に確定した（のれん償却期間10年、前期損益への影響なし）。
+    </div>
+    <div class="highlight neutral">
+      <strong>※ 参考：個別（単体）業績との差：</strong>個別は売上高365.34億円（<strong>△0.2%</strong>）・営業利益24.87億円（+2.6%）・経常利益25.17億円（+0.2%）・当期純利益14.28億円（<strong>△5.7%</strong>）。連結売上422.40億円に対し個別が<strong>約86.5%を占め、本体事業が収益の中核</strong>であることを示す。一方で<strong>個別は売上がわずかに減少しており、連結の増収（+1.6%）は子会社側が牽引した構図</strong>（当期からエアフォートサービスが連結入り）。個別の総資産は373.65億円（前期 355.50億円）、自己資本比率は52.3%→<strong>51.1%へ低下</strong>、1株当たり純資産は1,045.29円（前期 1,019.19円）、個別EPSは78.26円（前期 82.96円）。個別の特別損失には投資有価証券評価損2.10億円と子会社株式評価損0.09億円が含まれる。連結と個別は性質が異なるため<strong>区別して評価</strong>する必要がある。
+    </div>
+  </section>
+
+  <!-- 04 配当 -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">04</span>
+      <span class="section-title">配当</span>
+    </div>
+    <div class="div-row">
+      <div class="div-cell">
+        <div class="div-cell-label">前期実績（2025/9期）</div>
+        <div class="div-cell-val">44.00<span style="font-size:14px;color:var(--mid);">円</span></div>
+        <div class="div-cell-sub">中間15.00 + 期末29.00／総額803百万円<br>配当性向44.4% / DOE 3.7%</div>
+      </div>
+      <div class="div-cell" style="background:var(--accent-pale);">
+        <div class="div-cell-label">当期実績（2026/9期）</div>
+        <div class="div-cell-val" style="color:var(--accent);">44.00<span style="font-size:14px;color:var(--mid);">円</span></div>
+        <div class="div-cell-sub">中間20.00 + 期末24.00／総額802百万円<br>配当性向47.4% / DOE 3.6%</div>
+      </div>
+      <div class="div-cell">
+        <div class="div-cell-label">前期比増減</div>
+        <div class="div-cell-val">0.00<span style="font-size:14px;color:var(--mid);">円</span></div>
+        <div class="div-cell-sub">維持（3期連続44円）</div>
+      </div>
+      <div class="div-cell">
+        <div class="div-cell-label">来期予想（2027/9期）</div>
+        <div class="div-cell-val" style="color:var(--accent);">44.00<span style="font-size:14px;color:var(--mid);">円</span></div>
+        <div class="div-cell-sub">中間22.00 + 期末22.00<br>配当性向45.5%（維持）</div>
+      </div>
+    </div>
+    <div class="highlight">
+      <strong>★★配当方針が明確に開示：</strong>短信「今後の見通し」において、同社は<strong>「株主への利益還元を重要な経営課題の一つと認識し、継続的かつ安定的な株主還元を基本方針とし、『配当性向35％以上』を目標としております」</strong>と明記している。さらに<strong>純資産配当率（DOE）</strong>も開示され、2025年9月期3.7%・2026年9月期3.6%、配当性向は44.4%→47.4%→（来期予想）45.5%と、<strong>配当性向45%前後・DOE3.6%前後の水準で年間44円を3期連続で維持</strong>している。期末配当24円は本年12月開催予定の定時株主総会に諮られる。<strong>減益局面でも44円を据え置く安定配当方針</strong>が読み取れ、目標の「配当性向35%以上」に対しても十分な余裕をもった実績水準にある。ただし<strong>配当性向は44.4%→47.4%へ上昇</strong>しており、<strong>減益が続けば性向がさらに切り上がる</strong>点には留意が必要。配当金総額は803百万円→802百万円でほぼ一定であり、株主還元額そのものは横ばいに保たれている。<br><br>
+      <strong>配分の均等化：</strong>中間・期末の配分は<strong>15.00/29.00 → 20.00/24.00 → 22.00/22.00</strong>と年を追って<strong>均等化</strong>しており、中間配当のウェイトを引き上げて期中の還元を平準化する姿勢がうかがえる。来期予想では中間22円・期末22円の完全な均等配分となる。
+    </div>
+  </section>
+
+  <!-- 05 リスク・トピックス -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">05</span>
+      <span class="section-title">主要リスク・トピックス</span>
+    </div>
+    <div class="risk-grid">
+      <div class="risk-item high">2期連続の最終減益とROEの低下<br><small>純利益△5.2%→△6.2%と2期連続減益、EPS 99.09円→92.92円。ROEは8.4%→7.5%（△0.9pt）で中期計画目標「9%以上」も未達。自己資本の積み上がりに利益がついていかない資本効率の低下</small></div>
+      <div class="risk-item high">来期の経常減益計画<br><small>2027年9月期は売上+3.0%・営業+4.7%・純利益+4.1%の増収増益計画なのに経常利益のみ28.40億円で△7.1%。持分法投資利益1.59億円の反動と支払利息0.92→1.73億円の増加が背景</small></div>
+      <div class="risk-item mid-level">公共事業予算・防災関連投資の動向<br><small>売上の大半が公共事業連動。予算成立の遅れに伴う発注時期の遅れが発生。再生可能エネルギー関連投資の停滞が一部分野の収益性に影響</small></div>
+      <div class="risk-item mid-level">投資先行とフリーCFのマイナス<br><small>営業CF+13.92億円に対し投資CF△20.97億円でフリーCF△7.05億円。財務CF+6.00億円（短期借入+16.20億円）で補い、現金同等物は46.46→45.46億円へ減少</small></div>
+      <div class="risk-item mid-level">受注の季節性と技術者の確保<br><small>官公庁需要の年度末偏重による期中の業績偏り。協力企業への発注単価上昇が収益性を圧迫し、技術者の確保と人件費上昇も継続課題</small></div>
+      <div class="risk-item">連結範囲の変更（有）と統合コスト<br><small>2025年10月21日付で株式会社エアフォートサービスの全株式を取得し第1四半期より連結。前期のエフウォーターマネジメントのれんは9.80億円に確定（償却10年）。統合コストと投資回収が焦点</small></div>
+      <div class="risk-item">競合入札と価格競争<br><small>公共入札中心の受注構造のため、落札率・単価の変動が採算に直結。受注高436.62億円（+5.0%）・受注残高274.66億円は積み上がり傾向</small></div>
+      <div class="risk-item">天候・災害による作業遅延<br><small>航空機・UAVによる撮影やレーザ計測は天候に左右され、工期遅延リスクを内包。一方で地震・林野火災・豪雨災害時の緊急対応は受注機会にもなる両面性</small></div>
+      <div class="risk-item">成長戦略と投資有価証券の評価<br><small>中期経営計画2029（長期ビジョン2033 第2フェーズ）でAI-READY戦略・DS事業・エネルギー事業への集中投資とCVC投資を推進。当期は投資有価証券評価損2.10億円を計上しており保有有価証券の評価変動に留意</small></div>
+    </div>
+    <div style="margin-top:10px;font-size:11px;color:var(--mid);text-align:right;">
+      <span style="display:inline-block;width:10px;height:10px;background:var(--red);vertical-align:middle;margin-right:4px;"></span>高リスク
+      <span style="display:inline-block;width:10px;height:10px;background:#E67E22;vertical-align:middle;margin-left:12px;margin-right:4px;"></span>中リスク
+      <span style="display:inline-block;width:10px;height:10px;background:var(--accent);vertical-align:middle;margin-left:12px;margin-right:4px;"></span>その他
+    </div>
+  </section>
+
+  <!-- 06 総評 -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">06</span>
+      <span class="section-title">総評</span>
+    </div>
+    <div class="highlight">
+      2026年9月期は売上高422.40億円（+1.6%）・営業利益28.64億円（+0.3%）・経常利益30.56億円（+1.1%）とほぼ横ばいの一方、<strong>親会社株主帰属当期純利益は16.90億円（△6.2%）と前期（△5.2%）に続く2期連続の最終減益</strong>となった。営業・経常段階が前期並みであるのに最終利益だけ減った要因は損益計算書下部にあり、<strong>特別利益が前期0.68億円→ゼロ、特別損失が1.81億円→2.17億円（投資有価証券評価損1.37→2.10億円）、税負担率が37.1%→39.2%へ上昇</strong>という3点に特定できる。本業の崩れではないが、<strong>ROEは8.4%→7.5%（△0.9pt）</strong>、総資産経常利益率8.0%→7.5%、売上高営業利益率6.9%→6.8%と収益性指標はそろって悪化。自己資本が219.62→231.46億円へ積み上がるなかで利益が減ったため<strong>資本効率が低下</strong>し、中期経営計画2026の目標（売上450億円以上・営業利益30億円以上・ROE9%以上）はいずれも未達に終わった。包括利益21.26億円（+7.7%）は退職給付に係る調整額+3.20億円等により<strong>純利益と逆方向に増加</strong>し、純資産+12.35億円増と整合する。事業区分別では社会インフラマネジメントが売上260.31億円（+3.2%・構成比61.6%）とDS・自治体DX・インフラ維持管理・エネルギーで着実に拡大、国土保全コンサルタントも135.34億円（+5.0%）と伸びた一方、その他が26.75億円（<strong>△23.0%</strong>）と大きく縮小し増収率を抑えた。キャッシュフローは営業CFが+7.05→<strong>+13.92億円へ約2.0倍</strong>に改善し投資CFも△32.17→△20.97億円へ縮小したが、<strong>フリーCFは△7.05億円のマイナス</strong>で財務CF+6.00億円（短期借入+16.20億円）で補い、現金同等物は46.46→45.46億円へ減少。<strong>投資先行で手元資金が目減りする局面</strong>にある。<strong>配当方針は明確で、短信に「継続的かつ安定的な株主還元を基本方針とし、配当性向35％以上を目標」と明記され、純資産配当率（DOE）も3.7%→3.6%と開示</strong>。配当性向44.4%→47.4%→（来期）45.5%の水準で<strong>年間44円を3期連続維持</strong>し、中間・期末の配分も15/29→20/24→22/22と均等化が進む。減益下でも据え置く安定配当は評価できるが、<strong>減益が続けば配当性向がさらに切り上がる</strong>点は留意点。来期（2027年9月期）は売上435.00億円（+3.0%）・営業30.00億円（+4.7%）・純利益17.60億円（+4.1%）の増収増益計画ながら<strong>経常利益のみ28.40億円で△7.1%という歪み</strong>を抱え、持分法投資利益1.59億円の反動と支払利息の倍増（0.92→1.73億円）が背景と読める。<strong>期中の連結範囲の重要な変更は「有」で、2025年10月21日付の株式会社エアフォートサービス全株式取得（新規1社）</strong>が総資産+19.55億円・受注残高274.66億円の増加に寄与。個別（単体）は売上365.34億円（△0.2%）・純利益14.28億円（△5.7%）で連結売上の約86.5%を占め本体が中核だが個別は減収であり、<strong>連結の増収は子会社側が牽引した構図</strong>。国土強靭化・インフラ維持管理・安全保障・自治体DXという需要基盤は堅調で、長期ビジョン2033 第2フェーズ「中期経営計画2029」のAI-READY戦略とDS・エネルギー事業への集中投資が、低下した資本効率を回復させられるかが次の焦点となる。
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  本資料はアジア航測株式会社（9233）2026年9月期決算短信に基づく要約です。投資判断は自己責任にてお願いいたします。
+</footer>
+
+</body>
+</html>
