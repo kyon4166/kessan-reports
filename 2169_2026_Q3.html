@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ＣＤＳ株式会社 2026年12月期 第3四半期 決算要約</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600;700&family=Noto+Sans+JP:wght@300;400;500&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary: #243A5E;
+    --primary-light: #36557F;
+    --primary-dark: #17263E;
+    --accent: #C08A3C;
+    --accent-light: #D4A463;
+    --accent-pale: #F5EBD8;
+    --dark: #1A1A1A;
+    --charcoal: #2D2D2D;
+    --mid: #5A5A5A;
+    --light: #F7F6F2;
+    --white: #FFFFFF;
+    --red: #C0392B;
+    --green: #1E7E4A;
+    --border: rgba(36,58,94,0.15);
+    --border-light: rgba(0,0,0,0.08);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Noto Sans JP', sans-serif; background: var(--light); color: var(--dark); line-height: 1.7; }
+
+  header { background: var(--primary-dark); padding: 56px 48px 40px; position: relative; overflow: hidden; }
+  header::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, var(--accent), var(--accent-light), var(--accent)); }
+  header::after { content: 'Document'; position: absolute; right: -10px; top: 50%; transform: translateY(-50%); font-family: 'DM Serif Display', serif; font-size: 100px; font-weight: 700; color: rgba(255,255,255,0.05); pointer-events: none; white-space: nowrap; letter-spacing: -0.02em; }
+  .header-tag { display: inline-block; font-size: 11px; letter-spacing: 0.15em; color: var(--accent-light); border: 1px solid var(--accent); padding: 4px 12px; margin-bottom: 16px; }
+  header h1 { font-family: 'Noto Serif JP', serif; font-size: 26px; font-weight: 700; color: var(--white); margin-bottom: 8px; letter-spacing: 0.05em; }
+  header .subtitle { font-size: 13px; color: rgba(255,255,255,0.45); letter-spacing: 0.1em; }
+  .header-meta { margin-top: 24px; display: flex; gap: 24px; flex-wrap: wrap; }
+  .meta-item { font-size: 12px; color: rgba(255,255,255,0.4); }
+  .meta-item span { color: var(--accent-light); font-weight: 500; }
+
+  main { max-width: 900px; margin: 0 auto; padding: 48px 24px 80px; }
+
+  .kpi-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); margin-bottom: 48px; animation: fadeUp 0.6s ease both; }
+  .kpi-item { background: var(--white); padding: 24px 18px; text-align: center; transition: background 0.2s; }
+  .kpi-item:hover { background: var(--accent-pale); }
+  .kpi-label { font-size: 10px; letter-spacing: 0.12em; color: var(--mid); margin-bottom: 8px; }
+  .kpi-value { font-family: 'DM Serif Display', serif; font-size: 26px; color: var(--dark); line-height: 1.1; }
+  .kpi-unit { font-size: 11px; color: var(--mid); }
+  .kpi-change { font-size: 11px; margin-top: 6px; font-weight: 500; }
+  .up { color: var(--green); }
+  .down { color: var(--red); }
+
+  section { margin-bottom: 44px; animation: fadeUp 0.6s ease both; }
+  section:nth-child(2) { animation-delay: 0.1s; }
+  section:nth-child(3) { animation-delay: 0.15s; }
+  section:nth-child(4) { animation-delay: 0.2s; }
+  section:nth-child(5) { animation-delay: 0.25s; }
+  section:nth-child(6) { animation-delay: 0.3s; }
+  .section-header { display: flex; align-items: center; gap: 14px; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
+  .section-number { font-family: 'DM Serif Display', serif; font-size: 13px; color: var(--accent); letter-spacing: 0.05em; }
+  .section-title { font-family: 'Noto Serif JP', serif; font-size: 17px; font-weight: 600; color: var(--dark); letter-spacing: 0.05em; }
+
+  .card { background: var(--white); border: 1px solid var(--border-light); padding: 28px 32px; margin-bottom: 16px; }
+  .card-title { font-size: 12px; letter-spacing: 0.1em; color: var(--accent); margin-bottom: 14px; font-weight: 500; }
+  .data-row { display: flex; justify-content: space-between; align-items: baseline; padding: 10px 0; border-bottom: 1px solid rgba(0,0,0,0.06); font-size: 14px; }
+  .data-row:last-child { border-bottom: none; }
+  .data-key { color: var(--mid); }
+  .data-val { font-family: 'DM Serif Display', serif; font-size: 17px; color: var(--dark); }
+  .data-sub { font-size: 11px; color: var(--mid); margin-left: 6px; font-family: 'Noto Sans JP', sans-serif; }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+  .seg-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 4px; }
+  .seg-item { background: var(--white); border: 1px solid var(--border-light); border-top: 3px solid var(--primary); padding: 14px 16px; font-size: 13px; }
+  .seg-item.decline { border-top-color: var(--red); }
+  .seg-item.star { border-top-color: var(--accent); }
+  .seg-name { font-weight: 500; color: var(--primary); margin-bottom: 6px; font-size: 12px; }
+  .seg-row { display: flex; justify-content: space-between; font-size: 12px; color: var(--mid); padding: 2px 0; }
+  .seg-row span:last-child { font-family: 'DM Serif Display', serif; font-size: 13px; color: var(--dark); }
+
+  .risk-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .risk-item { background: var(--white); border: 1px solid var(--border-light); border-left: 3px solid var(--accent); padding: 14px 16px; font-size: 13px; color: var(--charcoal); line-height: 1.5; }
+  .risk-item.high { border-left-color: var(--red); }
+  .risk-item.mid-level { border-left-color: #E67E22; }
+  .risk-item small { color: var(--mid); font-size: 11px; }
+
+  .highlight { background: var(--accent-pale); border-left: 4px solid var(--accent); padding: 18px 24px; margin-top: 16px; font-size: 14px; color: var(--charcoal); line-height: 1.7; }
+  .highlight strong { color: var(--dark); }
+  .highlight.neutral { background: #f0f1f4; border-left-color: var(--primary); }
+
+  .div-row { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 1px; background: var(--border); border: 1px solid var(--border); }
+  .div-cell { background: var(--white); padding: 18px 16px; text-align: center; }
+  .div-cell-label { font-size: 11px; color: var(--mid); margin-bottom: 6px; letter-spacing: 0.05em; }
+  .div-cell-val { font-family: 'DM Serif Display', serif; font-size: 22px; color: var(--dark); }
+  .div-cell-sub { font-size: 11px; color: var(--mid); }
+
+  footer { background: var(--primary-dark); padding: 24px 48px; text-align: center; font-size: 11px; color: rgba(255,255,255,0.3); letter-spacing: 0.08em; border-top: 1px solid var(--accent); }
+
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+  @media (max-width: 640px) {
+    header { padding: 40px 24px 32px; }
+    .kpi-strip { grid-template-columns: repeat(2, 1fr); }
+    .two-col { grid-template-columns: 1fr; }
+    .risk-grid, .seg-grid { grid-template-columns: 1fr; }
+    .div-row { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-tag">Earnings Summary · J-GAAP · Consolidated · Q3</div>
+  <h1>ＣＤＳ株式会社</h1>
+  <p class="subtitle">2026年12月期　第3四半期決算短信（連結）要約　／　証券コード 2169</p>
+  <div class="header-meta">
+    <div class="meta-item">決算発表日 <span>2026年11月13日</span></div>
+    <div class="meta-item">対象期間 <span>2026年1月1日〜2026年9月30日</span></div>
+    <div class="meta-item">上場 <span>東証・名証</span></div>
+  </div>
+</header>
+
+<main>
+
+  <div class="kpi-strip">
+    <div class="kpi-item">
+      <div class="kpi-label">売上高（Q3累計）</div>
+      <div class="kpi-value">62.59<span class="kpi-unit">億円</span></div>
+      <div class="kpi-change down">▼ 5.5%</div>
+    </div>
+    <div class="kpi-item">
+      <div class="kpi-label">営業利益</div>
+      <div class="kpi-value">4.52<span class="kpi-unit">億円</span></div>
+      <div class="kpi-change down">▼ 21.0%</div>
+    </div>
+    <div class="kpi-item">
+      <div class="kpi-label">親会社株主帰属四半期純利益</div>
+      <div class="kpi-value">2.97<span class="kpi-unit">億円</span></div>
+      <div class="kpi-change down">▼ 22.8%</div>
+    </div>
+    <div class="kpi-item">
+      <div class="kpi-label">四半期包括利益</div>
+      <div class="kpi-value">4.48<span class="kpi-unit">億円</span></div>
+      <div class="kpi-change up">▲ 3.0%</div>
+    </div>
+  </div>
+
+  <!-- 01 事業概要 -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">01</span>
+      <span class="section-title">事業概要</span>
+    </div>
+    <div class="card">
+      <div class="card-title">事業構成</div>
+      <div class="data-row">
+        <span class="data-key">代表者</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">代表取締役社長 芝崎 雄太（TEL: 052-587-5437）</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">問合せ先</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">常務取締役管理部門統括 中嶋 國雄</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">報告セグメント</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">技術情報ソリューション／ＦＡロボットソリューション／デジタルソリューション の3事業</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">主要取引業界</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">自動車・産業機器・医療機器・情報機器・教育関連等</span>
+      </div>
+      <div class="data-row">
+        <span class="data-key">開示体制</span>
+        <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">決算補足説明資料：無／決算説明会：無／配当支払開始予定日：－</span>
+      </div>
+    </div>
+    <div class="highlight">自動車業界をはじめ産業機器・医療機器・情報機器・教育関連など幅広い業界に技術サービスを提供する技術系ソリューション企業。技術情報ソリューション（技術ドキュメント・マニュアル制作等）、ＦＡロボットソリューション（自動化・ＡＭＲシステム等）、デジタルソリューション（設計・開発受託等）の3事業を展開し、各事業の連携と相互補完による企業構造の形成に取り組む。短信では、自動車市場が関税政策・地政学リスクの高まりで引き続き注視を要する一方、産業機器市場は自動化・省力化投資の増加により持ち直しの動きがみられると説明している。</div>
+  </section>
+
+  <!-- 02 業績ハイライト -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">02</span>
+      <span class="section-title">業績ハイライト（Q3累計）とセグメント</span>
+    </div>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">損益サマリー（当Q3累計）</div>
+        <div class="data-row">
+          <span class="data-key">売上高</span>
+          <span class="data-val">62.59<span class="data-sub">億円 △5.5%</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">営業利益</span>
+          <span class="data-val">4.52<span class="data-sub">億円 △21.0%</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">経常利益</span>
+          <span class="data-val">4.73<span class="data-sub">億円 △18.8%（営業利益超）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">親会社株主帰属四半期純利益</span>
+          <span class="data-val">2.97<span class="data-sub">億円 △22.8%</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">四半期包括利益</span>
+          <span class="data-val" style="color:var(--green);">4.48<span class="data-sub">億円 +3.0%</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">EPS（基本的）</span>
+          <span class="data-val">43.60<span class="data-sub">円（前年同期 56.48円）／潜在株式調整後 －</span></span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title">前年同期との減少率比較</div>
+        <div class="data-row">
+          <span class="data-key">売上高</span>
+          <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">前年 △15.1% → 当期 <strong>△5.5%</strong></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">営業利益</span>
+          <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">前年 △46.6% → 当期 <strong>△21.0%</strong></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">経常利益</span>
+          <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">前年 △45.5% → 当期 <strong>△18.8%</strong></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">四半期純利益</span>
+          <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">前年 △46.2% → 当期 <strong>△22.8%</strong></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">四半期包括利益</span>
+          <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">前年 △39.9% → 当期 <strong style="color:var(--green);">+3.0%</strong></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">営業外損益（純額）</span>
+          <span class="data-val">+0.21<span class="data-sub">億円（収益0.28／費用0.06億円）</span></span>
+        </div>
+      </div>
+    </div>
+    <div class="highlight">
+      <strong>重点1：2期連続の減収減益だが、減益幅は大きく縮小。</strong>前年同期は売上△15.1%・営業△46.6%・経常△45.5%・純利益△46.2%という急激な落ち込みだったのに対し、当第3四半期累計は売上△5.5%・営業△21.0%・経常△18.8%・純利益△22.8%。<strong>依然としてマイナスではあるが減少ペースは明確に鈍化</strong>しており、単純な「減収減益」ではなく底打ちの兆しとも読める局面。減益幅は営業利益で約25.6pt、純利益で約23.4pt改善している。
+    </div>
+    <div class="highlight">
+      <strong>重点2：四半期包括利益448百万円（+3.0%）がプラスに転じた。</strong>純利益は△22.8%の減益なのに、四半期包括利益は<strong>+3.0%の増益</strong>（前年同期は△39.9%）。その他の包括利益が150百万円（うちその他有価証券評価差額金+151百万円、為替換算調整勘定△0.6百万円）とプラスに寄与したためで、<strong>損益の悪化と包括利益の改善が真逆の方向</strong>に動いている点に注意。
+    </div>
+    <div class="highlight neutral">
+      <strong>重点3：経常利益4.73億円が営業利益4.52億円を上回る。</strong>受取利息0.15億円・受取配当金0.06億円・売電収入0.02億円等で営業外収益0.28億円、営業外費用0.06億円と<strong>営業外損益が純額でプラス</strong>のため。前年同期も経常5.83億円 &gt; 営業5.73億円で同じ構造だが、支払融資手数料の減少（0.51→0.02億円）等により営業外費用は前年同期の0.11億円から半減している。
+    </div>
+    <div class="seg-grid">
+      <div class="seg-item">
+        <div class="seg-name">技術情報ソリューション事業</div>
+        <div class="seg-row"><span>売上高</span><span>26.21億円</span></div>
+        <div class="seg-row"><span>前年同期比</span><span style="color:var(--green);">+1.0%</span></div>
+        <div class="seg-row"><span>セグメント利益</span><span>6.43億円</span></div>
+        <div class="seg-row"><span>前年同期比</span><span style="color:var(--green);">+2.8%</span></div>
+        <div class="seg-row" style="display:block;margin-top:6px;"><span style="font-size:11px;">医療機器関連・建設機械関連の受注増で増収増益</span></div>
+      </div>
+      <div class="seg-item star">
+        <div class="seg-name">ＦＡロボットソリューション事業</div>
+        <div class="seg-row"><span>売上高</span><span>8.50億円</span></div>
+        <div class="seg-row"><span>前年同期比</span><span style="color:var(--green);">+39.5%</span></div>
+        <div class="seg-row"><span>セグメント利益</span><span>0.86億円</span></div>
+        <div class="seg-row"><span>前年同期比</span><span style="color:var(--green);">+1,252.4%</span></div>
+        <div class="seg-row" style="display:block;margin-top:6px;"><span style="font-size:11px;">企業向け半導体関連ＡＭＲシステムの受注増（前年0.06億円→0.86億円）</span></div>
+      </div>
+      <div class="seg-item decline">
+        <div class="seg-name">デジタルソリューション事業</div>
+        <div class="seg-row"><span>売上高</span><span>28.42億円</span></div>
+        <div class="seg-row"><span>前年同期比</span><span style="color:var(--red);">△18.2%</span></div>
+        <div class="seg-row"><span>セグメント利益</span><span>2.55億円</span></div>
+        <div class="seg-row"><span>前年同期比</span><span style="color:var(--red);">△48.0%</span></div>
+        <div class="seg-row" style="display:block;margin-top:6px;"><span style="font-size:11px;">主要取引先の投資抑制・経費削減と営業支援費等の販売費増で減収減益</span></div>
+      </div>
+    </div>
+    <div class="highlight neutral">
+      セグメント数値は短信「セグメント情報等の注記」およびセグメント別記述に基づく実数値（売上高はセグメント間の内部売上高・振替高を含む）。3事業のうち技術情報とＦＡロボットは増収増益だが、<strong>最大セグメントのデジタルソリューションが売上△18.2%・利益△48.0%と大幅に落ち込み</strong>、連結全体の減収減益を決定づけた。セグメント利益計9.84億円に対し全社費用等の調整額△5.32億円を控除して連結営業利益4.52億円。
+    </div>
+    <div class="card" style="margin-top:0;">
+      <div class="card-title">通期業績予想（2026年12月期・修正無）</div>
+      <div class="two-col">
+        <div>
+          <div class="data-row">
+            <span class="data-key">売上高</span>
+            <span class="data-val">94.51<span class="data-sub">億円 +7.1%（進捗66.2%）</span></span>
+          </div>
+          <div class="data-row">
+            <span class="data-key">営業利益</span>
+            <span class="data-val">9.93<span class="data-sub">億円 +44.9%（進捗45.5%）</span></span>
+          </div>
+        </div>
+        <div>
+          <div class="data-row">
+            <span class="data-key">経常利益</span>
+            <span class="data-val">9.92<span class="data-sub">億円 +42.3%（進捗47.7%）</span></span>
+          </div>
+          <div class="data-row">
+            <span class="data-key">当期純利益</span>
+            <span class="data-val">6.63<span class="data-sub">億円 +45.3%（進捗44.8%・EPS97.21円）</span></span>
+          </div>
+        </div>
+      </div>
+      <div class="highlight" style="margin-top:12px;">
+        <strong>重点4（最重要）：通期予想との著しい乖離。</strong>Q3累計は全段階で2桁減益なのに、<strong>通期予想は売上+7.1%・営業+44.9%・経常+42.3%・純利益+45.3%の大幅増収増益</strong>のまま据え置かれている（業績予想の修正：無）。Q3累計進捗は売上<strong>66.2%</strong>・営業<strong>45.5%</strong>・経常<strong>47.7%</strong>・純利益<strong>44.8%</strong>。通期達成には第4四半期単独で売上31.92億円（Q3累計の四半期平均20.86億円の<strong>約1.53倍</strong>）、営業利益5.41億円（<strong>Q3累計3四半期合計の4.52億円を1四半期で上回る水準</strong>＝四半期平均1.51億円の<strong>約3.6倍</strong>）が必要となる。<strong>第4四半期の利益が累計3四半期分を超える計算</strong>であり、未達リスクは相当に高いと見るべき。短信は2026年2月13日公表の予想に変更なしと記載するのみで、乖離の説明はない。
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 財政状態 -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">03</span>
+      <span class="section-title">財政状態</span>
+    </div>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">バランスシート</div>
+        <div class="data-row">
+          <span class="data-key">総資産</span>
+          <span class="data-val">108.53<span class="data-sub">億円（前期末 106.00／+2.53億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">純資産</span>
+          <span class="data-val" style="color:var(--red);">88.36<span class="data-sub">億円（前期末 88.92／△0.56億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">自己資本</span>
+          <span class="data-val">88.36<span class="data-sub">億円（前期末 88.92億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">自己資本比率</span>
+          <span class="data-val">81.4<span class="data-sub">%（前期末 83.9% / △2.5pt）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">1株当たり純資産</span>
+          <span class="data-val">1,295.69<span class="data-sub">円（前期末 1,303.97円）</span></span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title">主な増減要因</div>
+        <div class="data-row">
+          <span class="data-key">流動資産</span>
+          <span class="data-val">73.77<span class="data-sub">億円（+0.44）現預金+0.46・売上債権+0.84／電子記録債権△1.81</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">固定資産</span>
+          <span class="data-val">34.77<span class="data-sub">億円（+2.08）投資その他+2.62（主に投資有価証券）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">負債合計</span>
+          <span class="data-val">20.17<span class="data-sub">億円（+3.08）未払法人税等+1.03・賞与引当金+2.70</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">有利子負債</span>
+          <span class="data-val">3.70<span class="data-sub">億円（短期借入金・前期末 2.70億円）</span></span>
+        </div>
+        <div class="data-row">
+          <span class="data-key">キャッシュ・フロー計算書</span>
+          <span class="data-val" style="font-family:'Noto Sans JP';font-size:13px;">Q3累計は未作成（減価償却費1.11億円／のれん償却0.08億円）</span>
+        </div>
+      </div>
+    </div>
+    <div class="highlight">
+      <strong>重点5：自己資本比率81.4%（△2.5pt）の極めて高い健全性。</strong>ただしその内訳に注意が必要で、<strong>総資産が+2.53億円増加する一方、純資産は△0.56億円減少</strong>している。比率低下は負債の増加（+3.08億円）と純資産の微減が同時に起きた結果。純利益2.97億円を計上しながら純資産が減ったのは、利益剰余金が△2.07億円減少したことが示すとおり<strong>配当（年74円×約682万株≒5.0億円）の支払いが利益を上回った</strong>ためで、その他有価証券評価差額金+1.51億円の増加でも埋め切れていない。1株当たり純資産も1,303.97円→1,295.69円へ微減。それでも自己資本比率81%台・有利子負債3.70億円と財務基盤は依然盤石。
+    </div>
+  </section>
+
+  <!-- 04 配当 -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">04</span>
+      <span class="section-title">配当</span>
+    </div>
+    <div class="div-row">
+      <div class="div-cell">
+        <div class="div-cell-label">前期実績（2025/12期）</div>
+        <div class="div-cell-val">74.00<span style="font-size:14px;color:var(--mid);">円</span></div>
+        <div class="div-cell-sub">中間37.00 + 期末37.00</div>
+      </div>
+      <div class="div-cell" style="background:var(--accent-pale);">
+        <div class="div-cell-label">当期予想（2026/12期）</div>
+        <div class="div-cell-val" style="color:var(--accent);">74.00<span style="font-size:14px;color:var(--mid);">円</span></div>
+        <div class="div-cell-sub">中間37.00（実績）+ 期末37.00（予想）</div>
+      </div>
+      <div class="div-cell">
+        <div class="div-cell-label">前期比増減</div>
+        <div class="div-cell-val">0.00<span style="font-size:14px;color:var(--mid);">円</span></div>
+        <div class="div-cell-sub">維持（前期同額・修正無）</div>
+      </div>
+      <div class="div-cell">
+        <div class="div-cell-label">配当性向（通期予想EPSベース）</div>
+        <div class="div-cell-val" style="color:var(--red);">約76.1<span style="font-size:14px;color:var(--mid);">%</span></div>
+        <div class="div-cell-sub">EPS予想97.21円 ÷ 配当74円</div>
+      </div>
+    </div>
+    <div class="highlight">
+      <strong>重点6：配当は74円を維持（前期同額、配当予想の修正：無）。</strong>減益局面でも据え置く方針を示した一方で、水準は決して低くない。通期予想EPS97.21円に対し配当74円＝<strong>配当性向約76.1%と高水準</strong>。さらに<strong>Q3累計EPS43.60円の年換算（約58.1円）ベースでは配当性向約127%＝利益を超える配当</strong>になる計算で、実際に当Q3累計では利益剰余金が△2.07億円減少している。<strong>通期計画（EPS97.21円）が未達となれば配当余力が大きな論点となる</strong>。なお短信には累進配当・ＤＯＥ・配当性向目標等の<strong>明示的な配当方針の記載は無く</strong>、配当支払開始予定日も「－」。配当方針は本短信からは読み取れない。
+    </div>
+  </section>
+
+  <!-- 05 主要リスク・トピックス -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">05</span>
+      <span class="section-title">主要リスク・トピックス</span>
+    </div>
+    <div class="risk-grid">
+      <div class="risk-item high">Q3累計2桁減益と通期大幅増益計画の乖離<br><small>進捗 営業45.5%・純利44.8%。Q4単独で営業5.41億円（累計3Q分4.52億円超・四半期平均の約3.6倍）が必要。修正は「無」</small></div>
+      <div class="risk-item high">2期連続の減収トレンド<br><small>前年同期△15.1%に続き当期△5.5%。減少幅は縮小したがトップラインは2年連続マイナス</small></div>
+      <div class="risk-item mid-level">顧客の設備投資・開発予算動向<br><small>自動車市場は関税政策・地政学リスクで注視要。デジタル事業では主要取引先の投資抑制・経費削減が直撃</small></div>
+      <div class="risk-item mid-level">技術者の採用難・人件費上昇<br><small>販管費は13.64→14.03億円へ増加（売上減下での+2.8%）。賞与引当金も+2.70億円</small></div>
+      <div class="risk-item mid-level">高い配当性向の持続性<br><small>通期予想EPSベースで約76%、Q3累計年換算ベースでは約127%。利益剰余金は△2.07億円減少</small></div>
+      <div class="risk-item">第4四半期偏重の収益構造<br><small>通期計画はQ4に利益が集中する前提。大型案件の計上時期で四半期業績が大きく変動</small></div>
+      <div class="risk-item">セグメント間の業績格差<br><small>ＦＡロボット+39.5%・技術情報+1.0%が伸びる一方、最大のデジタルが△18.2%</small></div>
+      <div class="risk-item">包括利益と損益の逆行<br><small>純利益△22.8%に対し包括利益+3.0%。有価証券評価差額金に依存し株式市況の反転で逆回転も</small></div>
+      <div class="risk-item">財務の健全性（ポジティブ要素）<br><small>自己資本比率81.4%・有利子負債3.70億円・現預金46.64億円。連結範囲・会計方針の変更はいずれも無</small></div>
+    </div>
+    <div style="margin-top:10px;font-size:11px;color:var(--mid);text-align:right;">
+      <span style="display:inline-block;width:10px;height:10px;background:var(--red);vertical-align:middle;margin-right:4px;"></span>高リスク
+      <span style="display:inline-block;width:10px;height:10px;background:#E67E22;vertical-align:middle;margin-left:12px;margin-right:4px;"></span>中リスク
+      <span style="display:inline-block;width:10px;height:10px;background:var(--accent);vertical-align:middle;margin-left:12px;margin-right:4px;"></span>その他
+    </div>
+  </section>
+
+  <!-- 06 総評 -->
+  <section>
+    <div class="section-header">
+      <span class="section-number">06</span>
+      <span class="section-title">総評</span>
+    </div>
+    <div class="highlight">
+      当第3四半期累計は売上高62.59億円（△5.5%）・営業利益4.52億円（△21.0%）・経常利益4.73億円（△18.8%）・純利益2.97億円（△22.8%）と全段階で減収減益となり、<strong>2期連続のマイナス</strong>。ただし前年同期が売上△15.1%・営業△46.6%・純利益△46.2%という急落だったのに対し、当期は減少率が半分以下に縮小しており、<strong>減少ペースの明確な鈍化＝底打ちの兆し</strong>とも読める。セグメントでは技術情報ソリューション（26.21億円・+1.0%／利益6.43億円・+2.8%、医療機器・建設機械関連の受注増）とＦＡロボットソリューション（8.50億円・+39.5%／利益0.86億円・+1,252.4%、半導体関連ＡＭＲの受注増）が伸びる一方、最大のデジタルソリューション（28.42億円・△18.2%／利益2.55億円・△48.0%、主要取引先の投資抑制・販売費増）が全体を押し下げた。特筆すべきは<strong>四半期包括利益448百万円が+3.0%の増益に転じた</strong>点で、その他有価証券評価差額金+1.51億円の寄与により<strong>損益の悪化と包括利益の改善が真逆に動いている</strong>。また経常利益4.73億円が営業利益4.52億円を上回る営業外プラス構造も維持。<strong>最大の論点は通期予想との乖離</strong>で、Q3累計が2桁減益にもかかわらず通期は売上+7.1%・営業+44.9%・純利益+45.3%の大幅増益計画が修正なく据え置かれている。進捗は営業45.5%・純利益44.8%にとどまり、達成にはQ4単独で営業利益5.41億円（累計3四半期合計4.52億円を1四半期で上回り、四半期平均の約3.6倍）が必要という逆算になり、<strong>未達リスクは相当に高い</strong>。財務は自己資本比率81.4%（△2.5pt）・有利子負債3.70億円と極めて健全だが、総資産+2.53億円に対し<strong>純資産は△0.56億円減少</strong>し、利益剰余金が△2.07億円減ったことから<strong>配当支払（年74円×約682万株≒5.0億円）が利益2.97億円を上回った</strong>ことがうかがえる。<strong>配当方針について短信に累進配当・ＤＯＥ・配当性向目標等の明示的な記載は無く</strong>、年74円の維持（前期同額・修正無）という実績ベースの判断材料のみ。通期予想EPS97.21円ベースで配当性向約76.1%、Q3累計EPS年換算ベースでは約127%と利益を超える水準であり、通期計画が未達となった場合の配当余力が最大の注目点となる。
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  本資料はＣＤＳ株式会社（2169）2026年12月期第3四半期決算短信に基づく要約です。投資判断は自己責任にてお願いいたします。
+</footer>
+
+</body>
+</html>
